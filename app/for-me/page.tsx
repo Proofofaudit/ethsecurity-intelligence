@@ -3,6 +3,7 @@ import { getDataset } from "@/lib/data";
 import { buildRecommendationIndex } from "@/lib/intelligence/recommend";
 import { SiteHeader, SiteFooter } from "../components/site-layout";
 import { ForMeClient } from "./client";
+import { FounderAvatar } from "./avatar";
 
 export const metadata: Metadata = {
   title: "For Me — Initiative Suggestions",
@@ -210,17 +211,7 @@ export default function ForMePage() {
                       color: "var(--amber)",
                     }}
                   >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={FOUNDER.avatarUrl}
-                      alt={FOUNDER.shortName}
-                      width={44}
-                      height={44}
-                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
-                      onError={(e) => {
-                        (e.currentTarget as HTMLImageElement).style.display = "none";
-                      }}
-                    />
+                    <FounderAvatar src={FOUNDER.avatarUrl} alt={FOUNDER.shortName} />
                   </div>
                   <div>
                     <div
