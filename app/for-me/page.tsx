@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getDataset } from "@/lib/data";
 import { buildRecommendationIndex } from "@/lib/intelligence/recommend";
-import { SiteHeader, SiteFooter } from "../components/layout";
+import { SiteHeader, SiteFooter } from "../components/site-layout";
 import { ForMeClient } from "./client";
 
 export const metadata: Metadata = {

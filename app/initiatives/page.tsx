@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getDataset } from "@/lib/data";
-import { SiteHeader, SiteFooter } from "../components/layout";
+import { SiteHeader, SiteFooter } from "../components/site-layout";
 import { InitiativesBrowser } from "./client";
 import { formatUsd } from "@/lib/util/money";
 

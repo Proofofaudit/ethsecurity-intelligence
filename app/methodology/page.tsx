@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SiteHeader, SiteFooter } from "../components/layout";
+import { SiteHeader, SiteFooter } from "../components/site-layout";
 import { METHODOLOGY_VERSION } from "@/lib/metrics/registry";
 import { SECURITY_PROBLEMS } from "@/lib/domain/taxonomy";
 import { getDataset } from "@/lib/data";

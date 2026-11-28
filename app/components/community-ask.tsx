@@ -1,4 +1,4 @@
-import { THEDAO_INITIATIVE_URL } from "./layout";
+import { THEDAO_INITIATIVE_URL } from "./site-layout";
 
 // TheDAO initiative URL — also link to the details section
 const THEDAO_DETAILS_URL = `${THEDAO_INITIATIVE_URL}#details`;

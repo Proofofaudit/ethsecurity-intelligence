@@ -1,6 +1,6 @@
 import { getDataset } from "@/lib/data";
 import { formatUsd } from "@/lib/util/money";
-import { SiteHeader, SiteFooter, THEDAO_INITIATIVE_URL } from "./components/layout";
+import { SiteHeader, SiteFooter, THEDAO_INITIATIVE_URL } from "./components/site-layout";
 import { FundingBar, StagePills } from "./components/initiative";
 import { CommunityAsk } from "./components/community-ask";
 import Link from "next/link";

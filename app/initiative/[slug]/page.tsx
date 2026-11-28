@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getDataset, getInitiative } from "@/lib/data";
-import { SiteHeader, SiteFooter, DisclosureBanner } from "../../components/layout";
+import { SiteHeader, SiteFooter, DisclosureBanner } from "../../components/site-layout";
 import { DossierClient } from "./client";
 
 type Props = { params: Promise<{ slug: string }> };
