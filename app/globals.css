@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────
+   ETH Security Intelligence — Design System 2026
+   Palette: deep slate base · amber accent · teal confirm
+   Style: editorial, data-dense, tight grid, no shadows/glow
+───────────────────────────────────────────────────────── */
+
+:root {
+  /* Base */
+  --bg:              #0d0f11;
+  --bg-raised:       #111417;
+  --bg-panel:        #161a1e;
+  --bg-hover:        #1c2127;
+
+  /* Borders */
+  --border:          #2a2f35;
+  --border-soft:     #1f2429;
+  --border-accent:   #b45309;
+
+  /* Text */
+  --text:            #e8eaed;
+  --text-muted:      #8b929c;
+  --text-faint:      #4e545c;
+  --text-inverse:    #0d0f11;
+
+  /* Accent — amber (deliberate, non-AI) */
+  --amber:           #f59e0b;
+  --amber-dim:       #b45309;
+  --amber-bg:        rgba(245,158,11,0.08);
+  --amber-border:    rgba(245,158,11,0.25);
+
+  /* Confirm — teal */
+  --teal:            #2dd4bf;
+  --teal-dim:        #0f766e;
+  --teal-bg:         rgba(45,212,191,0.07);
+  --teal-border:     rgba(45,212,191,0.2);
+
+  /* Semantic */
+  --green:           #34d399;
+  --green-bg:        rgba(52,211,153,0.07);
+  --red:             #f87171;
+  --red-bg:          rgba(248,113,113,0.07);
+  --orange:          #fb923c;
+  --purple:          #a78bfa;
+
+  /* Radius */
+  --r-sm:            4px;
+  --r:               8px;
+  --r-lg:            12px;
+
+  /* Typography scale */
+  --font:            "Inter", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  --font-mono:       "Fira Code", "Cascadia Code", ui-monospace, monospace;
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 15px; -webkit-font-smoothing: antialiased; color-scheme: dark; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.6;
+  min-height: 100dvh;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: none; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+/* ── Layout helpers ── */
+.page-wrap    { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.page-wrap-sm { max-width: 800px;  margin: 0 auto; padding: 0 24px; }
+
+/* ── Card ── */
+.card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  transition: border-color 0.15s;
+}
+.card-hover:hover { border-color: var(--border-accent); }
+
+/* ── Badge ── */
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 0.72rem; font-weight: 600; white-space: nowrap;
+  padding: 2px 8px; border-radius: 20px; border: 1px solid;
+}
+.badge-teal   { color: var(--teal);  background: var(--teal-bg);  border-color: var(--teal-border); }
+.badge-amber  { color: var(--amber); background: var(--amber-bg); border-color: var(--amber-border); }
+.badge-green  { color: var(--green); background: var(--green-bg); border-color: rgba(52,211,153,0.2); }
+.badge-red    { color: var(--red);   background: var(--red-bg);   border-color: rgba(248,113,113,0.2); }
+.badge-muted  { color: var(--text-muted); background: var(--bg-raised); border-color: var(--border); }
+.badge-purple { color: var(--purple); background: rgba(167,139,250,0.08); border-color: rgba(167,139,250,0.2); }
+
+/* ── Progress bar ── */
+.progress-track {
+  height: 4px; background: var(--border); border-radius: 2px; overflow: hidden;
+}
+.progress-fill {
+  height: 100%; border-radius: 2px; transition: width 0.4s ease;
+  background: linear-gradient(90deg, var(--teal-dim), var(--teal));
+}
+.progress-fill.full { background: var(--green); }
+
+/* ── Stage pill ── */
+.stage-pill {
+  display: inline-flex; align-items: center;
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.01em;
+  padding: 2px 8px; border-radius: 20px;
+  border: 1px solid var(--border); color: var(--text-muted);
+  background: var(--bg-raised); white-space: nowrap;
+}
+.stage-pill.primary { color: var(--teal); border-color: var(--teal-border); background: var(--teal-bg); }
+
+/* ── Stat cell ── */
+.stat-cell {
+  padding: 16px 20px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+}
+.stat-cell:last-child { border-right: none; }
+.stat-val  { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
+.stat-label { font-size: 0.72rem; color: var(--text-muted); margin-top: 4px; }
+.stat-note  { font-size: 0.65rem; color: var(--text-faint); margin-top: 2px; }
+
+/* ── Mono ── */
+.mono { font-family: var(--font-mono); font-size: 0.85em; }
+
+/* ── Diff tokens ── */
+.diff-add { background: rgba(52,211,153,0.15); color: var(--green);  border-radius: 2px; padding: 0 2px; }
+.diff-rem { background: rgba(248,113,113,0.15); color: var(--red);    border-radius: 2px; padding: 0 2px; text-decoration: line-through; }
+
+/* ── Loading skeleton ── */
+@keyframes shimmer { from { background-position: -600px 0 } to { background-position: 600px 0 } }
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-raised) 0%, var(--bg-hover) 50%, var(--bg-raised) 100%);
+  background-size: 1200px 100%;
+  animation: shimmer 1.6s infinite;
+  border-radius: var(--r-sm);
+}
+
+/* ── Scrollbar (webkit) ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-faint); }
+
+/* ── Animated ticker ── */
+@keyframes count-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.count-up { animation: count-up 0.4s ease forwards; }
+
+/* ── Tab nav ── */
+.tab-nav {
+  display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none;
+  border-bottom: 1px solid var(--border); padding: 0;
+}
+.tab-nav::-webkit-scrollbar { display: none; }
+.tab-btn {
+  flex-shrink: 0; font-size: 0.82rem; font-weight: 500; padding: 10px 16px;
+  border: none; background: none; color: var(--text-muted); cursor: pointer;
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn.active { color: var(--amber); border-bottom-color: var(--amber); font-weight: 600; }
+
+/* ── Code fence ── */
+.code-block {
+  background: var(--bg-raised); border: 1px solid var(--border);
+  border-radius: var(--r-sm); padding: 12px 14px; overflow-x: auto;
+  font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); line-height: 1.6;
+}
+
+/* ── Heatmap cell ── */
+.heatmap-cell {
+  aspect-ratio: 1; border-radius: 3px; border: 1px solid var(--border-soft);
+  transition: transform 0.1s;
+}
+.heatmap-cell:hover { transform: scale(1.1); }
+
+/* ── Evidence status dot ── */
+.ev-dot {
+  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 5px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 700px) {
+  .page-wrap, .page-wrap-sm { padding: 0 16px; }
+}
