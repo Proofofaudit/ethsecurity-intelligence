@@ -18,6 +18,8 @@ interface Props {
   entities: SearchableEntity[];
   initiatives: InitiativeIndex[];
   iniDocTexts: { id: string; text: string }[];
+  founderEntityId: string | null;
+  founderName: string;
 }
 
 // ─── Matching logic (runs in browser) ────────────────────────────────────────

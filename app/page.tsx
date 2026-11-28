@@ -1,5 +1,5 @@
 import { getDataset } from "@/lib/data";
-import { formatUsd, formatPct } from "@/lib/util/money";
+import { formatUsd } from "@/lib/util/money";
 import { SiteHeader, SiteFooter, THEDAO_INITIATIVE_URL } from "./components/layout";
 import { FundingBar, StagePills } from "./components/initiative";
 import { CommunityAsk } from "./components/community-ask";
@@ -35,32 +35,97 @@ export default function HomePage() {
   ).length;
   const exampleChanges = changes.filter((c) => c.initiativeId === example.id).length;
 
+  // Top 3 by funding goal for preview
+  const previewInitiatives = [...initiatives]
+    .sort((a, b) => b.funding.goalCents - a.funding.goalCents)
+    .slice(0, 3);
+
   return (
     <>
       <SiteHeader />
 
       <main>
+
+        {/* ── WHAT IS THIS — above the fold, first thing seen ─────────── */}
+        <section
+          style={{
+            borderBottom: "1px solid var(--border-soft)",
+            background: "var(--bg-raised)",
+          }}
+        >
+          <div
+            className="page-wrap"
+            style={{ paddingTop: 20, paddingBottom: 20 }}
+          >
+            <div
+              style={{
+                background: "var(--bg-panel)",
+                border: "1px solid var(--border)",
+                borderRadius: "var(--r)",
+                padding: "16px 20px",
+                display: "flex",
+                flexWrap: "wrap",
+                gap: 10,
+                alignItems: "center",
+              }}
+            >
+              <span
+                style={{
+                  fontSize: "0.8rem",
+                  fontWeight: 700,
+                  color: "var(--amber)",
+                  flexShrink: 0,
+                  letterSpacing: "-0.01em",
+                }}
+              >
+                What is this?
+              </span>
+              <span style={{ fontSize: "0.82rem", color: "var(--text-muted)", lineHeight: 1.5 }}>
+                TheDAO Security Fund has {initiatives.length} initiatives requesting funding to improve Ethereum security.
+                This site gives badge-holders the deeper research TheDAO&apos;s own site can&apos;t show:{" "}
+                <strong style={{ color: "var(--text)" }}>claim verification, proposal diffs, overlap detection, and onchain funding checks.</strong>
+              </span>
+              <a
+                href={THEDAO_INITIATIVE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  marginLeft: "auto",
+                  fontSize: "0.75rem",
+                  fontWeight: 600,
+                  color: "var(--amber)",
+                  flexShrink: 0,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                About this project ↗
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* ── HERO ─────────────────────────────────────────────────────────── */}
         <section
           style={{
             borderBottom: "1px solid var(--border-soft)",
             background:
-              "radial-gradient(ellipse 60% 40% at 70% 50%, rgba(245,158,11,0.04) 0%, transparent 70%), radial-gradient(ellipse 50% 60% at 20% 80%, rgba(45,212,191,0.04) 0%, transparent 60%)",
+              "radial-gradient(ellipse 70% 50% at 60% 50%, rgba(245,158,11,0.05) 0%, transparent 70%)",
           }}
         >
           <div
-            className="page-wrap"
+            className="page-wrap hero-grid"
             style={{
-              paddingTop: 72,
-              paddingBottom: 72,
+              paddingTop: 56,
+              paddingBottom: 56,
               display: "grid",
-              gridTemplateColumns: "1fr 400px",
-              gap: 56,
+              gridTemplateColumns: "1fr 380px",
+              gap: 48,
               alignItems: "center",
             }}
           >
-            {/* Left — headline */}
+            {/* Left — headline + CTAs */}
             <div>
+              {/* Category label */}
               <div
                 style={{
                   display: "inline-flex",
@@ -71,8 +136,8 @@ export default function HomePage() {
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",
                   color: "var(--amber)",
-                  marginBottom: 20,
-                  padding: "4px 10px",
+                  marginBottom: 18,
+                  padding: "3px 10px",
                   borderRadius: 20,
                   border: "1px solid var(--amber-border)",
                   background: "var(--amber-bg)",
@@ -84,19 +149,19 @@ export default function HomePage() {
                     height: 5,
                     borderRadius: "50%",
                     background: "var(--amber)",
-                    boxShadow: "0 0 6px var(--amber)",
                   }}
                 />
-                TheDAO Security Fund — {initiatives.length} Ballot Initiatives
+                Independent Research · Badge-holder tool
               </div>
 
+              {/* Main headline */}
               <h1
                 style={{
-                  fontSize: "clamp(2rem, 5vw, 3.2rem)",
+                  fontSize: "clamp(1.9rem, 4.5vw, 3rem)",
                   fontWeight: 900,
                   letterSpacing: "-0.035em",
                   lineHeight: 1.1,
-                  marginBottom: 20,
+                  marginBottom: 18,
                   color: "var(--text)",
                 }}
               >
@@ -104,50 +169,47 @@ export default function HomePage() {
                 <br />
                 <span
                   style={{
-                    background: "linear-gradient(135deg, var(--amber) 0%, var(--teal) 100%)",
-                    WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
-                    backgroundClip: "text",
+                    color: "var(--amber)",
                   }}
                 >
                   you&apos;re voting for.
                 </span>
               </h1>
 
+              {/* Subtitle — simple and plain */}
               <p
                 style={{
-                  fontSize: "1.05rem",
+                  fontSize: "1rem",
                   lineHeight: 1.65,
                   color: "var(--text-muted)",
-                  maxWidth: 500,
-                  marginBottom: 32,
+                  maxWidth: 480,
+                  marginBottom: 28,
                 }}
               >
-                Every claim traced to its source. Every revision diffed. Every funding dollar verified onchain.
-                Features TheDAO&apos;s own site{" "}
-                <span style={{ color: "var(--text)", fontWeight: 600 }}>can&apos;t show you</span> — built for badge
-                holders who want to decide, not guess.
+                Every claim traced to its source. Every proposal revision diffed.
+                Every funding dollar verified onchain.
+                Built so badge-holders can decide — not guess.
               </p>
 
-              <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+              {/* Primary CTA — browse. Single dominant action. */}
+              <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
                 <Link
                   href="/initiatives"
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
                     gap: 8,
-                    padding: "12px 24px",
+                    padding: "13px 26px",
                     borderRadius: "var(--r)",
-                    background: "var(--amber-dim)",
-                    color: "#fff",
+                    background: "var(--amber)",
+                    color: "#000",
                     fontSize: "0.95rem",
                     fontWeight: 800,
                     textDecoration: "none",
-                    letterSpacing: "-0.01em",
-                    border: "1px solid var(--amber-border)",
+                    letterSpacing: "-0.02em",
                   }}
                 >
-                  Browse {initiatives.length} initiatives →
+                  Browse all {initiatives.length} initiatives →
                 </Link>
                 <Link
                   href="/for-me"
@@ -155,41 +217,22 @@ export default function HomePage() {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: 8,
-                    padding: "12px 24px",
+                    padding: "13px 20px",
                     borderRadius: "var(--r)",
-                    background: "var(--teal-bg)",
+                    background: "transparent",
                     color: "var(--teal)",
-                    fontSize: "0.95rem",
+                    fontSize: "0.9rem",
                     fontWeight: 700,
                     textDecoration: "none",
                     border: "1px solid var(--teal-border)",
-                    letterSpacing: "-0.01em",
                   }}
                 >
-                  Suggestions for me →
-                </Link>
-                <Link
-                  href="/explore"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: 8,
-                    padding: "12px 24px",
-                    borderRadius: "var(--r)",
-                    background: "var(--bg-raised)",
-                    color: "var(--text-muted)",
-                    fontSize: "0.95rem",
-                    fontWeight: 600,
-                    textDecoration: "none",
-                    border: "1px solid var(--border)",
-                  }}
-                >
-                  Explore coverage map
+                  Personalised suggestions →
                 </Link>
               </div>
 
               {/* Data freshness */}
-              <div style={{ marginTop: 24, fontSize: "0.72rem", color: "var(--text-faint)" }}>
+              <div style={{ marginTop: 20, fontSize: "0.72rem", color: "var(--text-faint)" }}>
                 Data updated {updatedDate} · Methodology v{ds.meta.methodologyVersion}
               </div>
             </div>
@@ -198,7 +241,7 @@ export default function HomePage() {
             <div>
               <div
                 style={{
-                  fontSize: "0.65rem",
+                  fontSize: "0.63rem",
                   fontWeight: 700,
                   letterSpacing: "0.1em",
                   textTransform: "uppercase",
@@ -206,14 +249,14 @@ export default function HomePage() {
                   marginBottom: 8,
                 }}
               >
-                Sample dossier
+                Example dossier — {example.shortTitle}
               </div>
               <a
                 href={`/initiative/${example.slug}`}
                 className="card"
                 style={{
                   display: "block",
-                  padding: "20px",
+                  padding: "18px",
                   textDecoration: "none",
                   borderColor: "var(--amber-border)",
                   position: "relative",
@@ -228,32 +271,20 @@ export default function HomePage() {
                     left: 0,
                     right: 0,
                     height: 2,
-                    background: "linear-gradient(90deg, var(--amber-dim), var(--amber))",
+                    background: "var(--amber)",
                   }}
                 />
-                <div style={{ marginBottom: 12 }}>
-                  <div
-                    style={{
-                      fontSize: "0.65rem",
-                      fontWeight: 700,
-                      letterSpacing: "0.08em",
-                      textTransform: "uppercase",
-                      color: "var(--amber)",
-                      marginBottom: 4,
-                    }}
-                  >
-                    Initiative
-                  </div>
-                  <div
-                    style={{
-                      fontWeight: 800,
-                      fontSize: "1.05rem",
-                      letterSpacing: "-0.02em",
-                      lineHeight: 1.25,
-                    }}
-                  >
-                    {example.shortTitle}
-                  </div>
+
+                <div
+                  style={{
+                    fontWeight: 800,
+                    fontSize: "0.95rem",
+                    letterSpacing: "-0.02em",
+                    lineHeight: 1.3,
+                    marginBottom: 8,
+                  }}
+                >
+                  {example.shortTitle}
                 </div>
 
                 <p
@@ -261,17 +292,17 @@ export default function HomePage() {
                     fontSize: "0.78rem",
                     color: "var(--text-muted)",
                     lineHeight: 1.55,
-                    marginBottom: 14,
+                    marginBottom: 12,
                   }}
                 >
-                  {example.summary.length > 140 ? example.summary.slice(0, 140) + "…" : example.summary}
+                  {example.summary.length > 120 ? example.summary.slice(0, 120) + "…" : example.summary}
                 </p>
 
-                <div style={{ marginBottom: 12 }}>
+                <div style={{ marginBottom: 10 }}>
                   <FundingBar funding={example.funding} />
                 </div>
 
-                <div style={{ marginBottom: 14 }}>
+                <div style={{ marginBottom: 12 }}>
                   <StagePills stages={example.stages} limit={2} />
                 </div>
 
@@ -279,37 +310,33 @@ export default function HomePage() {
                 <div
                   style={{
                     borderTop: "1px solid var(--border)",
-                    paddingTop: 12,
+                    paddingTop: 10,
                     display: "grid",
                     gridTemplateColumns: "1fr 1fr",
-                    gap: "6px 12px",
+                    gap: "5px 10px",
                   }}
                 >
                   {[
-                    { icon: "🔍", label: `${exampleClaims.length} claims`, sub: `${exampleVerified} supported` },
-                    { icon: "📋", label: `${ds.milestones.filter((m) => m.initiativeId === example.id).length} milestones`, sub: "X-Ray breakdown" },
-                    { icon: "📅", label: `${exampleChanges} changes`, sub: "Revision diffs" },
-                    { icon: "🔗", label: "Onchain proof", sub: "Tx verified" },
+                    { label: `${exampleClaims.length} claims`, sub: `${exampleVerified} verified` },
+                    { label: `${ds.milestones.filter((m) => m.initiativeId === example.id).length} milestones`, sub: "X-Ray view" },
+                    { label: `${exampleChanges} changes`, sub: "Revision diffs" },
+                    { label: "Onchain proof", sub: "Tx verified" },
                   ].map((item) => (
-                    <div key={item.label} style={{ display: "flex", gap: 6, alignItems: "flex-start" }}>
-                      <span style={{ fontSize: "0.75rem", marginTop: 1 }}>{item.icon}</span>
-                      <div>
-                        <div style={{ fontSize: "0.75rem", fontWeight: 600, color: "var(--text)" }}>
-                          {item.label}
-                        </div>
-                        <div style={{ fontSize: "0.68rem", color: "var(--text-faint)" }}>{item.sub}</div>
+                    <div key={item.label}>
+                      <div style={{ fontSize: "0.75rem", fontWeight: 600, color: "var(--text)" }}>
+                        {item.label}
                       </div>
+                      <div style={{ fontSize: "0.68rem", color: "var(--text-faint)" }}>{item.sub}</div>
                     </div>
                   ))}
                 </div>
 
                 <div
                   style={{
-                    marginTop: 14,
+                    marginTop: 12,
                     fontSize: "0.78rem",
                     fontWeight: 700,
                     color: "var(--amber)",
-                    letterSpacing: "-0.01em",
                   }}
                 >
                   Open full dossier →
@@ -334,23 +361,23 @@ export default function HomePage() {
               { val: initiatives.length.toString(), label: "Ballot initiatives", color: "var(--amber)" },
               { val: formatUsd(totalGoal, { compact: true }), label: "Total requested", color: "var(--text)" },
               { val: formatUsd(totalRaised, { compact: true }), label: "Officially raised", color: "var(--teal)" },
-              { val: formatUsd(totalGoal - totalRaised, { compact: true }), label: "Still unfunded", color: "var(--red)" },
+              { val: formatUsd(totalGoal - totalRaised, { compact: true }), label: "Unfunded gap", color: "var(--red)" },
               { val: claims.length.toString(), label: "Claims extracted", color: "var(--text)" },
-              { val: verifiedClaims.toString(), label: "Claims supported", color: "var(--green)" },
+              { val: verifiedClaims.toString(), label: "Claims verified", color: "var(--green)" },
               { val: revisions.length.toString(), label: "Proposal revisions", color: "var(--purple)" },
-              { val: `${overlaps + complements}`, label: "Relationships mapped", color: "var(--text)" },
+              { val: `${overlaps}+${complements}`, label: "Overlaps · Complements", color: "var(--text)" },
             ].map((s, i) => (
               <div
                 key={s.label}
                 style={{
-                  flex: "1 1 140px",
-                  padding: "18px 20px",
+                  flex: "1 1 130px",
+                  padding: "16px 18px",
                   borderRight: i < 7 ? "1px solid var(--border)" : undefined,
                 }}
               >
                 <div
                   style={{
-                    fontSize: "1.5rem",
+                    fontSize: "1.4rem",
                     fontWeight: 800,
                     letterSpacing: "-0.03em",
                     lineHeight: 1,
@@ -360,7 +387,7 @@ export default function HomePage() {
                 >
                   {s.val}
                 </div>
-                <div style={{ fontSize: "0.68rem", color: "var(--text-faint)", letterSpacing: "0.02em" }}>
+                <div style={{ fontSize: "0.68rem", color: "var(--text-faint)", letterSpacing: "0.01em" }}>
                   {s.label}
                 </div>
               </div>
@@ -368,10 +395,11 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ── UNIQUE FEATURES ──────────────────────────────────────────────── */}
+        {/* ── WHAT THIS SITE DOES — explicit explainer ─────────────────── */}
         <section style={{ borderBottom: "1px solid var(--border-soft)" }}>
-          <div className="page-wrap" style={{ paddingTop: 64, paddingBottom: 64 }}>
-            <div style={{ marginBottom: 36 }}>
+          <div className="page-wrap" style={{ paddingTop: 56, paddingBottom: 56 }}>
+
+            <div style={{ marginBottom: 32 }}>
               <div
                 style={{
                   fontSize: "0.65rem",
@@ -382,22 +410,23 @@ export default function HomePage() {
                   marginBottom: 10,
                 }}
               >
-                What you can&apos;t get on TheDAO
+                Features you can&apos;t get on TheDAO&apos;s site
               </div>
               <h2
                 style={{
-                  fontSize: "1.6rem",
+                  fontSize: "1.5rem",
                   fontWeight: 800,
                   letterSpacing: "-0.025em",
                   lineHeight: 1.2,
-                  maxWidth: 520,
+                  maxWidth: 560,
                 }}
               >
-                Six features that change how you evaluate a ballot
+                Six tools that give you the full picture before you vote
               </h2>
             </div>
 
             <div
+              className="feature-grid"
               style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(3, 1fr)",
@@ -410,48 +439,43 @@ export default function HomePage() {
             >
               {[
                 {
-                  icon: "⟶",
                   color: "var(--amber)",
                   title: "Proposal Revision Diff",
                   badge: "Exclusive",
                   badgeClass: "badge-amber",
-                  body: "Every revision to the proposal text is diffed word-by-word. See exactly what changed between v1 and v14 — which milestones were reworded, which sections were added.",
+                  body: "Every revision to the proposal text is diffed word-by-word. See exactly what changed between v1 and the latest — which milestones were reworded, which sections added.",
                   link: `/initiative/${example.slug}`,
                   linkLabel: "See a diff →",
                 },
                 {
-                  icon: "◎",
                   color: "var(--teal)",
                   title: "Evidence Trail",
                   badge: "Exclusive",
                   badgeClass: "badge-teal",
-                  body: `${claims.length} claims extracted from proposal text. Each one graded: independently verified, partially supported, unverifiable, or contradicted — with a direct link to the proof.`,
+                  body: `${claims.length} claims extracted from proposal text, each graded: independently verified, partially supported, unverifiable, or contradicted — with a direct link to the proof.`,
                   link: `/initiative/${example.slug}`,
                   linkLabel: "See evidence →",
                 },
                 {
-                  icon: "⬡",
                   color: "var(--purple)",
                   title: "Overlap & Complement Map",
                   badge: "Exclusive",
                   badgeClass: "badge-purple",
-                  body: `${overlaps} pairs of initiatives that do similar things. ${complements} pairs that reinforce each other. Understand which combinations create coverage gaps before you vote.`,
+                  body: `${overlaps} pairs of initiatives doing similar things. ${complements} pairs that reinforce each other. Know which combinations create coverage gaps before you vote.`,
                   link: "/explore",
                   linkLabel: "Open map →",
                 },
                 {
-                  icon: "▦",
                   color: "var(--green)",
                   title: "Coverage Heatmap",
                   badge: "Exclusive",
                   badgeClass: "badge-green",
-                  body: "Visualise which of the 11 Ethereum security lifecycle stages are funded, which are over-represented, and where the gaps are — across the entire cohort at once.",
+                  body: "Which of the 11 Ethereum security lifecycle stages are funded, which are over-represented, where the gaps are — across the entire cohort at once.",
                   link: "/explore",
                   linkLabel: "See heatmap →",
                 },
                 {
-                  icon: "✦",
-                  color: "var(--red)",
+                  color: "var(--orange)",
                   title: "Milestone X-Ray",
                   badge: null,
                   badgeClass: null,
@@ -460,12 +484,11 @@ export default function HomePage() {
                   linkLabel: "See milestones →",
                 },
                 {
-                  icon: "⛓",
-                  color: "var(--orange)",
+                  color: "var(--red)",
                   title: "Onchain Verification",
                   badge: null,
                   badgeClass: null,
-                  body: "Official donation transactions are verified against eth_getTransactionReceipt. If a Safe balance doesn't match the stated amount, it's flagged — not silently accepted.",
+                  body: "Official donation transactions verified against eth_getTransactionReceipt. If a Safe balance doesn't match the stated amount, it's flagged — not silently accepted.",
                   link: `/initiative/${example.slug}`,
                   linkLabel: "See funding →",
                 },
@@ -474,24 +497,23 @@ export default function HomePage() {
                   key={f.title}
                   style={{
                     background: "var(--bg-panel)",
-                    padding: "24px",
+                    padding: "22px",
                     display: "flex",
                     flexDirection: "column",
-                    gap: 10,
+                    gap: 8,
                   }}
                 >
-                  <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
+                  <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
                     <span
                       style={{
-                        fontSize: "1.1rem",
-                        color: f.color,
-                        fontWeight: 300,
-                        lineHeight: 1,
-                        fontFamily: "monospace",
+                        display: "inline-block",
+                        width: 8,
+                        height: 8,
+                        borderRadius: "50%",
+                        background: f.color,
+                        flexShrink: 0,
                       }}
-                    >
-                      {f.icon}
-                    </span>
+                    />
                     <span style={{ fontWeight: 700, fontSize: "0.9rem", letterSpacing: "-0.01em" }}>{f.title}</span>
                     {f.badge && (
                       <span className={`badge ${f.badgeClass}`} style={{ marginLeft: "auto" }}>
@@ -514,22 +536,20 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* ── RECENT INITIATIVES PREVIEW ───────────────────────────────────── */}
+        {/* ── SAMPLE INITIATIVES PREVIEW ───────────────────────────────────── */}
         <section style={{ borderBottom: "1px solid var(--border-soft)" }}>
-          <div className="page-wrap" style={{ paddingTop: 56, paddingBottom: 56 }}>
+          <div className="page-wrap" style={{ paddingTop: 48, paddingBottom: 48 }}>
             <div
               style={{
                 display: "flex",
                 justifyContent: "space-between",
                 alignItems: "baseline",
-                marginBottom: 24,
+                marginBottom: 20,
                 gap: 16,
               }}
             >
-              <h2
-                style={{ fontSize: "1.1rem", fontWeight: 800, letterSpacing: "-0.02em" }}
-              >
-                Sample from the cohort
+              <h2 style={{ fontSize: "1rem", fontWeight: 800, letterSpacing: "-0.02em" }}>
+                Largest initiatives by goal
               </h2>
               <Link
                 href="/initiatives"
@@ -540,13 +560,14 @@ export default function HomePage() {
             </div>
 
             <div
+              className="preview-grid"
               style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(3, 1fr)",
                 gap: 10,
               }}
             >
-              {initiatives.slice(0, 3).map((ini) => {
+              {previewInitiatives.map((ini) => {
                 const iniClaims = claims.filter((c) => c.initiativeId === ini.id);
                 const iniVerified = iniClaims.filter(
                   (c) => c.status === "independently_verified" || c.status === "partially_supported",
@@ -556,17 +577,17 @@ export default function HomePage() {
                     key={ini.id}
                     href={`/initiative/${ini.slug}`}
                     className="card card-hover"
-                    style={{ display: "block", padding: "18px", textDecoration: "none" }}
+                    style={{ display: "block", padding: "16px", textDecoration: "none" }}
                   >
-                    <div style={{ fontWeight: 700, fontSize: "0.9rem", letterSpacing: "-0.01em", marginBottom: 6 }}>
+                    <div style={{ fontWeight: 700, fontSize: "0.88rem", letterSpacing: "-0.01em", marginBottom: 5, lineHeight: 1.3 }}>
                       {ini.shortTitle}
                     </div>
                     <p
                       style={{
-                        fontSize: "0.78rem",
+                        fontSize: "0.76rem",
                         color: "var(--text-muted)",
                         lineHeight: 1.5,
-                        marginBottom: 12,
+                        marginBottom: 10,
                         display: "-webkit-box",
                         WebkitLineClamp: 2,
                         WebkitBoxOrient: "vertical",
@@ -575,7 +596,7 @@ export default function HomePage() {
                     >
                       {ini.summary}
                     </p>
-                    <div style={{ marginBottom: 10 }}>
+                    <div style={{ marginBottom: 8 }}>
                       <FundingBar funding={ini.funding} />
                     </div>
                     <div
@@ -589,7 +610,7 @@ export default function HomePage() {
                     >
                       <StagePills stages={ini.stages} limit={1} />
                       <span>
-                        {iniVerified}/{iniClaims.length} claims verified
+                        {iniVerified}/{iniClaims.length} claims
                       </span>
                     </div>
                   </a>
@@ -601,19 +622,24 @@ export default function HomePage() {
 
         {/* ── COMMUNITY ASK ────────────────────────────────────────────────── */}
         <section>
-          <div className="page-wrap" style={{ paddingTop: 64, paddingBottom: 64 }}>
+          <div className="page-wrap" style={{ paddingTop: 56, paddingBottom: 72 }}>
             <CommunityAsk />
           </div>
         </section>
+
       </main>
 
       <SiteFooter />
 
       <style>{`
-        @media (max-width: 900px) {
+        @media (max-width: 860px) {
           .hero-grid { grid-template-columns: 1fr !important; }
+          .hero-grid > div:last-child { display: none; }
         }
-        @media (max-width: 700px) {
+        @media (max-width: 720px) {
+          .feature-grid { grid-template-columns: 1fr 1fr !important; }
+        }
+        @media (max-width: 540px) {
           .feature-grid { grid-template-columns: 1fr !important; }
           .preview-grid { grid-template-columns: 1fr !important; }
         }
