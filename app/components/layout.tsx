@@ -65,6 +65,7 @@ export function SiteHeader() {
         {/* Nav */}
         <nav style={{ display: "flex", alignItems: "center", gap: 2 }}>
           <Link href="/initiatives" style={navLinkStyle}>Browse</Link>
+          <Link href="/for-me" style={navLinkStyle}>For Me</Link>
           <Link href="/explore" style={navLinkStyle}>Explore</Link>
           <Link href="/methodology" style={navLinkStyle}>Methodology</Link>
           <a
@@ -126,6 +127,7 @@ export function SiteFooter() {
         <div style={{ display: "flex", flexDirection: "column", gap: 6, alignItems: "flex-end" }}>
           {[
             { label: "Browse initiatives", href: "/initiatives", external: false },
+            { label: "For Me — personalised suggestions", href: "/for-me", external: false },
             { label: "Explore — overlap & heatmap", href: "/explore", external: false },
             { label: "Methodology", href: "/methodology", external: false },
             { label: "Our TheDAO initiative ↗", href: THEDAO_INITIATIVE_URL, external: true },

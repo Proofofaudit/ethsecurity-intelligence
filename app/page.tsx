@@ -150,6 +150,25 @@ export default function HomePage() {
                   Browse {initiatives.length} initiatives →
                 </Link>
                 <Link
+                  href="/for-me"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 8,
+                    padding: "12px 24px",
+                    borderRadius: "var(--r)",
+                    background: "var(--teal-bg)",
+                    color: "var(--teal)",
+                    fontSize: "0.95rem",
+                    fontWeight: 700,
+                    textDecoration: "none",
+                    border: "1px solid var(--teal-border)",
+                    letterSpacing: "-0.01em",
+                  }}
+                >
+                  Suggestions for me →
+                </Link>
+                <Link
                   href="/explore"
                   style={{
                     display: "inline-flex",
