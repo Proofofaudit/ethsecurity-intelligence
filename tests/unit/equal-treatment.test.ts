@@ -42,6 +42,7 @@ const ALLOWED: Record<string, { name: number; ident: number; reason: string }> =
   "lib/skills/build.ts": { name: 2, ident: 0, reason: "Disclosure lines in generated research briefs" },
   "lib/skills/context.ts": { name: 0, ident: 2, reason: "Names the Proof of Audits initiative in the brief's disclosure" },
   "scripts/screenshots.ts": { name: 0, ident: 2, reason: "Captures the dossier with the disclosure note for docs/screenshots (import + find)" },
+  "app/page.tsx": { name: 1, ident: 2, reason: "Owner decision (29 Nov 2026): the Home claim-check example is the Proof of Audits initiative (import + selection)" },
   "mcp/server.ts": { name: 1, ident: 3, reason: "Disclosure in MCP server instructions and on the organization profile" },
 };
 
@@ -110,7 +111,8 @@ describe("static scan: no special treatment of Proof of Audits in code", () => {
   });
 
   it("never mentions Proof of Audits in the Home, name search, card, dossier team, Teams or Developers files", () => {
-    const files = ["app/page.tsx", "app/teams/page.tsx", "app/dev/page.tsx", "components/home/", "components/dossier/team-research.tsx", "components/ui/initiative-card.tsx", "components/initiatives/", "lib/team/", "lib/search/"];
+    // app/page.tsx is excluded for the owner-approved claim-check example listed in ALLOWED.
+    const files = ["app/teams/page.tsx", "app/dev/page.tsx", "components/home/", "components/dossier/team-research.tsx", "components/ui/initiative-card.tsx", "components/initiatives/", "lib/team/", "lib/search/"];
     const inNew = hits.filter((h) => files.some((f) => h.file === f || (f.endsWith("/") && h.file.startsWith(f))));
     expect(inNew.map((h) => `${h.file}:${h.line}`)).toEqual([]);
   });

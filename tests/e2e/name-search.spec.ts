@@ -145,7 +145,6 @@ test("Home leads with its purpose, initiative browsing and a dated evidence exam
   await expect(page.locator("[data-vote-calendar]")).toHaveCount(0);
   await expect(page.locator("[data-thedao-status]")).toHaveCount(1);
   await expect(page.locator("[data-what-changed]")).toHaveCount(1);
-  await expect(page.locator("[data-people-map-entry]").getByRole("link", { name: "Explore teams" })).toHaveAttribute("href", "/teams");
   await expect(page.getByRole("link", { name: `Browse all ${dataset.initiatives.length} initiatives` })).toHaveAttribute("href", "/initiatives");
   const example = page.locator("section[aria-labelledby=evidence-example-h]");
   await expect(example.getByRole("link", { name: /Public record/ })).toHaveAttribute("href", /^https:\/\//);

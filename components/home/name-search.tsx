@@ -74,8 +74,7 @@ export function NameSearch({ holders, index, total, workMatches, workReviews, to
           className="h-11 w-full min-w-0 rounded-sm border border-rule-2 bg-paper px-3 text-base text-ink focus:border-accent disabled:cursor-not-allowed disabled:border-rule-2 disabled:text-ink-3"
         />
         <p id={`${id}-help`} className="mt-1.5 text-sm text-ink-3">
-          {holders ? <>Searches the <span className="num">{holders.length}</span> holders TheDAO named in public posts.</> : "Searches a public list of badge holders."}{" "}
-          Matching runs in your browser. What you type is not sent anywhere or stored.
+          Runs in your browser. Nothing you type is sent or stored.
         </p>
       </div>
 
@@ -122,11 +121,10 @@ export function NameSearch({ holders, index, total, workMatches, workReviews, to
               id={`${id}-doc`}
               title="Documented connections"
               count={documented.reduce((n, g) => n + g.cards.length, 0)}
-              intro="Records that name this holder, the organization they list, or their public accounts."
               testId="documented"
             >
               {documented.length === 0 ? (
-                <p className="text-sm text-ink-2" data-name-search-state="no-link">No initiative record names {chosen.name}, a listed organization or a listed account.</p>
+                <p className="text-sm text-ink-2" data-name-search-state="no-link">None found for {chosen.name}.</p>
               ) : (
                 <div className="space-y-5">
                   {documented.map((g) => <ConnectionCards key={g.key} group={g} idBase={id} />)}
@@ -149,7 +147,6 @@ export function NameSearch({ holders, index, total, workMatches, workReviews, to
               id={`${id}-work`}
               title="Related initiatives based on public work"
               count={relatedWork.length}
-              intro="Each item names the holder's public work, says what it shares with the proposal, and links to the proposal passage."
               testId="public-work"
             >
               {relatedWork.length > 0 ? <RelatedPublicWork matches={relatedWork} checkedOn={review?.checkedOn} /> : <NoWorkMatch review={review} />}
@@ -182,13 +179,12 @@ function HolderHeader({ holder, review }: { holder: BadgeHolder; review?: Public
   );
 }
 
-function ResultSection({ id, title, count, intro, testId, children }: { id: string; title: string; count: number; intro: string; testId: string; children: React.ReactNode }) {
+function ResultSection({ id, title, count, testId, children }: { id: string; title: string; count: number; testId: string; children: React.ReactNode }) {
   return (
     <section aria-labelledby={id} data-result-section={testId} className="rounded-md border border-rule bg-paper px-4 py-4 sm:px-5">
-      <h3 id={id} className="text-base font-semibold text-ink">
+      <h3 id={id} className="mb-3 text-base font-semibold text-ink">
         {title} <span className="num font-normal text-ink-3">{count}</span>
       </h3>
-      <p className="mt-1 mb-4 max-w-[70ch] text-sm text-ink-3">{intro}</p>
       {children}
     </section>
   );
@@ -214,9 +210,9 @@ function ConnectionCards({ group, idBase }: { group: ConnectionGroup; idBase: st
 function NoWorkMatch({ review }: { review?: PublicWorkReview }) {
   if (!review) return <p className="text-sm text-ink-2">No public-work review is recorded for this listing.</p>;
   const message = {
-    sources_checked: "The sources below were checked. None showed public work that a proposal's text shares, so no related initiative is listed.",
-    identity_unconfirmed: "Only the badge announcement could be tied to this listing. No public professional profile was confirmed, so no work is attributed.",
-    sources_unavailable: "Some sources could not be reached, so no related initiative is listed.",
+    sources_checked: "None found in the sources checked:",
+    identity_unconfirmed: "No public work profile found. Checked:",
+    sources_unavailable: "Some sources could not be reached. Checked:",
   }[review.status];
   return (
     <div className="text-sm text-ink-2" data-name-search-state="no-work">
@@ -280,8 +276,7 @@ function TopicSuggestions({ topics, items }: { topics: NonNullable<PublicWorkRev
         Initiatives on the topics of their public work <span className="num font-normal text-ink-3">{items.length}</span>
       </h3>
       <p className="mt-1 max-w-[75ch] text-sm text-ink-2">
-        {topics.basis} Each initiative below is in a related official category and its official text uses a term from that work. A shared topic is a starting point, not a connection.{" "}
-        <ExternalLink href={topics.sourceUrl}>Profile source</ExternalLink>
+        {topics.basis} <ExternalLink href={topics.sourceUrl}>Source</ExternalLink>
       </p>
       <ul className="mt-3 divide-y divide-rule border-t border-rule" data-topic-suggestions>
         {items.map((s) => (
@@ -306,8 +301,7 @@ function ProfileTopics({ topics, entries }: { topics: NonNullable<PublicWorkRevi
     <section aria-label="Topics related to their public profile" data-result-section="topics" className="rounded-md border border-rule bg-paper-2 px-4 py-4 sm:px-5">
       <h3 className="text-base font-semibold text-ink">Topics to browse</h3>
       <p className="mt-1 text-sm text-ink-2">
-        {topics.basis} These official categories cover that kind of work. A shared topic is a starting point, not a connection.{" "}
-        <ExternalLink href={topics.sourceUrl}>Profile source</ExternalLink>
+        {topics.basis} <ExternalLink href={topics.sourceUrl}>Source</ExternalLink>
       </p>
       <div className="mt-3 space-y-3">
         {chosen.map((entry) => (
@@ -328,7 +322,6 @@ function BrowseByTopic({ topics, total }: { topics: TopicEntry[]; total: number 
   return (
     <section aria-label="Browse by topic" data-browse-topics className="rounded-md border border-rule bg-paper-2 px-4 py-4 sm:px-5">
       <h3 className="text-base font-semibold text-ink">Browse by topic</h3>
-      <p className="mt-1 text-sm text-ink-2">Each official category opens its initiatives, alphabetical. An initiative can be in more than one category.</p>
       <ul className="mt-3 flex flex-wrap gap-2">
         {topics.map((t) => (
           <li key={t.slug}>
