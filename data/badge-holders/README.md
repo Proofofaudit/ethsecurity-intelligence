@@ -43,8 +43,24 @@ The page shows an overlap only when it can link the authorship record and locate
 
 The current worksheet of the supplied badge-holder directory has 200 entries. Each matched exactly one public roster row by X handle or full name. The previous-holders worksheet contained only headers. The directory was used to locate public sources. The workbook and its contact columns are excluded from the repository and database.
 
-`public-work-reviews.json` records an initial public-source lookup for every roster entry. This pass checked public web results, attributable GitHub portfolios and relevant Devcon records, with individual checks of published papers, maintained projects and other cited work for the displayed matches. A GitHub or conference handle must be linked by a public identity record or the roster. An empty match list can reflect incomplete work coverage, an identity that could not be confirmed, or an unavailable source.
+`public-work-reviews.json` has one record per roster entry. Counts on 29 Nov 2026, recomputed by `tests/unit/public-work.test.ts` through `lib/search/coverage.ts` and shown in the Home data-status area:
 
-To continue, update the holder's existing record. Retain one normalized key per roster entry, using the X handle or `name:` followed by the normalized name for holders without an X handle. A match needs an attributable public work URL, an identity source, a specific proposal phrase and a plain-language explanation of what they share. Use separate entries when distinct past work relates to the same initiative. The site groups those entries in one card. Keep the check date current and omit contact details, inferred affiliations and voting preferences.
+| Measure | Listings |
+| --- | --- |
+| Listings | 200 |
+| Checked at least one source beyond the badge announcement | 179 |
+| Badge announcement only (recorded lookup, no professional source confirmed) | 21 |
+| Related initiatives based on public work (past-work records or standard authorship) | 57 |
+| Topics to browse from the public profile | 144 |
 
-The site serves the checked-in records and matches the typed name in the browser. Atlas can hold a versioned backup in `ethsecurity_intelligence.badge_holder_public_work`. Keep the repo and backup on the same revision when updating the research. The unit test `tests/unit/public-work.test.ts` checks all 200 keys and the proposal text behind each match.
+A record has three kinds of content:
+
+- **Sources.** The badge announcement, plus each public source checked: the holder's own X profile (bio and linked website), GitHub accounts, professional sites, Devcon speaker records and EIP author lists. A GitHub or conference handle counts only when a public identity record or the roster links it to the listing.
+- **Matches.** Each needs an attributable public work URL, an identity source, a phrase present in the published proposal (`proposalAnchor`) and a plain-language reason. The site links the phrase as a passage of the official proposal. An affiliation the holder lists on their own profile (for example SEAL) can support a match with the organization's own proposal, and the reason says so. Use separate entries when distinct work relates to the same initiative; the site groups them in one item.
+- **Topics.** Official categories that cover the kind of work the public profile describes, with that description (`basis`) and its source. Topics are a browsing aid, never a match. A record without a profile that describes professional work has no topics.
+
+Documented connections are computed, not stored: the same organization, the same GitHub account, an organization named in a proposal's "The team" section, or a name, handle or pledge record. Organizations and websites in the CSV come from the holder's own public profile.
+
+To continue, update the holder's existing record. Retain one normalized key per roster entry, using the X handle or `name:` followed by the normalized name for holders without an X handle. Keep the check date current and omit contact details, inferred affiliations and voting preferences.
+
+The site serves the checked-in records and matches the typed name in the browser. `npm run db:public-work` backs up the file to `ethsecurity_intelligence.badge_holder_public_work` in MongoDB, one document per holder under a content revision, and reads the revision back to verify it. Re-running with unchanged records writes nothing. Keep the repo and backup on the same revision when updating the research.

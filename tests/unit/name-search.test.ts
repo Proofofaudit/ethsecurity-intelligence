@@ -10,7 +10,7 @@ import type { Dataset } from "@/lib/domain/schemas";
 import { canShowDirectly, editDistance, matchHolders, normalizeHandle, parseBadgeHolderCsv, PUBLIC_COLUMNS, type BadgeHolder } from "@/lib/search/badge-holders";
 import { badgesFor, buildCardData, type CardData } from "@/lib/search/card-data";
 import { buildSearchIndex } from "@/lib/search/build";
-import { connectionsFor, GROUP_LABEL, GROUP_ORDER, sameOrganisation, type IndexInitiative, type SearchIndex } from "@/lib/search/connections";
+import { connectionsFor, DOCUMENTED_GROUPS, GROUP_LABEL, GROUP_ORDER, namesOrganisation, sameOrganisation, type IndexInitiative, type SearchIndex } from "@/lib/search/connections";
 import { loadBadgeHolders } from "@/lib/search/server";
 import type { TeamResearchFile } from "@/lib/team/types";
 
@@ -158,14 +158,24 @@ describe("grouping", () => {
   const alex = holders[0]!;
   const groups = connectionsFor(alex, index);
 
-  it("orders groups Your organisation, Your repos, Your security area, Public connections", () => {
-    expect(GROUP_ORDER.map((k) => GROUP_LABEL[k])).toEqual(["Your organisation", "Your repos", "Your security area", "Public connections"]);
-    expect(groups.map((g) => g.label)).toEqual(["Your organisation", "Your repos", "Your security area"]);
+  it("orders record-based groups first and the shared-category group last", () => {
+    expect(GROUP_ORDER.map((k) => GROUP_LABEL[k])).toEqual(["Same organization", "Same GitHub account", "Organization named in the proposal", "Named in team, link or pledge records", "Same category as a connected initiative"]);
+    expect(groups.map((g) => g.key)).toEqual(["organisation", "repos", "area"]);
+    expect(DOCUMENTED_GROUPS).not.toContain("area");
+  });
+
+  it("places an organization named in a proposal's team section, with a passage link", () => {
+    const named = connectionsFor({ ...holders[1]!, organisation: "Sample Audits" }, { initiatives: [ini("n1", "Named", { namedOrganizations: [{ name: "Sample Audits", section: "“The team”" }] })] });
+    expect(named.map((g) => g.key)).toEqual(["named"]);
+    expect(named[0]!.cards[0]!.evidence[0]!.url).toBe("https://initiatives.example.invalid/n1#:~:text=Sample%20Audits");
+    expect(namesOrganisation("Backed by Sample Audits.", "Sample Audits")).toBe(true);
+    expect(namesOrganisation("Backed by SampleAuditsX.", "SampleAudits")).toBe(false);
+    expect(namesOrganisation("The Labs team", "Labs")).toBe(false);
   });
 
   it("sorts cards alphabetically inside each group", () => {
     expect(groups[0]!.cards.map((c) => c.card.displayTitle)).toEqual(["Alpha", "Zeta"]);
-    expect(groups[2]!.cards.map((c) => c.card.displayTitle)).toEqual(["Area Alpha", "Area Beta"]);
+    expect(groups.find((g) => g.key === "area")!.cards.map((c) => c.card.displayTitle)).toEqual(["Area Alpha", "Area Beta"]);
   });
 
   it("gives every card one why-line and at least one evidence link, and lists an initiative once", () => {
@@ -217,6 +227,14 @@ describe("real dataset index", () => {
     for (const c of repoGroup!.cards) expect(c.evidence[0]!.url).toContain("github.com/");
     const org = connectionsFor({ ...gh, github: "", organisation: "Blossom Labs" }, idx);
     expect(org[0]!.key).toBe("organisation");
+  });
+
+  it("looks for listed organizations only in each proposal's team section", () => {
+    const named = buildSearchIndex(d, null, undefined, [{ organisation: "HackenProof" }, { organisation: "L2BEAT" }]);
+    const slugs = (name: string) => named.initiatives.filter((i) => i.namedOrganizations?.some((m) => m.name === name)).map((i) => i.card.slug);
+    expect(slugs("HackenProof")).toEqual(["forensiq-faster-ethereum-incident-response-through-evidence"]);
+    // L2BEAT is cited as a data source and a model in several proposals, never in a team section.
+    expect(slugs("L2BEAT")).toEqual([]);
   });
 });
 

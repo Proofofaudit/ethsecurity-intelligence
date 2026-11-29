@@ -1,20 +1,16 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { ONBOARDING_STEPS } from "@/components/home/onboarding";
 import { ALLOWED_LOGO_SOURCES, letterMark, LOGOS, logoFor } from "@/lib/team/logos";
 import { DELIVERY_BADGE_LABEL, EVIDENCE_BADGE_LABEL } from "@/lib/search/badge-kinds";
 
 const read = (rel: string) => readFileSync(path.resolve(import.meta.dirname, "../..", rel), "utf8");
 
 describe("Wave B look", () => {
-  it("onboarding has the four steps in order", () => {
-    expect(ONBOARDING_STEPS.map((s) => s.text)).toEqual([
-      "Type your name or X handle",
-      "See documented team connections and proposals related to public work",
-      "Open a dossier to see public evidence and past delivery",
-      "Voting happens only on TheDAO's site, this tool never sees your vote",
-    ]);
+  it("Home has no step-by-step intro: the three task cards explain what to do", () => {
+    const page = read("app/page.tsx");
+    expect(page).not.toMatch(/Onboarding|How this works/);
+    for (const task of ["Check what a proposal can substantiate", "Compare initiatives", "See what changed"]) expect(page).toContain(task);
   });
 
   it("badge labels are the specified words", () => {
@@ -44,7 +40,7 @@ describe("Wave B look", () => {
   });
 
   it("the new UI files contain no em dash", () => {
-    for (const f of ["components/home/name-search.tsx", "components/home/onboarding.tsx", "components/ui/initiative-card.tsx", "components/ui/badges.tsx", "components/dossier/team-research.tsx", "lib/search/connections.ts", "data/badge-holders/README.md"]) {
+    for (const f of ["components/home/name-search.tsx", "app/page.tsx", "lib/search/coverage.ts", "components/ui/initiative-card.tsx", "components/ui/badges.tsx", "components/dossier/team-research.tsx", "lib/search/connections.ts", "data/badge-holders/README.md"]) {
       expect(read(f), f).not.toContain("\u2014");
     }
   });

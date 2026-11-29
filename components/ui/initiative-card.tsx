@@ -26,8 +26,8 @@ export function Logo({ card, className }: { card: Pick<CardData, "logo" | "organ
  * One initiative card: logo or letter mark, short title, organization, optional why-line,
  * evidence badge row, a link to live funding on TheDAO, affiliation flag and dossier link. No summary paragraph.
  */
-export function InitiativeCard({ card, why, evidence, actions, className, headingLevel = 3 }: { card: CardData; why?: string; evidence?: EvidenceLink[]; actions?: ReactNode; className?: string; headingLevel?: 3 | 4 }) {
-  const Heading = headingLevel === 3 ? "h3" : "h4";
+export function InitiativeCard({ card, why, evidence, actions, className, headingLevel = 3 }: { card: CardData; why?: string; evidence?: EvidenceLink[]; actions?: ReactNode; className?: string; headingLevel?: 3 | 4 | 5 }) {
+  const Heading = (["h3", "h4", "h5"] as const)[headingLevel - 3]!;
   return (
     <article className={cn("flex h-full min-w-0 flex-col gap-3 rounded-md border border-rule bg-paper p-4 sm:p-5", className)} data-initiative-card={card.slug} aria-label={card.displayTitle}>
       <div className="flex items-start gap-3">

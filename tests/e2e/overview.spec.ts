@@ -3,7 +3,8 @@ import { dataset, expectNoHorizontalOverflow, isMobile, statValue } from "./help
 
 test("overview figures equal the values computed from the published dataset", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { level: 1 })).toContainText(`${dataset.initiatives.length} security initiatives`);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Review Ethereum security proposals");
+  await expect(page.locator("main header p").first()).toContainText(`${dataset.initiatives.length} initiatives`);
   expect(dataset.initiatives.length).toBe(55);
   expect(new Set(dataset.initiatives.map((i) => i.id)).size).toBe(55);
 

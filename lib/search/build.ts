@@ -2,11 +2,19 @@
 import type { Dataset } from "@/lib/domain/schemas";
 import type { Logo } from "@/lib/team/logos";
 import type { TeamResearchFile } from "@/lib/team/types";
-import { normalizeHandle } from "./badge-holders";
+import { normalizeHandle, type BadgeHolder } from "./badge-holders";
 import { buildCardData } from "./card-data";
-import { githubHandleOf, hostOf, xHandleOf, type IndexInitiative, type SearchIndex } from "./connections";
+import { githubHandleOf, hostOf, namesOrganisation, sameOrganisation, xHandleOf, type IndexInitiative, type SearchIndex } from "./connections";
 
-export function buildSearchIndex(d: Dataset, team: TeamResearchFile | null, logos?: Readonly<Record<string, Logo>>): SearchIndex {
+/**
+ * `holders` supplies the organizations to look for in the proposal's "The team" section, the
+ * section where applicants describe who does the work and who backs it. Citations elsewhere (a
+ * data source, a model to follow) are not connections. Only organizations listed on the public
+ * roster are checked, and an initiative whose own organization already matches is left to the
+ * "Same organization" group.
+ */
+export function buildSearchIndex(d: Dataset, team: TeamResearchFile | null, logos?: Readonly<Record<string, Logo>>, holders: readonly Pick<BadgeHolder, "organisation">[] = []): SearchIndex {
+  const listedOrganisations = [...new Set(holders.map((h) => h.organisation.trim()).filter(Boolean))].sort();
   const cards = new Map(buildCardData(d, team, logos).map((c) => [c.id, c]));
   const orgs = new Map(d.organizations.map((o) => [o.id, o]));
   const initiatives = d.initiatives.map((i): IndexInitiative => {
@@ -28,6 +36,12 @@ export function buildSearchIndex(d: Dataset, team: TeamResearchFile | null, logo
         sourceUrl: m.handles[0]?.url ?? m.pastWork[0]?.url ?? i.url,
       });
     }
+    const ownNames = [...(org ? [org.name, ...org.names] : []), ...(i.recipientTeam ? [i.recipientTeam] : [])];
+    const teamSections = i.sections.filter((s) => s.heading === "The team");
+    const namedOrganizations = listedOrganisations.flatMap((name) => {
+      if (ownNames.some((own) => sameOrganisation(name, own))) return [];
+      return teamSections.some((s) => namesOrganisation(s.markdown, name)) ? [{ name, section: "“The team”" }] : [];
+    });
     const links = [...i.links, ...i.textLinks.map((l) => l.url), ...(i.recipientUrl ? [i.recipientUrl] : [])];
     return {
       card: cards.get(i.id)!,
@@ -39,6 +53,7 @@ export function buildSearchIndex(d: Dataset, team: TeamResearchFile | null, logo
       people,
       backers: d.pledges.filter((p) => p.initiativeId === i.id).map((p) => ({ company: p.company, sourceUrl: p.url ?? i.url })),
       linkedXHandles: [...new Set(links.map(xHandleOf).filter((h): h is string => !!h))],
+      ...(namedOrganizations.length ? { namedOrganizations } : {}),
     };
   });
   return { initiatives };

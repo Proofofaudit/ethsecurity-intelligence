@@ -31,57 +31,112 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/0xEVom"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xEV_om"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes AI tooling for smart contract audits.",
+      "sourceUrl": "https://x.com/0xEV_om"
+    }
   },
   {
     "holder": "0xkaden",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xKaden"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes EVM security research at Spearbit and Cantina.",
+      "sourceUrl": "https://x.com/0xKaden"
+    }
   },
   {
     "holder": "0xpetern",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xpetern"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes Web3 security research and audit contest results.",
+      "sourceUrl": "https://x.com/0xpetern"
+    }
   },
   {
     "holder": "0xquintus",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xquintus"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes work at Flashbots.",
+      "sourceUrl": "https://x.com/0xquintus"
+    }
   },
   {
     "holder": "0xquit",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xQuit"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes Solidity development and auditing.",
+      "sourceUrl": "https://x.com/0xQuit"
+    }
   },
   {
     "holder": "0xrajeev",
@@ -91,9 +146,21 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/0xrajeev.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xRajeev"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "research-education"
+      ],
+      "basis": "Their public profile describes Ethereum security education at Secureum and past work on Slither.",
+      "sourceUrl": "https://x.com/0xRajeev"
+    }
   },
   {
     "holder": "0xrubes",
@@ -103,9 +170,21 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/0xrubes"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/0xrubes"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes wallet implementation security at Quantstamp and co-authoring ERC-6900.",
+      "sourceUrl": "https://x.com/0xrubes"
+    }
   },
   {
     "holder": "0xzak",
@@ -155,9 +234,21 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/Raiders0786"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/__Raiders"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "research-education"
+      ],
+      "basis": "Their public profile describes security engineering and founding Web3Sec, a security testing service.",
+      "sourceUrl": "https://x.com/__Raiders"
+    }
   },
   {
     "holder": "_mixy1",
@@ -171,9 +262,20 @@
       {
         "label": "Public professional site",
         "url": "https://mixy.one/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/_mixy1"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at OtterSec.",
+      "sourceUrl": "https://x.com/_mixy1"
+    }
   },
   {
     "holder": "adria0",
@@ -194,14 +296,29 @@
   {
     "holder": "adrianhetman",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/adrianhetman"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://adrianhetman.xyz"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes managed security services at Halborn.",
+      "sourceUrl": "https://x.com/adrianhetman"
+    }
   },
   {
     "holder": "alcueca",
@@ -226,26 +343,61 @@
   {
     "holder": "alex0ppg",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/alex0ppg"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security services at Omniscia.",
+      "sourceUrl": "https://x.com/alex0ppg"
+    }
   },
   {
     "holder": "alexberegszaszi",
     "checkedOn": "2026-11-29",
-    "status": "sources_unavailable",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/alexberegszaszi"
+      },
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/axic"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "source-level-debugging-for-solidity-ethdebug-in-solc-2",
+        "work": "Solidity compiler",
+        "workUrl": "https://github.com/argotorg/solidity",
+        "identityUrl": "https://github.com/axic",
+        "proposalAnchor": "implementing the ethdebug format directly in solc",
+        "reason": "His public X profile lists past work as Solidity co-lead, and GitHub account axic contributes to the Solidity compiler. This proposal adds ethdebug output to solc."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "compilers"
+      ],
+      "basis": "Their public profile describes past work as Solidity co-lead.",
+      "sourceUrl": "https://x.com/alexberegszaszi"
+    }
   },
   {
     "holder": "alextnetto",
@@ -259,45 +411,114 @@
       {
         "label": "Public professional site",
         "url": "https://alexnet.to/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/alextnetto"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes founding Blockful and Anticapture.",
+      "sourceUrl": "https://x.com/alextnetto"
+    }
   },
   {
     "holder": "andykoo",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/andykoo"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Hexens.",
+      "sourceUrl": "https://x.com/andykoo"
+    }
   },
   {
     "holder": "anishmohammed",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/anishmohammed"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes cryptographic infrastructure.",
+      "sourceUrl": "https://x.com/anishmohammed"
+    }
   },
   {
     "holder": "arik_g",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/arik_g"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "independent-attestations-for-the-erc-7730-descriptors-of-eth",
+        "work": "ERC-7730, clear signing standard",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7730",
+        "identityUrl": "https://x.com/arik_g",
+        "proposalAnchor": "the ERC-7730 clear signing descriptors",
+        "reason": "The ERC-7730 page lists Arik Galansky as an author, and his public X profile names him as a co-author. This RFP pays for independent review of ERC-7730 descriptors."
+      },
+      {
+        "slug": "onay-local-signing-companion",
+        "work": "ERC-7730, clear signing standard",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7730",
+        "identityUrl": "https://x.com/arik_g",
+        "proposalAnchor": "ERC-7730 descriptors turn the verified ABI into readable intent",
+        "reason": "He is a listed author of ERC-7730. Onay uses ERC-7730 descriptors to show readable transaction intent before signing."
+      },
+      {
+        "slug": "ostros-an-open-source-hardware-wallet-on-crossbar-s-security",
+        "work": "ERC-7730, clear signing standard",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7730",
+        "identityUrl": "https://x.com/arik_g",
+        "proposalAnchor": "Ostros shows Ethereum transactions in plain language (ERC-7730)",
+        "reason": "He is a listed author of ERC-7730. This hardware wallet proposal uses ERC-7730 for clear signing."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes clear signing and co-authoring ERC-7730.",
+      "sourceUrl": "https://x.com/arik_g"
+    }
   },
   {
     "holder": "aviggiano",
@@ -328,21 +549,61 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/banescusebi"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/banescusebi"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes Web3 security audits at Adevar Labs.",
+      "sourceUrl": "https://x.com/banescusebi"
+    }
   },
   {
     "holder": "bax1337",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/bax1337"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/bax1337",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this proposal for open security guidance."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/bax1337",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this threat intelligence proposal."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response",
+        "opsec"
+      ],
+      "basis": "Their public profile describes chain safety work with SEAL.",
+      "sourceUrl": "https://x.com/bax1337"
+    }
   },
   {
     "holder": "bernd_eth",
@@ -356,9 +617,20 @@
       {
         "label": "Public professional site",
         "url": "https://www.berndartmueller.com"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/bernd_eth"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes bug hunting across EVM and other smart contract platforms.",
+      "sourceUrl": "https://x.com/bernd_eth"
+    }
   },
   {
     "holder": "bl4ckb1rd71",
@@ -372,69 +644,140 @@
       {
         "label": "Public professional site",
         "url": "https://engn33r.com"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/bl4ckb1rd71"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security at VectorSec and past yAudit work.",
+      "sourceUrl": "https://x.com/bl4ckb1rd71"
+    }
   },
   {
     "holder": "blocksec",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/blocksec"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security engineering at Eigen Labs.",
+      "sourceUrl": "https://x.com/blocksec"
+    }
   },
   {
     "holder": "chasethelight99",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/ChaseTheLight99"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes building the LightChaser automated audit bot.",
+      "sourceUrl": "https://x.com/ChaseTheLight99"
+    }
   },
   {
     "holder": "chris_19061976",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/chris_19061976"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract auditing.",
+      "sourceUrl": "https://x.com/chris_19061976"
+    }
   },
   {
     "holder": "claudijd",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/claudijd"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://asymmetric.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes bug hunting and Web3 and AI security at Asymmetric Research.",
+      "sourceUrl": "https://x.com/claudijd"
+    }
   },
   {
     "holder": "code2042",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/code2042"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "opsec"
+      ],
+      "basis": "Their public profile describes penetration testing and cybersecurity.",
+      "sourceUrl": "https://x.com/code2042"
+    }
   },
   {
     "holder": "cvhessert",
@@ -448,33 +791,72 @@
       {
         "label": "Public professional site",
         "url": "https://cvh.sh/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/cvhessert"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "opsec",
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes security leadership at Polygon Labs.",
+      "sourceUrl": "https://x.com/cvhessert"
+    }
   },
   {
     "holder": "cyberboyindia",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/cyberboyIndia"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://credshields.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract security at CredShields and OWASP smart contract security.",
+      "sourceUrl": "https://x.com/cyberboyIndia"
+    }
   },
   {
     "holder": "defisafety",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/defisafety"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "defi",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes safety reviews of DeFi protocols.",
+      "sourceUrl": "https://x.com/defisafety"
+    }
   },
   {
     "holder": "devtooligan",
@@ -484,81 +866,184 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/devtooligan"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/devtooligan"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Spearbit and yAudit and AI security tooling.",
+      "sourceUrl": "https://x.com/devtooligan"
+    }
   },
   {
     "holder": "dmytromatviiv",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/DmytroMatviiv"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://hackenproof.com/"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes bug bounty and crowdsourced audits at HackenProof.",
+      "sourceUrl": "https://x.com/DmytroMatviiv"
+    }
   },
   {
     "holder": "dobsec",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/dobsec"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes cryptocurrency security and support against human trafficking.",
+      "sourceUrl": "https://x.com/dobsec"
+    }
   },
   {
     "holder": "draiakoo",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Draiakoo"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract auditing at CodeHawks and OpenZeppelin.",
+      "sourceUrl": "https://x.com/Draiakoo"
+    }
   },
   {
     "holder": "drasticwm",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/DrasticWM"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at yAudit and Spearbit.",
+      "sourceUrl": "https://x.com/DrasticWM"
+    }
   },
   {
     "holder": "drdr_zz",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/drdr_zz"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://composable-security.com"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/drdr_zz",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this proposal for open security guidance."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/drdr_zz",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this threat intelligence proposal."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "opsec"
+      ],
+      "basis": "Their public profile describes smart contract and off-chain audits at Composable Security.",
+      "sourceUrl": "https://x.com/drdr_zz"
+    }
   },
   {
     "holder": "duha_real",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/duha_real"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at zkSecurity.",
+      "sourceUrl": "https://x.com/duha_real"
+    }
   },
   {
     "holder": "e330acid",
@@ -575,14 +1060,34 @@
   {
     "holder": "eduadiez",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/eduadiez"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "keep-eth-infraops-open-secure-resilient-validator-operation",
+        "work": "DAppNode",
+        "workUrl": "https://github.com/dappnode",
+        "identityUrl": "https://x.com/eduadiez",
+        "proposalAnchor": "secure and resilient Ethereum node operations",
+        "reason": "His public X profile lists him as a DAppNode co-founder, and GitHub account eduadiez contributes to DAppNode. DAppNode packages software for running Ethereum nodes. ValOS covers node operations security."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes co-founding DAppNode.",
+      "sourceUrl": "https://x.com/eduadiez"
+    }
   },
   {
     "holder": "elliot0x",
@@ -596,9 +1101,20 @@
       {
         "label": "Public professional site",
         "url": "https://elliotfriedman.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/elliot0x"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract building at Solidity Labs.",
+      "sourceUrl": "https://x.com/elliot0x"
+    }
   },
   {
     "holder": "eternauta1337",
@@ -612,9 +1128,20 @@
       {
         "label": "Public professional site",
         "url": "https://eternauta.exe.xyz"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/eternauta1337"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract development.",
+      "sourceUrl": "https://x.com/eternauta1337"
+    }
   },
   {
     "holder": "ethnicalinfo",
@@ -624,21 +1151,57 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/Ethnical"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/ethnicalinfo"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security engineering at OP Labs.",
+      "sourceUrl": "https://x.com/ethnicalinfo"
+    }
   },
   {
     "holder": "ethzed",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/ethzed"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://sigmaprime.io"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "reproducible-ethereum-clients-official-releases-that-anyone",
+        "work": "Lighthouse consensus client (Sigma Prime)",
+        "workUrl": "https://github.com/sigp/lighthouse",
+        "identityUrl": "https://x.com/ethzed",
+        "proposalAnchor": "Some client teams have started on their own, such as Reth and Lighthouse",
+        "reason": "His public X profile lists him as co-founder and director of Sigma Prime, which builds the Lighthouse client. This proposal names Lighthouse among the clients whose releases it would make reproducible."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes co-founding Sigma Prime.",
+      "sourceUrl": "https://x.com/ethzed"
+    }
   },
   {
     "holder": "feliam",
@@ -648,9 +1211,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/feliam"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/feliam"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes defending Web3 users from scams and exploits at Bitfinding.",
+      "sourceUrl": "https://x.com/feliam"
+    }
   },
   {
     "holder": "forefy",
@@ -664,21 +1238,52 @@
       {
         "label": "Public professional site",
         "url": "https://forefy.com"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/forefy"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "reusable-security-workflows-for-triage-of-vulnerability-repo",
+        "work": "Audit Wizard, open-source auditing agent harness",
+        "workUrl": "https://github.com/Auditware/auditwizard",
+        "identityUrl": "https://github.com/forefy",
+        "proposalAnchor": "existing tools, agent skills, automated checks and human review",
+        "reason": "GitHub account forefy contributes to Audit Wizard, an open-source harness for auditors who work with AI agents. This proposal studies how existing tools, agent skills and human review support vulnerability triage."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security engineering as CTO of Audit Wizard.",
+      "sourceUrl": "https://x.com/forefy"
+    }
   },
   {
     "holder": "formallyjon",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/FormallyJon"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification"
+      ],
+      "basis": "Their public profile describes formal methods tools at Veridise.",
+      "sourceUrl": "https://x.com/FormallyJon"
+    }
   },
   {
     "holder": "gallodasballo",
@@ -688,6 +1293,10 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/GalloDaSballo"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/GalloDaSballo"
       }
     ],
     "matches": [
@@ -707,7 +1316,14 @@
         "proposalAnchor": "invariant properties that check the economics",
         "reason": "The Bold review documents invariants for a lending protocol. RA2 proposes reusable lending-market and AMM invariants for automated tests."
       }
-    ]
+    ],
+    "topics": {
+      "categories": [
+        "fuzzing-testing"
+      ],
+      "basis": "Their public profile describes fuzzing and security research at Recon.",
+      "sourceUrl": "https://x.com/GalloDaSballo"
+    }
   },
   {
     "holder": "grandchildrice",
@@ -721,21 +1337,48 @@
       {
         "label": "Public professional site",
         "url": "https://linktr.ee/grandchildrice"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/grandchildrice"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes security research at Nyx Foundation.",
+      "sourceUrl": "https://x.com/grandchildrice"
+    }
   },
   {
     "holder": "hbbiok",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/hbbiok"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://okcontract.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes machine learning and formal verification at OKcontract.",
+      "sourceUrl": "https://x.com/hbbiok"
+    }
   },
   {
     "holder": "hudsonjameson",
@@ -749,9 +1392,38 @@
       {
         "label": "Public professional site",
         "url": "https://hudsonjameson.com/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Hudsonjameson"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/Hudsonjameson",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this proposal for open security guidance."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/Hudsonjameson",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this threat intelligence proposal."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "opsec",
+        "research-education"
+      ],
+      "basis": "Their public profile describes security work with CertiK and SEAL.",
+      "sourceUrl": "https://x.com/Hudsonjameson"
+    }
   },
   {
     "holder": "hughkarp",
@@ -852,21 +1524,73 @@
       {
         "label": "Public professional site",
         "url": "https://jinmo.github.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/jinmo123"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes vulnerability research at QED Audit and CTF competition.",
+      "sourceUrl": "https://x.com/jinmo123"
+    }
   },
   {
     "holder": "joe_vanloon",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/joe_vanloon"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://auditware.io/"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "opsec-ratings-coalition-to-build-maintain-an-l2beat-for-opse",
+        "work": "Auditware OpSec audits",
+        "workUrl": "https://auditware.io/",
+        "identityUrl": "https://x.com/joe_vanloon",
+        "proposalAnchor": "get at least 4 OpSec audit firms working together",
+        "reason": "His public X profile says he builds Audit Wizard and links to auditware.io. Auditware's site describes OpSec audits of keys, devices, pipelines and cloud. This RFP funds coordination among OpSec audit firms."
+      },
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "Auditware OpSec audits",
+        "workUrl": "https://auditware.io/",
+        "identityUrl": "https://x.com/joe_vanloon",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Auditware's site says its OpSec audit findings map to W3OS and the SEAL frameworks. This proposal maintains the SEAL Security Frameworks."
+      },
+      {
+        "slug": "reusable-security-workflows-for-triage-of-vulnerability-repo",
+        "work": "Audit Wizard, open-source auditing agent harness",
+        "workUrl": "https://github.com/Auditware/auditwizard",
+        "identityUrl": "https://x.com/joe_vanloon",
+        "proposalAnchor": "existing tools, agent skills, automated checks and human review",
+        "reason": "Audit Wizard is an open-source harness for auditors who work with AI agents on Ethereum protocols. This proposal studies how existing tools, agent skills and human review support vulnerability triage."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "opsec",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes OpSec audits and audit tooling at Auditware.",
+      "sourceUrl": "https://x.com/joe_vanloon"
+    }
   },
   {
     "holder": "josepbove",
@@ -876,69 +1600,158 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/JosepBove"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/josepbove"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract development.",
+      "sourceUrl": "https://x.com/josepbove"
+    }
   },
   {
     "holder": "julia27eth",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/julia27eth"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://zeroshadow.io"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL 911 volunteer work",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/julia27eth",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL 911, SEAL's emergency response channel. This proposal connects SEAL's incident response and intelligence work."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes incident investigation at ZeroShadow and SEAL 911.",
+      "sourceUrl": "https://x.com/julia27eth"
+    }
   },
   {
     "holder": "julianor",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/julianor"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://www.coinspect.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes security research at Coinspect.",
+      "sourceUrl": "https://x.com/julianor"
+    }
   },
   {
     "holder": "k_besic",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/k_besic"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes work at ChainSecurity.",
+      "sourceUrl": "https://x.com/k_besic"
+    }
   },
   {
     "holder": "kelsiemvn",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/kelsiemvn"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes research on governance, security and resilience of decentralized technology.",
+      "sourceUrl": "https://x.com/kelsiemvn"
+    }
   },
   {
     "holder": "kferles",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/KFerles"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://kferles.github.io"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes automated security tools at Veridise.",
+      "sourceUrl": "https://x.com/KFerles"
+    }
   },
   {
     "holder": "kirkthebarid",
@@ -955,14 +1768,25 @@
   {
     "holder": "krasniker",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/krasniker"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "opsec"
+      ],
+      "basis": "Their public profile describes information security leadership at StarkWare.",
+      "sourceUrl": "https://x.com/krasniker"
+    }
   },
   {
     "holder": "krlsmata",
@@ -988,9 +1812,20 @@
       {
         "label": "Public professional site",
         "url": "https://taek.tech"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/leekt216"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes smart account development at ZeroDev.",
+      "sourceUrl": "https://x.com/leekt216"
+    }
   },
   {
     "holder": "luckyluker2",
@@ -1007,26 +1842,53 @@
   {
     "holder": "m4rio_eth",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/m4rio_eth"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes threat modeling and incident response.",
+      "sourceUrl": "https://x.com/m4rio_eth"
+    }
   },
   {
     "holder": "ma1fan",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/ma1fan"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://exvul.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes security research and monitoring at ExVul.",
+      "sourceUrl": "https://x.com/ma1fan"
+    }
   },
   {
     "holder": "martinetlee",
@@ -1036,9 +1898,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/martinetlee"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/martinetlee"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes co-founding Zircuit and work with Quantstamp.",
+      "sourceUrl": "https://x.com/martinetlee"
+    }
   },
   {
     "holder": "martinmarchev",
@@ -1052,9 +1925,21 @@
       {
         "label": "Public professional site",
         "url": "https://marchev.xyz"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/MartinMarchev"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "formal-verification"
+      ],
+      "basis": "Their public profile describes security research at Certora.",
+      "sourceUrl": "https://x.com/MartinMarchev"
+    }
   },
   {
     "holder": "mudit__gupta",
@@ -1072,21 +1957,43 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/mudit-gupta.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Mudit__Gupta"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes blockchain security research and CTO role at Polygon Labs.",
+      "sourceUrl": "https://x.com/Mudit__Gupta"
+    }
   },
   {
     "holder": "mushowuk",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/MushowUK"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes protocol security research at the Ethereum Foundation.",
+      "sourceUrl": "https://x.com/MushowUK"
+    }
   },
   {
     "holder": "mzargham",
@@ -1103,14 +2010,35 @@
   {
     "holder": "neburo",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/neburo"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "know-what-you-sign-verified-simulation-against-blind-signing",
+        "work": "Tenderly transaction simulation",
+        "workUrl": "https://docs.tenderly.co/simulations",
+        "identityUrl": "https://x.com/neburo",
+        "proposalAnchor": "colibri can simulate locally on verified state",
+        "reason": "His public X profile lists him as a Tenderly co-founder. Tenderly offers transaction simulation. This proposal builds verified local simulation before signing."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response",
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes co-founding Tenderly.",
+      "sourceUrl": "https://x.com/neburo"
+    }
   },
   {
     "holder": "nxt3d",
@@ -1120,9 +2048,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/nxt3d"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/nxt3d"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes co-founding Unruggable.",
+      "sourceUrl": "https://x.com/nxt3d"
+    }
   },
   {
     "holder": "omatiiasevych",
@@ -1139,26 +2078,48 @@
   {
     "holder": "owlatnite",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/OwlAtNite"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes Web3 security research.",
+      "sourceUrl": "https://x.com/OwlAtNite"
+    }
   },
   {
     "holder": "p0wn4j",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/p0wn4j"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Hexens.",
+      "sourceUrl": "https://x.com/p0wn4j"
+    }
   },
   {
     "holder": "pablosabbatella",
@@ -1172,9 +2133,57 @@
       {
         "label": "Public professional site",
         "url": "https://www.pablosabbatella.com/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/PabloSabbatella"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://www.pablosabbatella.com/"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "opsec-ratings-coalition-to-build-maintain-an-l2beat-for-opse",
+        "work": "Opsek operational security audits",
+        "workUrl": "https://opsek.io",
+        "identityUrl": "https://x.com/PabloSabbatella",
+        "proposalAnchor": "get at least 4 OpSec audit firms working together",
+        "reason": "His public X profile says he founded Opsek, which trains and audits teams on operational security. This RFP coordinates OpSec audit firms."
+      },
+      {
+        "slug": "zealynx-defence-paid-security-training-and-practical-help-wi",
+        "work": "Opsek operational security training",
+        "workUrl": "https://opsek.io",
+        "identityUrl": "https://x.com/PabloSabbatella",
+        "proposalAnchor": "helps Ethereum teams recognise deception",
+        "reason": "Opsek trains teams on operational security. This proposal builds training that helps teams recognize deception."
+      },
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/PabloSabbatella",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this proposal for open security guidance."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/PabloSabbatella",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this threat intelligence proposal."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "opsec"
+      ],
+      "basis": "Their public profile describes operational security training and audits at Opsek.",
+      "sourceUrl": "https://x.com/PabloSabbatella"
+    }
   },
   {
     "holder": "parithosh_j",
@@ -1188,9 +2197,20 @@
       {
         "label": "Public professional site",
         "url": "https://parithosh.com/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/parithosh_j"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes Ethereum client testing infrastructure at ethPandaOps.",
+      "sourceUrl": "https://x.com/parithosh_j"
+    }
   },
   {
     "holder": "pashov",
@@ -1200,9 +2220,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/pashov"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/pashov"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security audits at Pashov Audit Group.",
+      "sourceUrl": "https://x.com/pashov"
+    }
   },
   {
     "holder": "patrickalphac",
@@ -1212,9 +2243,38 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/PatrickAlphaC"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/patrickalphac"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "ai-guided-smart-contract-security-checks-in-remix",
+        "work": "Cyfrin audit checklist",
+        "workUrl": "https://github.com/Cyfrin/audit-checklist",
+        "identityUrl": "https://github.com/PatrickAlphaC",
+        "proposalAnchor": "expand on Cyfrin's public Security Checklists",
+        "reason": "His public X profile lists him as a Cyfrin co-founder. Cyfrin publishes the audit checklist that this Remix proposal builds on."
+      },
+      {
+        "slug": "production-ready-local-first-safe-ui",
+        "work": "localsafe.eth",
+        "workUrl": "https://github.com/Cyfrin/localsafe.eth",
+        "identityUrl": "https://github.com/PatrickAlphaC",
+        "proposalAnchor": "Cyfrin, MIT",
+        "reason": "Cyfrin, which his public X profile says he co-founded, publishes localsafe.eth. This RFP lists localsafe.eth as existing work for a local-first Safe interface."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "research-education"
+      ],
+      "basis": "Their public profile describes co-founding Cyfrin.",
+      "sourceUrl": "https://x.com/patrickalphac"
+    }
   },
   {
     "holder": "raoulsaffron",
@@ -1228,9 +2288,20 @@
       {
         "label": "Public professional site",
         "url": "https://raoulschaffranek.github.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/RaoulSaffron"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification"
+      ],
+      "basis": "Their public profile describes formal methods and developer tooling at Runtime Verification.",
+      "sourceUrl": "https://x.com/RaoulSaffron"
+    }
   },
   {
     "holder": "rappie_eth",
@@ -1264,14 +2335,26 @@
   {
     "holder": "real_philogy",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/real_philogy"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification",
+        "compilers"
+      ],
+      "basis": "Their public profile describes formal verification and compilers for Plank.",
+      "sourceUrl": "https://x.com/real_philogy"
+    }
   },
   {
     "holder": "redoudoum",
@@ -1285,21 +2368,43 @@
       {
         "label": "Public professional site",
         "url": "http://helloredwan.me"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/redoudoum"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes enterprise Ethereum work at the EEA.",
+      "sourceUrl": "https://x.com/redoudoum"
+    }
   },
   {
     "holder": "ret2jazzy",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/ret2jazzy"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security work at Zellic.",
+      "sourceUrl": "https://x.com/ret2jazzy"
+    }
   },
   {
     "holder": "revofusion",
@@ -1309,9 +2414,30 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/revofusion"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/revofusion"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "formally-verified-evm-for-ethereum",
+        "work": "ETHCryptoLean",
+        "workUrl": "https://github.com/revofusion/ETHCryptoLean",
+        "identityUrl": "https://github.com/revofusion",
+        "proposalAnchor": "EthLib defines and proves EVM rules in Lean",
+        "reason": "The repository implements the cryptographic primitives of the EVM precompiles in Lean 4. This proposal proves an EVM against a Lean specification."
+      },
+      {
+        "slug": "securing-ethereum-with-formal-verification",
+        "work": "soleanidity",
+        "workUrl": "https://github.com/revofusion/soleanidity",
+        "identityUrl": "https://github.com/revofusion",
+        "proposalAnchor": "Verity, built on Lean 4",
+        "reason": "The repository translates Solidity protocols into Lean 4. This proposal builds Verity, a Lean 4 framework for Solidity verification."
+      }
+    ]
   },
   {
     "holder": "rmacwha",
@@ -1325,9 +2451,37 @@
       {
         "label": "Public professional site",
         "url": "https://robertmacwha.ca/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/RMacwha"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/RMacwha",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this proposal for open security guidance."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/RMacwha",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this threat intelligence proposal."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes machine learning and security work, Skylock AI and SEAL.",
+      "sourceUrl": "https://x.com/RMacwha"
+    }
   },
   {
     "holder": "saxenism",
@@ -1403,9 +2557,20 @@
       {
         "label": "Public professional site",
         "url": "https://simon-perriard.github.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/simon_perriard"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes blockchain security at ChainSecurity.",
+      "sourceUrl": "https://x.com/simon_perriard"
+    }
   },
   {
     "holder": "simonmasson2",
@@ -1415,21 +2580,44 @@
       {
         "label": "Public professional site",
         "url": "https://simonmasson.github.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/simonmasson2"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes cryptography at ZKnox.",
+      "sourceUrl": "https://x.com/simonmasson2"
+    }
   },
   {
     "holder": "socrates1024",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/socrates1024"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure",
+        "research-education"
+      ],
+      "basis": "Their public profile describes TEE integrations with dstack at Teleport.",
+      "sourceUrl": "https://x.com/socrates1024"
+    }
   },
   {
     "holder": "spalen_",
@@ -1446,14 +2634,25 @@
   {
     "holder": "storming0x",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/storming0x"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research and smart contract development.",
+      "sourceUrl": "https://x.com/storming0x"
+    }
   },
   {
     "holder": "talthebear",
@@ -1470,50 +2669,109 @@
   {
     "holder": "tanuki42_",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/tanuki42_"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://pangolinintelligence.com/"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL 911 volunteer work",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/tanuki42_",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL 911, SEAL's emergency response channel. This proposal connects SEAL's incident response and intelligence work."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes on-chain analysis and SEAL 911.",
+      "sourceUrl": "https://x.com/tanuki42_"
+    }
   },
   {
     "holder": "tapired",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/tapired"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security work at Yearn and Sherlock.",
+      "sourceUrl": "https://x.com/tapired"
+    }
   },
   {
     "holder": "thebensams",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/thebensams"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "fuzzing-testing",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes testing techniques and blockchain engineering at Trail of Bits.",
+      "sourceUrl": "https://x.com/thebensams"
+    }
   },
   {
     "holder": "theblockchainer",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/TheBlockChainer"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "opsec"
+      ],
+      "basis": "Their public profile describes smart contract security and training at Zealynx.",
+      "sourceUrl": "https://x.com/TheBlockChainer"
+    }
   },
   {
     "holder": "tjade273",
@@ -1534,26 +2792,48 @@
   {
     "holder": "toki_ell",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Toki_Ell"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes protocol security research at the Ethereum Foundation.",
+      "sourceUrl": "https://x.com/Toki_Ell"
+    }
   },
   {
     "holder": "tomer_ganor",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/tomer_ganor"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes independent audits and design reviews.",
+      "sourceUrl": "https://x.com/tomer_ganor"
+    }
   },
   {
     "holder": "tpiliposian",
@@ -1563,9 +2843,25 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/tpiliposian"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/tpiliposian"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://certora.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security leadership at Certora.",
+      "sourceUrl": "https://x.com/tpiliposian"
+    }
   },
   {
     "holder": "trooocher",
@@ -1579,45 +2875,94 @@
       {
         "label": "Public professional site",
         "url": "https://trocher.ch/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/trooocher"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes security work at ChainSecurity.",
+      "sourceUrl": "https://x.com/trooocher"
+    }
   },
   {
     "holder": "tw_tter",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/tw_tter"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes co-founding Gnosis.",
+      "sourceUrl": "https://x.com/tw_tter"
+    }
   },
   {
     "holder": "tychekong",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/TycheKong"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://slowmist.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes audits at SlowMist.",
+      "sourceUrl": "https://x.com/TycheKong"
+    }
   },
   {
     "holder": "unsafe_call",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/unsafe_call"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at CertiK and the Arbitrum Security Council.",
+      "sourceUrl": "https://x.com/unsafe_call"
+    }
   },
   {
     "holder": "urruts",
@@ -1634,14 +2979,25 @@
   {
     "holder": "vali_dyor",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971027641508223"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/vali_dyor"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Cantina.",
+      "sourceUrl": "https://x.com/vali_dyor"
+    }
   },
   {
     "holder": "vwuestholz",
@@ -1655,9 +3011,21 @@
       {
         "label": "Public professional site",
         "url": "https://www.wuestholz.com/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/vwuestholz"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "fuzzing-testing",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes research at Consensys Diligence.",
+      "sourceUrl": "https://x.com/vwuestholz"
+    }
   },
   {
     "holder": "wavey0x",
@@ -1667,21 +3035,61 @@
       {
         "label": "Public professional site",
         "url": "https://wavey.info/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/wavey0x"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "defi"
+      ],
+      "basis": "Their public profile describes Ethereum data tools and DeFi systems at Yearn.",
+      "sourceUrl": "https://x.com/wavey0x"
+    }
   },
   {
     "holder": "wiimee",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/wiimee"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "exploit-exposure-layer-free-data-on-every-wallet-still-appro",
+        "work": "Past work at Revoke.cash",
+        "workUrl": "https://revoke.cash/",
+        "identityUrl": "https://x.com/wiimee",
+        "proposalAnchor": "Revoke.cash will scan every supported chain",
+        "reason": "His public X profile lists past work at Revoke.cash, the team behind this proposal."
+      },
+      {
+        "slug": "eth-daily-security-getting-ethereum-users-to-the-tools-that",
+        "work": "Security videos and tutorials",
+        "workUrl": "https://www.youtube.com/@wiimee",
+        "identityUrl": "https://x.com/wiimee",
+        "proposalAnchor": "send users to Ethereum security tools",
+        "reason": "He publishes security videos and tutorials for crypto users. ETH Daily proposes to direct its audience to Ethereum security tools."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "opsec",
+        "research-education"
+      ],
+      "basis": "Their public profile describes security education videos.",
+      "sourceUrl": "https://x.com/wiimee"
+    }
   },
   {
     "holder": "xy9301",
@@ -1695,9 +3103,20 @@
       {
         "label": "Public professional site",
         "url": "https://bradmoonuestc.github.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/xy9301"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes AI-assisted blockchain security research at CertiK.",
+      "sourceUrl": "https://x.com/xy9301"
+    }
   },
   {
     "holder": "zachxbt",
@@ -1707,9 +3126,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/zachxbt"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/zachxbt"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes on-chain investigations.",
+      "sourceUrl": "https://x.com/zachxbt"
+    }
   },
   {
     "holder": "zigtur",
@@ -1719,21 +3149,43 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/zigtur"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/zigtur"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Spearbit and Cantina.",
+      "sourceUrl": "https://x.com/zigtur"
+    }
   },
   {
     "holder": "zoomeranon",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/ZoomerAnon"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes chain investigation.",
+      "sourceUrl": "https://x.com/ZoomerAnon"
+    }
   },
   {
     "holder": "avsa",
@@ -1747,9 +3199,20 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/alex-van-de-sande.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/avsa"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes co-founding ENS and work on interfaces.",
+      "sourceUrl": "https://x.com/avsa"
+    }
   },
   {
     "holder": "andrewmohawk",
@@ -1759,9 +3222,38 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/AndrewMohawk"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/AndrewMohawk"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/AndrewMohawk",
+        "proposalAnchor": "free, open Ethereum security guidance",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this proposal for open security guidance."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL affiliation",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/AndrewMohawk",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL among their affiliations. SEAL runs this threat intelligence proposal."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response",
+        "opsec"
+      ],
+      "basis": "Their public profile describes security work at Privy and the SEAL technical council.",
+      "sourceUrl": "https://x.com/AndrewMohawk"
+    }
   },
   {
     "holder": "a_permenev",
@@ -1792,9 +3284,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/Raz0r"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/theRaz0r"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes co-founding Decurity.",
+      "sourceUrl": "https://x.com/theRaz0r"
+    }
   },
   {
     "holder": "auryn_macmillan",
@@ -1808,9 +3311,29 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/auryn-macmillan.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/auryn_macmillan"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "saviour-who-can-act-through-a-safe-at-one-pinned-block",
+        "work": "Zodiac Roles modifier",
+        "workUrl": "https://github.com/gnosisguild/zodiac-modifier-roles",
+        "identityUrl": "https://github.com/auryn-macmillan",
+        "proposalAnchor": "Roles v2.1.1 members, targets, and selectors",
+        "reason": "GitHub account auryn-macmillan links to @auryn_macmillan and contributes to Zodiac Roles, a permissions module for Safes. Saviour reports who can act through a Safe via Roles v2.1.1."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes work at Gnosis Guild.",
+      "sourceUrl": "https://x.com/auryn_macmillan"
+    }
   },
   {
     "holder": "bbarwik",
@@ -1822,7 +3345,15 @@
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/bartosz-barwikowski.json"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes bug bounty research and agents that find blockchain bugs.",
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/bartosz-barwikowski.json"
+    }
   },
   {
     "holder": "name:benjamin mariano",
@@ -1844,9 +3375,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/stong"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/gf_256"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Zellic.",
+      "sourceUrl": "https://x.com/gf_256"
+    }
   },
   {
     "holder": "danielvf",
@@ -1856,6 +3398,10 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/DanielVF"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/DanielVF"
       }
     ],
     "matches": [
@@ -1867,7 +3413,14 @@
         "proposalAnchor": "directly in solc",
         "reason": "Purplebench benchmarks the Solidity compiler. The Walnut proposal targets the same compiler and needs to validate debug metadata through its optimization pipeline."
       }
-    ]
+    ],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes defensive security work.",
+      "sourceUrl": "https://x.com/DanielVF"
+    }
   },
   {
     "holder": "dicksonwuml",
@@ -1896,14 +3449,25 @@
   {
     "holder": "lethalspoons",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/lethalspoons"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes software security.",
+      "sourceUrl": "https://x.com/lethalspoons"
+    }
   },
   {
     "holder": "dxo1312",
@@ -1913,33 +3477,72 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/d-xo"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/dxo1312"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "compilers"
+      ],
+      "basis": "Their public profile describes Solidity work at Argot.",
+      "sourceUrl": "https://x.com/dxo1312"
+    }
   },
   {
     "holder": "buda_kyiv",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Buda_kyiv"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://hacken.io"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes leading Hacken Group.",
+      "sourceUrl": "https://x.com/Buda_kyiv"
+    }
   },
   {
     "holder": "eladernst",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/eladernst"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes research at Blockaid.",
+      "sourceUrl": "https://x.com/eladernst"
+    }
   },
   {
     "holder": "rv_inc",
@@ -1994,6 +3597,10 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/GNSPS"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/GNSPS"
       }
     ],
     "matches": [
@@ -2005,7 +3612,14 @@
         "proposalAnchor": "local-first Safe multisig UI",
         "reason": "Safe Owner Manager manages Safe multisig owners and thresholds. The proposal calls for another interface for operating a Safe without relying on its hosted UI."
       }
-    ]
+    ],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security work at Rebellion.",
+      "sourceUrl": "https://x.com/GNSPS"
+    }
   },
   {
     "holder": "griffgreen",
@@ -2070,7 +3684,16 @@
         "url": "https://harrydenley.com"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "eth-phishing-detect",
+        "workUrl": "https://github.com/MetaMask/eth-phishing-detect",
+        "identityUrl": "https://github.com/409H",
+        "proposalAnchor": "Its integration with MetaMask's eth-phishing-detect",
+        "reason": "GitHub account 409H contributes to MetaMask's eth-phishing-detect blocklist. SEAL Intel names its integration with that blocklist."
+      }
+    ]
   },
   {
     "holder": "hritzdorf",
@@ -2105,9 +3728,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/ivigamberdiev"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/FrankResearcher"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes research at Wintermute and Paradigm.",
+      "sourceUrl": "https://x.com/FrankResearcher"
+    }
   },
   {
     "holder": "isaacpatka",
@@ -2170,14 +3804,29 @@
   {
     "holder": "thefrbrguy",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/theFrBrGuy"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://intentguard.xyz"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes building IntentGuard.",
+      "sourceUrl": "https://x.com/theFrBrGuy"
+    }
   },
   {
     "holder": "name:john orthwein",
@@ -2199,6 +3848,10 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/JoranHonig"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/JoranHonig"
       }
     ],
     "matches": [
@@ -2218,7 +3871,15 @@
         "proposalAnchor": "invariant properties that check the economics",
         "reason": "Honig published a worked example of writing properties for Ethereum tokens and checking them with fuzzing. RA2 proposes reusable properties for checking financial behavior in AMMs and lending markets."
       }
-    ]
+    ],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes bug bounty hunting.",
+      "sourceUrl": "https://x.com/JoranHonig"
+    }
   },
   {
     "holder": "jbaylina",
@@ -2252,21 +3913,43 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/josselin-feist.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/montyly"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes program analysis and Aave security.",
+      "sourceUrl": "https://x.com/montyly"
+    }
   },
   {
     "holder": "elemoghenekaro",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/elemoghenekaro"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "defi"
+      ],
+      "basis": "Their public profile describes building a parametric insurance product.",
+      "sourceUrl": "https://x.com/elemoghenekaro"
+    }
   },
   {
     "holder": "kelvinfichter",
@@ -2276,9 +3959,20 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/kelvin-fichter.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/kelvinfichter"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes founding engineering at Optimism.",
+      "sourceUrl": "https://x.com/kelvinfichter"
+    }
   },
   {
     "holder": "donnoh_eth",
@@ -2298,19 +3992,52 @@
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/luca-donno.json"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "opsec-ratings-coalition-to-build-maintain-an-l2beat-for-opse",
+        "work": "L2BEAT",
+        "workUrl": "https://github.com/l2beat/l2beat",
+        "identityUrl": "https://github.com/lucadonnoh",
+        "proposalAnchor": "the way L2BEAT Stages shows rollup trust assumptions",
+        "reason": "GitHub account lucadonnoh links to @donnoh_eth, lists L2BEAT and contributes to the L2BEAT code. This RFP models its public OpSec board on L2BEAT Stages."
+      }
+    ]
   },
   {
     "holder": "serenita_luca",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790271465341322"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/serenita_luca"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://serenita.io"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "keep-eth-infraops-open-secure-resilient-validator-operation",
+        "work": "Vero validator client",
+        "workUrl": "https://github.com/serenita-org/vero",
+        "identityUrl": "https://x.com/serenita_luca",
+        "proposalAnchor": "secure and resilient Ethereum node operations",
+        "reason": "His public X profile says he maintains the Vero validator client and builds the Serenita staking service. ValOS is a security standard for Ethereum validator and node operations."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes running a staking service and maintaining the Vero validator client.",
+      "sourceUrl": "https://x.com/serenita_luca"
+    }
   },
   {
     "holder": "dr_zircuit",
@@ -2349,9 +4076,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/tintinweb"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/nicht_tintin"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security work at Consensys Diligence.",
+      "sourceUrl": "https://x.com/nicht_tintin"
+    }
   },
   {
     "holder": "soosmate",
@@ -2365,6 +4103,10 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/mate-soos.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/SoosMate"
       }
     ],
     "matches": [
@@ -2384,7 +4126,15 @@
         "proposalAnchor": "increase formal verification adoption across the Ethereum ecosystem",
         "reason": "Soos published training material on verifying Ethereum smart contracts. This proposal aims to expand use of formal verification in Ethereum projects."
       }
-    ]
+    ],
+    "topics": {
+      "categories": [
+        "fuzzing-testing",
+        "formal-verification"
+      ],
+      "basis": "Their public profile describes symbolic execution and SAT solving.",
+      "sourceUrl": "https://x.com/SoosMate"
+    }
   },
   {
     "holder": "name:matthew moore",
@@ -2410,6 +4160,10 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/matthias-egli.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/MatthiasEgli"
       }
     ],
     "matches": [
@@ -2429,7 +4183,14 @@
         "proposalAnchor": "report to the repo, commit and deployed addresses",
         "reason": "The ERC defines a machine-readable representation of smart-contract audits. Trustblock proposes connecting public audit records to specific repositories, commits and deployments."
       }
-    ]
+    ],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes work at ChainSecurity.",
+      "sourceUrl": "https://x.com/MatthiasEgli"
+    }
   },
   {
     "holder": "mattaereal",
@@ -2439,9 +4200,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/mattaereal"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/mattaereal"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "opsec"
+      ],
+      "basis": "Their public profile describes security work at The Red Guild and SEAL.",
+      "sourceUrl": "https://x.com/mattaereal"
+    }
   },
   {
     "holder": "merkleplant_eth",
@@ -2455,9 +4227,20 @@
       {
         "label": "Public professional site",
         "url": "https://merkleplant.xyz/"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/merkleplant_eth"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes smart contract lead at Chronicle.",
+      "sourceUrl": "https://x.com/merkleplant_eth"
+    }
   },
   {
     "holder": "lewellenmichael",
@@ -2504,9 +4287,21 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/Ignacio-Freire"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/nacho__freire"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "formal-verification",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes AI exploit engines and formal verification at Olympix.",
+      "sourceUrl": "https://x.com/nacho__freire"
+    }
   },
   {
     "holder": "btchip",
@@ -2602,9 +4397,29 @@
       {
         "label": "Public professional site",
         "url": "https://lanski.blog"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Pol_Lanski"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "keep-eth-infraops-open-secure-resilient-validator-operation",
+        "work": "DAppNode",
+        "workUrl": "https://dappnode.com",
+        "identityUrl": "https://x.com/Pol_Lanski",
+        "proposalAnchor": "secure and resilient Ethereum node operations",
+        "reason": "His public X profile lists him as DAppNode's CEO. DAppNode packages software for running Ethereum nodes. ValOS covers node operations security."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes leading DAppNode.",
+      "sourceUrl": "https://x.com/Pol_Lanski"
+    }
   },
   {
     "holder": "poojaranjan19",
@@ -2620,7 +4435,14 @@
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/pooja-ranjan.json"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes coordinating Ethereum improvement proposals at ECH Institute.",
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/pooja-ranjan.json"
+    }
   },
   {
     "holder": "renauddubois10",
@@ -2638,21 +4460,43 @@
       {
         "label": "Published standard authors",
         "url": "https://eips.ethereum.org/EIPS/eip-8051"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/RenaudDUBOIS10"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes founding ZKnox.",
+      "sourceUrl": "https://x.com/RenaudDUBOIS10"
+    }
   },
   {
     "holder": "quantstamp",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971029566754863"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/Quantstamp"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes Web3 security.",
+      "sourceUrl": "https://x.com/Quantstamp"
+    }
   },
   {
     "holder": "0xriptide",
@@ -2711,9 +4555,21 @@
       {
         "label": "Public professional site",
         "url": "https://kalis.me"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/RoscoKalis"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes founding Revoke.cash.",
+      "sourceUrl": "https://x.com/RoscoKalis"
+    }
   },
   {
     "holder": "samczsun",
@@ -2756,9 +4612,20 @@
       {
         "label": "Public professional site",
         "url": "http://snf.github.io"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/snfernandez"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes co-founding Bitfinding.",
+      "sourceUrl": "https://x.com/snfernandez"
+    }
   },
   {
     "holder": "sbetamc",
@@ -2778,19 +4645,37 @@
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/shayan-eskandari.json"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes smart contract auditing and security research.",
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/shayan-eskandari.json"
+    }
   },
   {
     "holder": "soispoke",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2043790269187793300"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/soispoke"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes Ethereum protocol research.",
+      "sourceUrl": "https://x.com/soispoke"
+    }
   },
   {
     "holder": "schaliasosvons",
@@ -2808,21 +4693,48 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/stefanos-chaliasos.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/schaliasosvons"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "research-education"
+      ],
+      "basis": "Their public profile describes security at zkSecurity and academic research.",
+      "sourceUrl": "https://x.com/schaliasosvons"
+    }
   },
   {
     "holder": "halbornsteve",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/HalbornSteve"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://www.halborn.com"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes co-founding Halborn.",
+      "sourceUrl": "https://x.com/HalbornSteve"
+    }
   },
   {
     "holder": "steffenkux",
@@ -2832,9 +4744,21 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/steffenkux"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/steffenkux"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "wallets-signing",
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes colibri stateless at corpus.core.",
+      "sourceUrl": "https://x.com/steffenkux"
+    }
   },
   {
     "holder": "pcaversaccio",
@@ -2865,9 +4789,30 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/SunWeb3Sec"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/1nf0s3cpt"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL 911 volunteer work",
+        "workUrl": "https://securityalliance.org/",
+        "identityUrl": "https://x.com/1nf0s3cpt",
+        "proposalAnchor": "SEAL collects threat intelligence through incident response",
+        "reason": "Their public X profile lists SEAL 911, SEAL's emergency response channel. This proposal connects SEAL's incident response and intelligence work."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "research-education",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes the DeFiHackLabs community and SEAL 911.",
+      "sourceUrl": "https://x.com/1nf0s3cpt"
+    }
   },
   {
     "holder": "tayvano_",
@@ -2889,9 +4834,29 @@
       {
         "label": "Devcon speaker record",
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/terence.json"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/terencechain"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "reproducible-ethereum-clients-official-releases-that-anyone",
+        "work": "Prysm consensus client",
+        "workUrl": "https://github.com/OffchainLabs/prysm",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/terence.json",
+        "proposalAnchor": "Ethereum runs on client software such as Geth, Lighthouse and Prysm",
+        "reason": "His Devcon speaker record links his X and GitHub accounts and says he started Prysm. GitHub account terencechain contributes to Prysm. This proposal covers reproducible releases for Prysm and 11 other clients."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes Ethereum protocol development.",
+      "sourceUrl": "https://x.com/terencechain"
+    }
   },
   {
     "holder": "tinchoabbate",
@@ -2905,9 +4870,21 @@
       {
         "label": "Public professional site",
         "url": "https://notonlyowner.com"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/tinchoabbate"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes co-founding The Red Guild.",
+      "sourceUrl": "https://x.com/tinchoabbate"
+    }
   },
   {
     "holder": "trustsecaudits",
@@ -2917,9 +4894,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/TrustSecAudits"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/TrustSecAudits"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes audits and bug bounties.",
+      "sourceUrl": "https://x.com/TrustSecAudits"
+    }
   },
   {
     "holder": "umariomaker",
@@ -2929,9 +4917,20 @@
       {
         "label": "Public professional site",
         "url": "https://umariomaker.framer.website"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/umariomaker"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes building ChainPatrol.",
+      "sourceUrl": "https://x.com/umariomaker"
+    }
   },
   {
     "holder": "kemmio",
@@ -2941,9 +4940,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/k3mmio"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/kemmio"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes work at Hexens.",
+      "sourceUrl": "https://x.com/kemmio"
+    }
   },
   {
     "holder": "vitalikbuterin",
@@ -2973,9 +4983,20 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/vnmrtz"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/vnmrtz"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes work at Enigma Dark.",
+      "sourceUrl": "https://x.com/vnmrtz"
+    }
   },
   {
     "holder": "x86nop",
@@ -2985,21 +5006,43 @@
       {
         "label": "GitHub public work",
         "url": "https://github.com/x86NOP"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/x86NOP"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "detection-response"
+      ],
+      "basis": "Their public profile describes Web3 security and threat intelligence.",
+      "sourceUrl": "https://x.com/x86NOP"
+    }
   },
   {
     "holder": "xiaoming90",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/xiaoming90"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes security research at Blackthorn and Sherlock.",
+      "sourceUrl": "https://x.com/xiaoming90"
+    }
   },
   {
     "holder": "yoavw",

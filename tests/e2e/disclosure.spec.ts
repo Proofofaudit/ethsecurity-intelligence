@@ -135,8 +135,8 @@ test("the Proof of Audits dossier has a disclosure note and the same sections an
 
 test("lists default to the order labeled Alphabetical (neutral)", async ({ page }) => {
   await page.goto("/initiatives");
-  await expect(page.getByLabel("Sort")).toHaveValue("title");
-  await expect(page.getByLabel("Sort").locator("option:checked")).toHaveText("Alphabetical (neutral)");
+  await expect(page.getByLabel("Sort").first()).toHaveValue("title");
+  await expect(page.getByLabel("Sort").first().locator("option:checked")).toHaveText("Alphabetical (neutral)");
   await expect(page.getByText(/^Alphabetical \(neutral\): by official title/)).toBeVisible();
   await page.goto("/initiatives#questions");
   await expect(page.getByTestId("questions-to-check").locator("summary span:first-child").first()).toBeVisible();

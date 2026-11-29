@@ -134,7 +134,7 @@ The site has five tabs: Home (`/`), Initiatives (`/initiatives`), Teams (`/teams
 
 | Page | Contents |
 | --- | --- |
-| Home | Name search for badge holders, onboarding, the Vote Calendar, research status and changes, then one strip titled "Official figures (from TheDAO)" that links to the official page. Research comes first because TheDAO's site already shows its own live figures. |
+| Home | Three tasks first: check what a proposal can substantiate (with one claim-check example), compare initiatives and see what changed. Then the badge-holder search, a compact data-status area, and a link to TheDAO for funding and voting. Official figures are not copied, because TheDAO's site already shows its own live figures. |
 | Initiatives | Grid or table, alphabetical by default and labeled; filters, compare (two to five), Questions to check, milestones, funding, coverage and What changed. |
 | Dossier | `/initiatives/[slug]`: the same sections for every initiative, including the team research sections ("Not yet researched" when absent). |
 | Teams | People map and one card per initiative from the team research file. |

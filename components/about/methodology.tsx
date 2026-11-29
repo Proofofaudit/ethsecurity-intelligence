@@ -355,10 +355,7 @@ export function MethodologySection() {
                 <code className="num text-xs">{PRIVACY_LOCAL_KEYS.workspace}</code>: My Workspace. Saved initiatives with your priority and review state, saved searches, bookmarked statements with the status you saw, saved comparisons, notes, open questions, research priorities, draft assessments, the last page you visited and when you last reviewed the change log. Your Ballot Prep draft (S, A and B tiers) and the TheDAO asks you last saw, used for &ldquo;since your last visit&rdquo;, are kept in the same entry. Your affiliations with the initiatives you marked or unmarked by hand, and your May interest you focus chips and keywords, and the open questions you marked as asked or resolved, are kept in the same entry. So are your review progress states and reasons, the record of what you saw on your last visit (used for &ldquo;Since your last visit&rdquo;), and the briefing items you marked as read.
               </li>
               <li>
-                <code className="num text-xs">{PRIVACY_LOCAL_KEYS.labTemplates}</code>: AI Lab templates you save.
-              </li>
-              <li>
-                <code className="num text-xs">{PRIVACY_LOCAL_KEYS.onboarding}</code>: whether you dismissed the four-step intro on Home. Nothing you type in the name search is stored.
+                <code className="num text-xs">{PRIVACY_LOCAL_KEYS.labTemplates}</code>: AI Lab templates you save. Nothing you type in the name search is stored.
               </li>
             </ul>
           </div>

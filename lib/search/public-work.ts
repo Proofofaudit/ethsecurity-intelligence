@@ -36,7 +36,17 @@ export type PublicWorkReview = {
   status: "sources_checked" | "identity_unconfirmed" | "sources_unavailable";
   sources: { label: string; url: string }[];
   matches: PriorWorkEvidence[];
+  /**
+   * Official categories that relate to the holder's public professional profile, with a plain
+   * description of that profile and its source. A browsing aid, never a match or a ranking.
+   */
+  topics?: { categories: string[]; basis: string; sourceUrl: string };
 };
+
+/** "researched": at least one source beyond the badge announcement. "lookup": the announcement only. */
+export function reviewDepth(review: PublicWorkReview): "researched" | "lookup" {
+  return review.sources.some((source) => source.label !== "Badge membership record") ? "researched" : "lookup";
+}
 
 export function publicWorkKey(holder: BadgeHolder): string {
   return holder.xHandle || `name:${normalizeText(holder.name)}`;

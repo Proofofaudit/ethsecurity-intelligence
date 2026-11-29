@@ -5,7 +5,7 @@ import { dataset, expectNoHorizontalOverflow } from "./helpers";
 /** Fictional fixture: tests/fixtures/badge-holders.csv (Alex Example, @example_alex). */
 const EMPTY_BASE = `http://127.0.0.1:${Number(process.env.E2E_PORT ?? 3100) + 1}`;
 
-const input = (page: Page) => page.getByLabel("Type your name or X handle");
+const input = (page: Page) => page.getByLabel("Name or X handle");
 
 function watch(page: Page) {
   const seen: { method: string; url: string; body: string }[] = [];
@@ -40,10 +40,13 @@ test("keyboard-only search: type a typo, pick from the list, see grouped cards w
   await page.keyboard.press("Enter");
   const results = page.locator('[data-name-search-state="results"]');
   await expect(results).toBeVisible();
-  const headings = await results.locator("[data-result-group] h3").allInnerTexts();
-  expect(headings.map((h) => h.replace(/\s+\d+$/, ""))).toEqual(["Your organisation", "Your repos", "Your security area"]);
+  // One heading per result section, documented connections separate from public-work matches.
+  await expect(results.locator("h3")).toHaveText([/^Documented connections/, /^Related initiatives based on public work/]);
+  const headings = await results.locator('[data-result-section="documented"] [data-result-group] h4').allInnerTexts();
+  expect(headings.map((h) => h.replace(/\s+\d+$/, ""))).toEqual(["Same organization", "Same GitHub account"]);
+  await expect(results.locator('details[data-result-group="area"] summary')).toContainText("Same category as a connected initiative");
   const cards = results.locator("[data-initiative-card]");
-  expect(await cards.count()).toBeGreaterThan(2);
+  expect(await cards.count()).toBeGreaterThan(1);
   for (const c of await cards.all()) {
     await expect(c.locator("[data-why]")).toHaveCount(1);
     expect(await c.locator("[data-evidence-links] a").count()).toBeGreaterThan(0);
@@ -51,7 +54,7 @@ test("keyboard-only search: type a typo, pick from the list, see grouped cards w
   }
   // Alphabetical inside every group.
   for (const g of await results.locator("[data-result-group]").all()) {
-    const titles = await g.locator("article h4").allInnerTexts();
+    const titles = await g.locator("article h5").allInnerTexts();
     expect(titles).toEqual([...titles].sort((a, b) => a.localeCompare(b)));
   }
   await expectNoHorizontalOverflow(page);
@@ -65,9 +68,10 @@ test("a handle with or without @ finds the holder; one exact match needs no pick
   await input(page).fill("example_alex");
   await expect(page.locator('[data-name-search-state="results"]')).toContainText("@example_alex");
   await input(page).fill("sam sample");
-  const box = page.locator('[data-name-search-state="no-link"]');
-  await expect(box).toContainText("Sam Sample");
-  await box.getByRole("link", { name: "Find related initiatives" }).click();
+  await expect(page.locator('[data-name-search-state="no-link"]')).toContainText("Sam Sample");
+  const browse = page.locator("[data-browse-topics]");
+  await expect(browse.getByRole("link").first()).toHaveAttribute("href", /^\/initiatives\?cat=/);
+  await browse.getByRole("link", { name: "Pick topics and keywords in My Ballot" }).click();
   await expect(page).toHaveURL(/\/workspace#may-interest$/);
   await expect(page.getByRole("heading", { name: "May interest you" })).toBeInViewport();
 });
@@ -77,9 +81,10 @@ test("no match offers topic-based suggestions and a link to browse all", async (
   await page.waitForLoadState("networkidle");
   await input(page).fill("zzqx nobody");
   const box = page.locator('[data-name-search-state="no-match"]');
-  await expect(box).toContainText("No public connection was found for that name or handle.");
+  await expect(box).toContainText("No listed badge holder matches that name or handle.");
   await expect(box.getByRole("link", { name: `Browse all ${dataset.initiatives.length} initiatives` })).toHaveAttribute("href", "/initiatives");
-  await expect(box.getByRole("link", { name: "Find related initiatives" })).toHaveAttribute("href", "/workspace#may-interest");
+  await expect(box.getByRole("link", { name: "Pick topics and keywords in My Ballot" })).toHaveAttribute("href", "/workspace#may-interest");
+  await expectNoHorizontalOverflow(page);
 });
 
 test("the typed query is never sent, stored or put in the URL", async ({ page }) => {
@@ -123,20 +128,14 @@ test("without the CSV, Home says the search is not loaded and lists nobody", asy
   await expect(page.locator("[data-holder-option]")).toHaveCount(0);
 });
 
-test("onboarding shows four steps, dismisses, and stays dismissed in this browser only", async ({ page }) => {
+test("Home leads with three tasks and has no step-by-step intro", async ({ page }) => {
   await page.goto("/");
-  const box = page.locator("[data-onboarding]");
-  await expect(box).toBeVisible();
-  await box.locator("summary").click();
-  await expect(box.getByRole("listitem")).toHaveCount(4);
-  await expect(box).toContainText("Voting happens only on TheDAO's site, this tool never sees your vote");
-  const requests = watch(page);
-  await box.getByRole("button", { name: "Dismiss" }).click();
-  await expect(box).toHaveCount(0);
-  expect(await page.evaluate(() => localStorage.getItem("esi.onboarding"))).toBe("dismissed");
-  expect(requests.filter((r) => r.method !== "GET")).toEqual([]);
-  await page.reload();
   await expect(page.locator("[data-onboarding]")).toHaveCount(0);
+  const tasks = page.getByRole("region", { name: "What you can do here" });
+  await expect(tasks.getByRole("heading", { level: 2 })).toHaveText(["Check what a proposal can substantiate", "Compare initiatives", "See what changed"]);
+  await expect(page.getByRole("heading", { name: "Find initiatives connected to a badge holder" })).toHaveCount(1);
+  await expect(page.locator("[data-research-status]")).toContainText("Badge-holder directory");
+  await expectNoHorizontalOverflow(page);
 });
 
 test("Home leads with its purpose, initiative browsing and a dated evidence example", async ({ page }) => {
@@ -151,6 +150,8 @@ test("Home leads with its purpose, initiative browsing and a dated evidence exam
   const example = page.locator("section[aria-labelledby=evidence-example-h]");
   await expect(example.getByRole("link", { name: /Public record/ })).toHaveAttribute("href", /^https:\/\//);
   await expect(example).toContainText("Checked");
+  await expect(example).toContainText("What the cited source supports");
+  await expect(example).toContainText("What it does not show");
   await expect(page.getByRole("heading", { name: "Why AI is here" })).toHaveCount(0);
   const heading = page.getByRole("heading", { level: 1, name: "Review Ethereum security proposals" });
   await expect(heading).toBeVisible();
