@@ -139,7 +139,7 @@
       "method": "No public statement from CODESPECT, Hacken or CORE3 about this framework was found."
     },
     {
-      "claim": "AtlasYield publishes independent risk ratings of DeFi vaults.",
+      "claim": "AtlasYield publishes ratings for onchain vaults.",
       "status": "Verified",
       "sources": [
         {
@@ -148,7 +148,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The AtlasYield homepage describes independent risk ratings on 16 factors for onchain vaults. It does not mention Owney. Score figures are not recorded."
+      "method": "The AtlasYield page publishes and describes the ratings. The independence of the rating process was not assessed."
     }
   ],
   "passes": {

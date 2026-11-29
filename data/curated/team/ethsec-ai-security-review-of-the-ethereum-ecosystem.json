@@ -90,16 +90,16 @@
       "method": "The site footer says 'Independent Nonprofit Public-Benefit Exploit Research'. No registry record was checked."
     },
     {
-      "claim": "David Theodore was a founding member of the Ethereum Foundation Protocol Security Team and a founding board member of SEAL.",
-      "status": "Not verified",
+      "claim": "The Devcon archive records a 2022 presentation by David Theodore on automated fuzz harness generation.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Proposal",
-          "url": "https://initiatives.thedao.fund/initiative/ethsec-ai-security-review-of-the-ethereum-ecosystem"
+          "label": "Devcon 6 session",
+          "url": "https://archive.devcon.org/devcon-6/nosy-neighbor-automated-fuzz-harness-generation-for-golang-projects/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "No public page confirming these roles was fetched."
+      "method": "The session archive names him and dates the talk. It does not establish founding roles."
     }
   ],
   "passes": {

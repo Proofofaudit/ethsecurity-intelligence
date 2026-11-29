@@ -136,20 +136,16 @@
       "method": "Crossref lists the paper in the Proceedings of the 14th ACM Workshop on Artificial Intelligence and Security (2021-11-15). Authors include Pritha Gupta, Eyke Hullermeier and Juraj Somorovsky."
     },
     {
-      "claim": "AutoSCA was developed in the context of Achelos.",
-      "status": "Not verified",
+      "claim": "The LeakDetectAI proposal attributes predecessor AutoSCA work to the context of Achelos.",
+      "status": "Applicant statement",
       "sources": [
         {
-          "label": "Proposal link to github.com/achelos/AutoSCA",
-          "url": "https://github.com/achelos/AutoSCA"
-        },
-        {
-          "label": "Achelos website",
-          "url": "https://www.achelos.de/en"
+          "label": "LeakDetectAI public proposal",
+          "url": "https://github.com/SEC4AI-AI4SEC/leakdetect-giveth-qf/blob/main/LeakDetectAI_Ethereum_1TS_Proposal.md"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The GitHub API returned 404 for achelos/AutoSCA, so the linked repository was not found. The Achelos relationship was not confirmed by a public source."
+      "method": "The applicant makes the attribution in its public proposal. The linked Achelos repository returned 404."
     },
     {
       "claim": "LeakDetectAI was selected for the Ethereum Security Quadratic Funding round with support from Giveth and TheDAO Security Fund.",

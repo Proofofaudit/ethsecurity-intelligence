@@ -1,0 +1,173 @@
+[
+  {
+    "handle": "alcueca",
+    "github": "alcueca",
+    "identityUrl": "https://github.com/alcueca",
+    "number": 3156,
+    "title": "Flash Loans",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-3156",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "alcueca",
+    "github": "alcueca",
+    "identityUrl": "https://github.com/alcueca",
+    "number": 4626,
+    "title": "Tokenized Vaults",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-4626",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "fredrik0x",
+    "github": "fredrik0x",
+    "identityUrl": "https://github.com/fredrik0x",
+    "number": 7730,
+    "title": "Structured Data Clear Signing Format",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7730",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "jaczkal",
+    "github": "jaczkal",
+    "identityUrl": "https://github.com/jaczkal",
+    "number": 7512,
+    "title": "Onchain Representation for Audits",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "lewellenmichael",
+    "github": "cylon56",
+    "identityUrl": "https://app.devcon.org/speakers/FAPSMV",
+    "number": 7512,
+    "title": "Onchain Representation for Audits",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "notdeghost",
+    "github": "chen-robert",
+    "identityUrl": "https://github.com/chen-robert",
+    "number": 7512,
+    "title": "Onchain Representation for Audits",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "renauddubois10",
+    "github": "rdubois-crypto",
+    "identityUrl": "https://github.com/rdubois-crypto",
+    "number": 7885,
+    "title": "Precompile for NTT operations",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7885",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "renauddubois10",
+    "github": "rdubois-crypto",
+    "identityUrl": "https://github.com/rdubois-crypto",
+    "number": 8051,
+    "title": "Precompile for ML-DSA signature verification",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-8051",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "renauddubois10",
+    "github": "rdubois-crypto",
+    "identityUrl": "https://github.com/rdubois-crypto",
+    "number": 8052,
+    "title": "Precompile for Falcon support",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-8052",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "tjade273",
+    "github": "tjade273",
+    "identityUrl": "https://github.com/tjade273",
+    "number": 4337,
+    "title": "Account Abstraction Using Alt Mempool",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-4337",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "vitalikbuterin",
+    "github": "vbuterin",
+    "identityUrl": "https://app.ens.domains/vitalik.eth?tab=records",
+    "number": 1559,
+    "title": "Fee market change for ETH 1.0 chain",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-1559",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "vitalikbuterin",
+    "github": "vbuterin",
+    "identityUrl": "https://app.ens.domains/vitalik.eth?tab=records",
+    "number": 4337,
+    "title": "Account Abstraction Using Alt Mempool",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-4337",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "vitalikbuterin",
+    "github": "vbuterin",
+    "identityUrl": "https://app.ens.domains/vitalik.eth?tab=records",
+    "number": 4844,
+    "title": "Shard Blob Transactions",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-4844",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "vitalikbuterin",
+    "github": "vbuterin",
+    "identityUrl": "https://app.ens.domains/vitalik.eth?tab=records",
+    "number": 7702,
+    "title": "Set Code for EOAs",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7702",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "vitalikbuterin",
+    "github": "vbuterin",
+    "identityUrl": "https://app.ens.domains/vitalik.eth?tab=records",
+    "number": 8141,
+    "title": "Frame Transaction",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-8141",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "yoavw",
+    "github": "yoavw",
+    "identityUrl": "https://github.com/yoavw",
+    "number": 2771,
+    "title": "Secure Protocol for Native Meta Transactions",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-2771",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "yoavw",
+    "github": "yoavw",
+    "identityUrl": "https://github.com/yoavw",
+    "number": 4337,
+    "title": "Account Abstraction Using Alt Mempool",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-4337",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "yoavw",
+    "github": "yoavw",
+    "identityUrl": "https://github.com/yoavw",
+    "number": 7906,
+    "title": "Transaction Assertions via State Diff Opcode",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-7906",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "handle": "yoavw",
+    "github": "yoavw",
+    "identityUrl": "https://github.com/yoavw",
+    "number": 8141,
+    "title": "Frame Transaction",
+    "sourceUrl": "https://eips.ethereum.org/EIPS/eip-8141",
+    "checkedOn": "2026-11-29"
+  }
+]

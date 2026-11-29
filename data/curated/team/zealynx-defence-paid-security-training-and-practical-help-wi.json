@@ -46,7 +46,7 @@
         {
           "label": "Uniswap v4 documentation contributor (page linked from the Zealynx site)",
           "kind": "project",
-          "url": "https://docs.uniswap.org/contracts/v4/guides/read-pool-state",
+          "url": "https://github.com/Uniswap/docs/pull/793",
           "checkedOn": "2026-11-28"
         },
         {
@@ -58,7 +58,7 @@
         {
           "label": "Cyfrin blog profile: From QA Engineer to Web3 Security Expert",
           "kind": "talk",
-          "url": "https://www.cyfrin.io/blog/from-qa-engineer-to-web3-security-expert",
+          "url": "https://www.cyfrin.io/success-stories/from-qa-engineer-to-web3-security-expert",
           "checkedOn": "2026-11-28"
         }
       ],
@@ -182,7 +182,7 @@
   ],
   "claims": [
     {
-      "claim": "Academy Defence already provides simulated security drills.",
+      "claim": "The Academy Defence site lists simulated drills by channel.",
       "status": "Verified",
       "sources": [
         {
@@ -191,7 +191,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The URL returns HTTP 200 and the page lists drills by channel (LinkedIn, Telegram, wallet, browser, terminal). It says 21 live drills with 5 free. Drills were not played and the count was not verified."
+      "method": "The public page lists drills by channel. The drills were not run."
     },
     {
       "claim": "Zealynx has sourced research on scams and attacks to inform the programme.",

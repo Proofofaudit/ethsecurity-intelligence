@@ -27,7 +27,7 @@ export default async function AboutPage() {
       <PageHead
         eyebrow="Reference · About"
         title="About this site, and a conflict of interest"
-        lede={<p>ETHSecurity Intelligence is independent research on the {d.initiatives.length} initiatives on TheDAO Security Fund ballot. It helps badge holders and reviewers inspect claims, evidence, funding and milestones. It does not tell anyone how to vote.</p>}
+        lede={<p>Veersec is an independent research site covering the {d.initiatives.length} initiatives on TheDAO Security Fund ballot. It helps badge holders and reviewers inspect claims, evidence, funding and milestones. It does not tell anyone how to vote.</p>}
       />
 
       <nav aria-label="On this page" className="-mt-4 text-sm">

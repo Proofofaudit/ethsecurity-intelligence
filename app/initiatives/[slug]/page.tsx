@@ -59,7 +59,7 @@ const TASK_LABEL: Record<string, string> = { websites: "Websites", github: "GitH
 function Sub({ title, children, className }: { title: string; children: ReactNode; className?: string }) {
   return (
     <div className={className}>
-      <h3 className="eyebrow mb-2">{title}</h3>
+      <h3 className="mb-2 text-base font-semibold">{title}</h3>
       {children}
     </div>
   );
@@ -125,6 +125,7 @@ export default async function InitiativePage({ params }: Params) {
   const evidenceByKind = new Map<Evidence["kind"], Evidence[]>();
   for (const e of x.evidence) evidenceByKind.set(e.kind, [...(evidenceByKind.get(e.kind) ?? []), e]);
   const corrections = x.claims.flatMap((c) => c.history.filter((h) => h.correctionId).map((h) => ({ claim: c, h })));
+  const teamResearch = loadTeamResearch(ini.id);
   const sectionIds = [
     "briefing",
     "problem",
@@ -176,14 +177,14 @@ export default async function InitiativePage({ params }: Params) {
           </aside>
         )}
 
-        <header>
+        <header className="pb-4">
           <div className="min-w-0">
             <div className="eyebrow mb-2 flex flex-wrap gap-x-2">
               <span>{ini.type === "rfp" ? "Request for proposals" : "Grant"}</span>
               <span aria-hidden="true">·</span>
               <span>{ini.onBallot ? "On ballot" : "Not on ballot"}</span>
             </div>
-            <h1 className="text-[30px] leading-[36px] font-semibold tracking-[-0.018em] max-sm:text-[24px] max-sm:leading-[30px]">{ini.title}</h1>
+            <h1 className="max-w-[780px] text-[28px] leading-[1.18] font-semibold tracking-[-0.018em] wrap-anywhere sm:text-[36px]">{ini.title}</h1>
             <p className="mt-2 text-sm text-ink-2">
               {recipient ? (
                 x.organization ? (
@@ -212,44 +213,61 @@ export default async function InitiativePage({ params }: Params) {
                 </Link>
               ))}
             </div>
-            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
-              <ExternalLink href={ini.url}>Official initiative page</ExternalLink>
+            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+              <ExternalLink href={ini.url}>Proposal and discussion on TheDAO</ExternalLink>
               <SaveButton id={ini.id} title={ini.shortTitle} />
               <ReviewedButton id={ini.id} title={ini.shortTitle} entry={visitFeed(d).find((e) => e.id === ini.id)} />
               <CorrectionButton type="initiative" id={ini.id} label={ini.title} />
             </div>
-            <nav aria-label="Research this initiative" className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 border-t border-rule pt-3 text-xs text-ink-3">
-              <span className="eyebrow">Explore</span>
-              <Link href={`/teams?type=initiative&id=${encodeURIComponent(ini.id)}`} className="hover:text-accent">
-                Relationship map
-              </Link>
-              {similar.length > 0 && (
-                <Link href={`/initiatives?ids=${[ini.slug, ...similar.map((r) => r.other.slug)].slice(0, 5).join(",")}#compare`} className="hover:text-accent">
-                  Compare with similar ({Math.min(similar.length, 4)})
+            <details className="mt-4 border-t border-rule pt-3 text-sm text-ink-2">
+              <summary className="cursor-pointer font-medium">More ways to explore</summary>
+              <nav aria-label="Research this initiative" className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-2">
+                <Link href={`/teams?type=initiative&id=${encodeURIComponent(ini.id)}`} className="hover:text-accent">
+                  Relationship map
                 </Link>
-              )}
-              <Link href={`/initiatives?ini=${ini.slug}#milestones`} className="hover:text-accent">
-                Milestones across the cohort
-              </Link>
-              <Link href={`/initiatives?ini=${ini.slug}#questions`} className="hover:text-accent">
-                Blind spots ({x.blindSpots.length})
-              </Link>
-              <Link href={`/initiatives?ini=${ini.slug}#changes`} className="hover:text-accent">
-                Changes ({x.changes.length})
-              </Link>
-              <Link href={`/workspace?ids=${ini.slug}#what-if`} className="hover:text-accent">
-                What-if
-              </Link>
-            </nav>
+                {similar.length > 0 && (
+                  <Link href={`/initiatives?ids=${[ini.slug, ...similar.map((r) => r.other.slug)].slice(0, 5).join(",")}#compare`} className="hover:text-accent">
+                    Compare with similar ({Math.min(similar.length, 4)})
+                  </Link>
+                )}
+                <Link href={`/initiatives?ini=${ini.slug}#milestones`} className="hover:text-accent">
+                  Milestones across the cohort
+                </Link>
+                <Link href={`/initiatives?ini=${ini.slug}#questions`} className="hover:text-accent">
+                  Blind spots ({x.blindSpots.length})
+                </Link>
+                <Link href={`/initiatives?ini=${ini.slug}#changes`} className="hover:text-accent">
+                  Changes ({x.changes.length})
+                </Link>
+                <Link href={`/workspace?ids=${ini.slug}#what-if`} className="hover:text-accent">
+                  What-if
+                </Link>
+              </nav>
+            </details>
           </div>
 
         </header>
 
-        <TeamResearchSection research={loadTeamResearch(ini.id)} />
+        <nav aria-label="On this dossier" className="mt-4 flex flex-wrap items-baseline gap-x-5 gap-y-2 border-y border-rule py-3 text-sm">
+          <a href="#rvp-h" className="link font-medium">What the proposal delivers</a>
+          <a href="#evidence-card-title" className="link">Evidence card</a>
+          {teamResearch.researched && <a href="#claim-checks" className="link font-medium">Claim checks</a>}
+          <a href="#team-research-h" className="link">Team and delivery</a>
+          <a href="#milestones" className="link">Milestones</a>
+          <a href="#history" className="link">Proposal revisions</a>
+          <a href={`#briefing-${briefing.slug}`} className="link">10-minute briefing</a>
+          <a href="#dossier-details" className="link">Detailed research</a>
+        </nav>
 
-        <section aria-label="Research status" className="mt-8 max-w-[560px]">
-          <p className="eyebrow mb-1">Research status</p>
-            <dl className="grid grid-cols-[1fr_auto] gap-y-1 text-xs">
+        <RealityVsPromises x={x} />
+
+        <EvidenceCard card={card} />
+
+        <TeamResearchSection initiative={ini.title} research={teamResearch} />
+
+        <section aria-label="Research status" className="research-panel mt-8 max-w-[640px]">
+          <h2 className="mb-3 text-lg font-semibold">Research status</h2>
+            <dl className="grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 gap-y-2 text-sm">
               <dt className="text-ink-3">Evidence coverage</dt>
               <dd className="text-right">
                 <Pct value={mv("initiative.evidence_coverage")} digits={0} reason={mr("initiative.evidence_coverage")} />
@@ -273,20 +291,15 @@ export default async function InitiativePage({ params }: Params) {
             </dl>
         </section>
 
-          <div className="mt-10 max-w-[640px] border-t border-ink pt-3" data-official-figures>
+          <div className="mt-4 max-w-[640px] rounded-md border border-rule bg-paper-2 px-4 py-3" data-official-figures>
             <TheDaoStatus href={ini.url} />
           </div>
 
-        <EvidenceCard card={card} />
-
         <BriefingView briefing={briefing} chainHref="/workspace/briefing" />
 
-        <div className="mt-10">
-          <RealityVsPromises x={x} />
-          <StatusLegend className="mt-3" />
-        </div>
+        <StatusLegend className="mt-8" />
 
-        <div className="mt-10">
+        <div id="dossier-details" className="mt-10 scroll-mt-20">
           <Sections ids={sectionIds} defaultOpen={["briefing", "milestones"]}>
             <Section id="briefing" n={1} title="Executive briefing" meta="Computed from the official record and the research pipeline">
               <ul className="max-w-[820px] list-[square] space-y-1.5 pl-4 text-base text-ink-2 marker:text-ink-3">
@@ -716,7 +729,7 @@ export default async function InitiativePage({ params }: Params) {
             </Section>
 
             <Section id="history" n={19} title="Proposal history" meta={`${x.revisions.length} official revisions`}>
-              <ProposalHistory revisions={x.revisions} sectionHeadings={headings} />
+              <ProposalHistory revisions={x.revisions} sectionHeadings={headings} officialUrl={ini.url} />
             </Section>
           </Sections>
         </div>

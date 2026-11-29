@@ -8,7 +8,6 @@ import { useSyncExternalStore } from "react";
 import type { EvidenceStatus } from "@/lib/domain/schemas";
 import { addAffiliationEntry, EMPTY_WORKSPACE, newId, recordFundingView, removeAffiliationEntry, setAffiliationOverride, setBriefingReadMark, setOpenQuestionMark, WorkspaceSchema, type Fingerprint, type Priority, type Workspace } from "./schema";
 import { resetTemplatesCache } from "@/components/lab/templates";
-import { resetTheme } from "@/components/shell/theme";
 import type { Tier } from "@/lib/vote/ballot-rules";
 import { applyRevisits, backfillSeen, recordVisit, seenFromEntry, snapshotFromFeed, type ProgressState, type VisitFeedEntry } from "@/lib/workspace/progress";
 
@@ -138,7 +137,6 @@ export function clearAllMyData() {
   }
   cache = null;
   listeners.forEach((l) => l());
-  resetTheme();
   resetTemplatesCache();
 }
 

@@ -4,6 +4,9 @@
  * kept by the browser, so /methodology#interest still lands on the right section of /about.
  */
 export const REDIRECTS: readonly (readonly [source: string, destination: string])[] = [
+  ["/initiative/:slug", "/initiatives/:slug"],
+  ["/for-me", "/workspace#may-interest"],
+  ["/explore", "/initiatives#coverage"],
   ["/research", "/initiatives"],
   ["/research/compare", "/initiatives#compare"],
   ["/research/graph", "/teams"],

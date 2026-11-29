@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:22:16.043Z",
+  "generatedAt": "2026-11-28T13:40:55.984Z",
   "meta": {
     "coverage": {
       "total": 55,
@@ -82,7 +82,7 @@
         },
         {
           "name": "Nick Zenchick",
-          "role": "DevOps (per the proposal)",
+          "role": "DevOps (per the proposal). The linked GitHub profile displays Nick Zenchik.",
           "pseudonymous": false,
           "handles": [
             {
@@ -142,7 +142,7 @@
         },
         {
           "name": "Yan Yaskov",
-          "role": "Lead QA (per the proposal)",
+          "role": "Lead QA (per the proposal). The linked GitHub profile displays Yan Vaskov.",
           "pseudonymous": false,
           "handles": [
             {
@@ -197,7 +197,7 @@
       "deliveryTimeline": [],
       "claimChecks": [
         {
-          "claim": "Pull request #14931 is a working draft of the address poisoning detection.",
+          "claim": "Blockscout pull request #14931 contains proposed address-poisoning detection code and tests.",
           "status": "Verified",
           "sources": [
             {
@@ -206,7 +206,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API: open, not merged, author vbaranov, title 'feat: Detect address poisoning token transfers in the indexer', 14 commits, 52 changed files including poisoning_attack modules and tests, last update 2026-11-20. The GitHub draft flag is false. Behavior was not run."
+          "method": "The public pull request includes implementation and test changes. It was open at the time checked. The code and tests were not run."
         },
         {
           "claim": "The Blockscout repository is public and maintained.",
@@ -221,8 +221,8 @@
           "method": "GitHub API: created 2018-01-12, last push 2026-11-28, latest release v12.1.0 on 2026-11-24."
         },
         {
-          "claim": "Victor Baranov, Nikita Savik, Nick Zenchick, Tom Goriunov and Yan Yaskov work at Blockscout.",
-          "status": "Not verified",
+          "claim": "The proposal lists Victor Baranov, Nikita Savik, Nick Zenchick, Tom Goriunov and Yan Yaskov on its Blockscout team.",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "Proposal",
@@ -230,7 +230,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Public GitHub profiles of vbaranov (company field '@blockscout') and tom2drum (company field 'Blockscout Technologies Ltd') name Blockscout. The other three profiles do not. Spelling of the fifth name differs between the proposal ('Yaskov') and the GitHub profile name ('Vaskov'); identity is taken only from the link in the proposal."
+          "method": "The proposal lists these names and roles. Two linked public profiles use variant spellings. Public employment records were not available for all five."
         }
       ],
       "questions": [
@@ -420,7 +420,7 @@
           "checkedOn": "2026-11-28"
         },
         {
-          "name": "Stephané Tetsing",
+          "name": "Stéphane Tetsing",
           "role": "AI Dev, Remix (per the proposal)",
           "pseudonymous": false,
           "handles": [
@@ -437,6 +437,12 @@
               "url": "https://github.com/remix-project-org/remix-project",
               "checkedOn": "2026-11-28",
               "kind": "project"
+            },
+            {
+              "label": "EthCC talk on Remix workflows",
+              "url": "https://ethcc.io/archives/new-ai-workflows-in-remix-from-concept-to-dapp",
+              "checkedOn": "2026-11-28",
+              "kind": "talk"
             }
           ],
           "githubMonthlyCommits": [
@@ -818,7 +824,7 @@
           "method": "Page text: bounties set at 10% of recovered assets, capped at $1M, rescued funds returned within 72 hours."
         },
         {
-          "claim": "DART works with a Wyoming statutory trust.",
+          "claim": "The DART website identifies a Wyoming statutory trust vault.",
           "status": "Verified",
           "sources": [
             {
@@ -827,31 +833,35 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Page text lists jurisdiction Wyoming, US and a statutory trust vault. The Crypto Recovery Trust's independence and the trustee were not checked."
+          "method": "The site describes the vault structure. Its use in a specific recovery was not checked."
         },
         {
-          "claim": "About 70,500 ETH from TheDAO's 2016 refund contracts is unclaimed.",
-          "status": "Not verified",
+          "claim": "TheDAO’s launch announcement lists about 70,500 ETH from the ExtraBalance contract.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "thedao.fund",
-              "url": "https://thedao.fund"
+              "label": "TheDAO Security Fund launch announcement",
+              "url": "https://paragraph.com/@thedao.fund/thedao-security-fund-activating-75000-eth-for-ethereum-security"
+            },
+            {
+              "label": "TheDAO FAQ",
+              "url": "https://thedao.fund/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The site says unclaimed ETH has sat idle for a decade. The figure 70,500 ETH was not found on the page and was not checked onchain."
+          "method": "TheDAO’s launch post and FAQ state the historical amount. This check did not compute a current balance."
         },
         {
-          "claim": "Anthropic measured exploitable value doubling roughly every 1.3 months.",
-          "status": "Not verified",
+          "claim": "Anthropic reported that simulated exploit revenue on its 2025 benchmark roughly doubled every 1.3 months.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Proposal",
-              "url": "https://initiatives.thedao.fund/initiative/an-open-bug-bounty-program-for-all-of-ethereum-white-hat-res"
+              "label": "Anthropic benchmark paper",
+              "url": "https://www.anthropic.com/research/smart-contracts"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The linked Anthropic page was not fetched in this pass."
+          "method": "The paper reports a rate on its simulated benchmark. The finding is scoped to the benchmark period and setup."
         }
       ],
       "questions": [
@@ -1179,16 +1189,16 @@
           "method": "The guide page exists. Page availability does not show the Builder works, and no run was performed."
         },
         {
-          "claim": "A Notations prototype exists in its spec.",
-          "status": "Not verified",
+          "claim": "Blossom Labs has an open Notations design issue in the Assertions repository.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Notations issue",
+              "label": "Assertions Notations design issue",
               "url": "https://github.com/BlossomLabs/Assertions/issues/10"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The issue URL is named in the proposal. Its content was not reviewed."
+          "method": "GitHub issue 10 describes the design. This does not establish a running prototype."
         }
       ],
       "questions": [
@@ -1616,7 +1626,7 @@
       ],
       "claimChecks": [
         {
-          "claim": "A public preview covers the 20 largest Ethereum DeFi protocols.",
+          "claim": "The public Audit Transparency preview lists 20 Ethereum DeFi protocols.",
           "status": "Verified",
           "sources": [
             {
@@ -1625,7 +1635,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The preview page returns HTTP 200 and its embedded data lists 20 protocol slugs (Lido, Aave, SSV Network, Spark, LayerZero, Ethena, Morpho, Maker, Uniswap, Chainlink and others). Whether they are the 20 largest by TVL was not checked."
+          "method": "The public preview listed 20 protocols. The ordering by total value locked and coverage of the largest protocols were not checked."
         },
         {
           "claim": "The prototype maps contracts and proxies, collects audits with stated commit and scope, rebuilds audited code and compares it to live bytecode.",
@@ -1640,20 +1650,16 @@
           "method": "The page presents per-contract results with audit report links and describes its method and limits. No repository or tooling is linked, so the comparison was not reproduced. The page calls itself an early prototype with results that are incomplete and some wrong."
         },
         {
-          "claim": "92 of 157 protocols on the Rekt list were hacked through unaudited or out-of-scope code (Ackee, 2023).",
+          "claim": "Ackee reports that 92 of the 157 protocols it examined on the Rekt list were hacked through unaudited code or code outside audit scope.",
           "status": "Verified",
           "sources": [
             {
-              "label": "Ackee article, archived 2024-08-16",
-              "url": "http://web.archive.org/web/20240816111703/https://ackee.xyz/blog/why-we-need-to-start-using-erc-7512-onchain-audit-representation-right-now/"
-            },
-            {
-              "label": "Ackee article, link in the proposal",
-              "url": "https://ackee.xyz/blog/why-we-need-to-start-using-erc-7512-onchain-audit-representation-right-now"
+              "label": "Ackee article on audit scope",
+              "url": "https://medium.com/ackee-blockchain/why-we-need-to-start-using-erc-7512-onchain-audit-representation-right-now-90a9a97ef03f"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The archived copy, dated 2023-09-19 and written by Josef Gattermayer, states 92 out of 157 protocols listed on Rekt. The live article URL returned HTTP 404 on 2026-11-28, so the archived copy was used."
+          "method": "The number comes from the cited article. The event classifications were not independently recounted."
         },
         {
           "claim": "SEAL 911 has handled 3,300+ tickets.",
@@ -1930,7 +1936,7 @@
       ],
       "claimChecks": [
         {
-          "claim": "PRSpec is a working open-source project with a public repository.",
+          "claim": "PRSpec has a public MIT-licensed repository.",
           "status": "Verified",
           "sources": [
             {
@@ -1939,7 +1945,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API: public MIT repository created 2026-02-03, last push 2026-11-12, 16 stars, 1 fork, not archived, contributors Fosurero (66), Hardisky (6) and abolukaa9 (2). The tool was not run."
+          "method": "The GitHub repository lists an MIT license. The tool was not run."
         },
         {
           "claim": "The witness engine runs 34 cross-client checks (EIP-1559 and EIP-4844): 34 matched, 0 mismatched, 0 incomplete, with two combinations lacking code anchors.",
@@ -2002,16 +2008,24 @@
           "method": "The verification record states 210 passed and 2 not run (they need an API key). The test suite was not run here."
         },
         {
-          "claim": "PRSpec's development history includes technical discussions with Nethermind, EF execution-specs contributors, Besu and go-ethereum.",
-          "status": "Not verified",
+          "claim": "Public discussions in the Besu, Nethermind and Ethereum execution-specs repositories cite PRSpec.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Proposal",
-              "url": "https://initiatives.thedao.fund/initiative/automated-eip-compliance-checks-for-ethereum-clients"
+              "label": "Besu issue 9850",
+              "url": "https://github.com/besu-eth/besu/issues/9850"
+            },
+            {
+              "label": "Nethermind issue 10522",
+              "url": "https://github.com/NethermindEth/nethermind/issues/10522"
+            },
+            {
+              "label": "Ethereum execution-specs issue 2212",
+              "url": "https://github.com/ethereum/execution-specs/issues/2212"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The proposal gives no links. The GitHub issue searches for such discussions returned errors and were not completed."
+          "method": "The linked issue threads cite PRSpec. An integration commitment was not confirmed."
         }
       ],
       "questions": [
@@ -2247,12 +2261,16 @@
           "status": "Verified",
           "sources": [
             {
-              "label": "DeFi Security Summit 2026 agenda",
-              "url": "https://defisecuritysummit.org/2026/agenda"
+              "label": "DeFi Security Summit session transcript",
+              "url": "https://defisecuritysummit.org/2026/transcripts/_l0JuHU2roQ/"
+            },
+            {
+              "label": "DeFi Security Summit recording",
+              "url": "https://defisecuritysummit.org/2026/videos?watch=_l0JuHU2roQ"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Agenda lists the talk under the speaker name Peter Kacherginsky, Day 1. Whether the speaker is the BlockThreat editor was not stated on the agenda; the name matches the proposal and the BlockThreat About page author."
+          "method": "The conference organizer publishes the session transcript and recording under Peter Kacherginsky’s name."
         },
         {
           "claim": "The editor has 20+ years in security and founded Coinbase's blockchain security team.",
@@ -2267,16 +2285,20 @@
           "method": "The About page states 20+ years of experience. The Coinbase claim was not found on a public page checked."
         },
         {
-          "claim": "The Ethereum Foundation and TheDAO Security Fund each sponsored BlockThreat once before.",
-          "status": "Not verified",
+          "claim": "TheDAO lists BlockThreat in Round 1, and the Ethereum Foundation’s ETH Rangers recap names Peter Kacherginsky and points to BlockThreat as an output.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "TheDAO Security Fund Round 1 record: BlockThreat",
-              "url": "https://thedao.fund/transparency/blockthreat"
+              "label": "TheDAO transparency",
+              "url": "https://thedao.fund/transparency"
+            },
+            {
+              "label": "Ethereum Foundation ETH Rangers recap",
+              "url": "https://blog.ethereum.org/2026/04/16/eth-rangers-recap"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "A Round 1 record named BlockThreat with the same website exists. No Ethereum Foundation source was found."
+          "method": "The Round 1 record matches by project name and site. The Foundation’s recap establishes the program connection; a direct grant from the Foundation to BlockThreat was not established."
         }
       ],
       "questions": [
@@ -2753,7 +2775,7 @@
         {
           "grant": "Ethereum Foundation Trillion Dollar Security grant (106,100 USD, 2025-07)",
           "funder": "Ethereum Foundation (ESP)",
-          "promised": "Finalize the wallet attribute set, define the stage system and rate at least 10 software and 3 hardware wallets above 90% (Rabby, Daimo, Ambire already rated), per the grant proposal.",
+          "promised": "The grant proposal calls for finalizing attributes and the stage system, assessing 10 additional software wallet versions (13 total) and 3 hardware wallets to at least 90% completeness. The public stage definitions are available. The completeness thresholds were not reproduced.",
           "status": "Partly delivered",
           "sources": [
             {
@@ -2842,7 +2864,7 @@
           "method": "Site returns HTTP 200. GitHub API shows MIT license, 137 stars, 106 forks, last push 2026-11-28 and about 3,411 commits on the default branch since 2025-11-28."
         },
         {
-          "claim": "A public test page applies the benchmark transactions to any wallet.",
+          "claim": "Walletbeat publishes a test playground with benchmark transaction options.",
           "status": "Verified",
           "sources": [
             {
@@ -2851,7 +2873,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The page loads a wallet test playground with ERC20 approve, transfer, Aave supply, EIP-7702 batch and custom transaction tests, and an ERC-8213 tab. No wallet was connected, so results were not run."
+          "method": "The public test page shows benchmark transaction options. Wallet connections and transaction execution were not tested."
         },
         {
           "claim": "An impact log file exists in the repository and lists dated wallet reactions.",
@@ -3641,16 +3663,16 @@
           "method": "No independent public source states this. The node's contents were not queried."
         },
         {
-          "claim": "EF funded the analytics workstream of the same Blobscan project.",
-          "status": "Not verified",
+          "claim": "The Ethereum Foundation lists a 2022 Layer 2 Community Grant for Blossom Labs’ Blobscan.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Blobscan funding page",
-              "url": "https://docs.blobscan.com/docs/funding"
+              "label": "Ethereum Foundation Layer 2 Community Grants roundup",
+              "url": "https://blog.ethereum.org/2023/02/14/layer-2-grants-roundup"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The Blobscan funding page (self-published) lists an Ethereum Foundation grant of USD 100,000 in 2022. The page does not name an analytics workstream, and no Ethereum Foundation source was found."
+          "method": "The Foundation’s roundup names the project. It does not specify an allocation amount or analytics workstream."
         }
       ],
       "questions": [
@@ -3811,7 +3833,7 @@
       "deliveryTimeline": [],
       "claimChecks": [
         {
-          "claim": "Arseniy Reutov is CTO and Co-founder of Decurity.",
+          "claim": "Quicknode’s publication credits Arseniy Reutov as CTO and co-founder of Decurity.",
           "status": "Verified",
           "sources": [
             {
@@ -3820,31 +3842,35 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The Quicknode post carries the byline 'By Arseniy Reutov, CTO and Co-founder, Decurity'. This is the author's own byline on a third-party blog."
+          "method": "The public author byline lists the title and company. Current employment was not independently checked."
         },
         {
-          "claim": "Defimon rescued $1.84M for Foom.cash on February 26, 2026.",
-          "status": "Not verified",
+          "claim": "Foom Cash reported about $1.84 million recovered in a response involving Duha and Decurity.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Defimon blog post named in the proposal",
-              "url": "https://defimon.xyz/blog/foom-cash-whitehat-rescue-february-2026"
+              "label": "Protocol announcement with reported recovery",
+              "url": "https://x.com/Foomclub_/status/2028231845788188747"
+            },
+            {
+              "label": "Account of the recovery",
+              "url": "https://usethebitcoin.com/news/foom-cash-recovery/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The Defimon page returned a bot check (HTTP 403) to an automated request. No independent report was checked."
+          "method": "The protocol's announcement reports a combined recovery. Public coverage attributes parts of the response to Duha and Decurity."
         },
         {
-          "claim": "Defimon rescued $512K for Squid Router on April 7, 2026.",
-          "status": "Not verified",
+          "claim": "Decurity reports that Defimon recovered about $512,000 for Squid Router on April 7, 2026.",
+          "status": "Applicant statement",
           "sources": [
             {
-              "label": "DefimonAlerts post named in the proposal",
-              "url": "https://x.com/DefimonAlerts/status/2041530294369386806"
+              "label": "Decurity's public research",
+              "url": "https://rescue-window.decurity.io/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The post is on X and could not be read. No independent report was checked."
+          "method": "Decurity lists the figure in its own research. The transfers were not independently totaled."
         },
         {
           "claim": "Defimon detects attacks across several EVM chains.",
@@ -4277,20 +4303,16 @@
           "method": "The Radar page is dated Nov 07, 2025, credits SEAL Intel and Heiner Garcia, and describes Heiner as a SEAL Intel member."
         },
         {
-          "claim": "Heiner presented this research at Insomni'hack and DEF CON.",
-          "status": "Not verified",
+          "claim": "DEF CON 34’s agenda names Heiner García of NorthScan and Mauro Eldritch for a talk on DPRK IT-worker research.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Insomni'hack talk page",
-              "url": "https://insomnihack.ch/talks/smile-youre-on-camera-livestreaming-from-north-koreas-it-workers-laptop-farm/"
-            },
-            {
-              "label": "NorthScan About page",
-              "url": "https://northscan.co/about"
+              "label": "DEF CON 34 talk list",
+              "url": "https://defcon.outel.org/dcwp/dc34/activities/dctalkslist/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The NorthScan About page states both presentations. The Insomni'hack talk page loaded but the fetched text did not name the speaker, and no DEF CON page was found."
+          "method": "The conference agenda confirms the listing. A recording and the separate Insomni’hack talk were not confirmed."
         },
         {
           "claim": "A working private platform stores and connects GitHub accounts, takes profile snapshots and maps follower networks.",
@@ -4898,16 +4920,20 @@
           "method": "The Advertise page states 6,000+ audio subscribers, 4,000+ newsletter subscribers and 26,000+ combined social followers. Not verified: user, request and subscriber counts come from the applicant's own pages; no independent public source was found."
         },
         {
-          "claim": "ETH Daily has covered Ethereum for over 4 years.",
+          "claim": "ETH Daily published an Ethereum briefing in June 2022 and maintains a public archive.",
           "status": "Verified",
           "sources": [
             {
-              "label": "ETH Daily Advertise page",
-              "url": "https://ethdaily.io/ads"
+              "label": "June 2022 Ethereum briefing",
+              "url": "https://ethdaily.io/000"
+            },
+            {
+              "label": "ETH Daily archive",
+              "url": "https://ethdaily.io/archive"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The Advertise page says the briefing runs 'since 2022'. Four years from 2022 reaches 2026. Continuity was not checked."
+          "method": "The dated episode and archive are public. Every intervening release was not enumerated."
         },
         {
           "claim": "A public security archive exists.",
@@ -5202,16 +5228,16 @@
           "method": "The site footer says 'Independent Nonprofit Public-Benefit Exploit Research'. No registry record was checked."
         },
         {
-          "claim": "David Theodore was a founding member of the Ethereum Foundation Protocol Security Team and a founding board member of SEAL.",
-          "status": "Not verified",
+          "claim": "The Devcon archive records a 2022 presentation by David Theodore on automated fuzz harness generation.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Proposal",
-              "url": "https://initiatives.thedao.fund/initiative/ethsec-ai-security-review-of-the-ethereum-ecosystem"
+              "label": "Devcon 6 session",
+              "url": "https://archive.devcon.org/devcon-6/nosy-neighbor-automated-fuzz-harness-generation-for-golang-projects/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "No public page confirming these roles was fetched."
+          "method": "The session archive names him and dates the talk. It does not establish founding roles."
         }
       ],
       "questions": [
@@ -5526,8 +5552,8 @@
         "website": "https://revoke.cash/",
         "previousFunding": [
           {
-            "label": "Optimism RetroPGF funding, per the Revoke.cash About page (self-published)",
-            "url": "https://revoke.cash/about"
+            "label": "Optimism Round 3 allocation results, row 39",
+            "url": "https://docs.google.com/spreadsheets/d/1h6hPbRE5w8iJxVhxOSYvkMYz-HC6-lePOegXw-usW5Q/edit#range=A39:F39"
           },
           {
             "label": "TheDAO Security Fund Round 1 record: Revoke.cash",
@@ -5574,28 +5600,32 @@
       ],
       "claimChecks": [
         {
-          "claim": "Rosco Kalis created Revoke.cash in 2019 and has worked on it full-time since 2022.",
+          "claim": "The Revoke.cash About page credits Rosco Kalis with creating it in 2019 and working on it full-time since 2022.",
+          "status": "Applicant statement",
+          "sources": [
+            {
+              "label": "Revoke.cash About page",
+              "url": "https://revoke.cash/about"
+            }
+          ],
+          "checkedOn": "2026-11-28",
+          "method": "The dates are stated in Revoke.cash’s published history."
+        },
+        {
+          "claim": "Optimism’s published RetroPGF Round 3 results list 149,068.93 OP for Revoke.cash.",
           "status": "Verified",
           "sources": [
             {
-              "label": "Revoke.cash About page",
-              "url": "https://revoke.cash/about"
-            }
-          ],
-          "checkedOn": "2026-11-28",
-          "method": "The About page timeline gives October 2019 creation and September 2022 full-time. This is the project's own page."
-        },
-        {
-          "claim": "Revoke.cash received Optimism RetroPGF funding.",
-          "status": "Not verified",
-          "sources": [
+              "label": "Optimism Round 3 allocation results, row 39",
+              "url": "https://docs.google.com/spreadsheets/d/1h6hPbRE5w8iJxVhxOSYvkMYz-HC6-lePOegXw-usW5Q/edit#range=A39:F39"
+            },
             {
-              "label": "Revoke.cash About page",
-              "url": "https://revoke.cash/about"
+              "label": "Optimism Round 3 recipient announcement",
+              "url": "https://www.optimism.io/blog/announcing-retropgf-round-3-recipients"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The About page lists January 2024 Optimism RetroPGF funding. This is the applicant's own page, so the statement is applicant-reported. No independent public source such as a RetroPGF results page was found. The grant amount was not checked."
+          "method": "Row 39 of Optimism's published results lists Revoke.Cash and the allocation. An onchain transfer was not traced."
         },
         {
           "claim": "A public exploit list exists with a submission template, MIT licensed.",
@@ -5650,16 +5680,16 @@
           "method": "The exploits page states Radiant 'is still draining wallets'. This is the applicant's own page and the drain counts and receiver address were not checked onchain."
         },
         {
-          "claim": "Revoke.cash indexes approvals on 100+ EVM networks.",
-          "status": "Not verified",
+          "claim": "Revoke.cash’s public FAQ lists 80 mainnets and six testnets.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Revoke.cash home page",
-              "url": "https://revoke.cash/"
+              "label": "Revoke.cash supported networks FAQ",
+              "url": "https://revoke.cash/learn/faq"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The home page states 80+ networks. The proposal states 100+. The difference was not resolved."
+          "method": "The counts come from the current FAQ’s network lists. Indexing and revocation were not tested on every network."
         },
         {
           "claim": "Embeds exist in Ledger, Safe, World App and Farcaster.",
@@ -6360,16 +6390,16 @@
           "method": "Not checked against the EIP repository or a Microsoft MVP profile. The GitHub profile exists (login benaadams, created 2011-10-21)."
         },
         {
-          "claim": "Julian Sutherland holds an Imperial College London PhD with publications at ECOOP, ESOP and ACM TOPLAS.",
-          "status": "Not verified",
+          "claim": "Imperial’s profile lists Julian Sutherland’s 2022 PhD defense and publications at ECOOP, ESOP and ACM TOPLAS.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Imperial College VTSS profile",
+              "label": "Imperial College London research profile",
               "url": "https://vtss.doc.ic.ac.uk/people/sutherland.html"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The profile confirms he defended a PhD thesis in 2022 and is a Formal Verification Engineer at Nethermind. The listed venues were not checked, and his title there differs from the proposal's Head of Formal Verification."
+          "method": "The university’s profile lists his degree and links publications in all three venues."
         },
         {
           "claim": "Previous Ethereum Foundation funding supported Cancun formalisation.",
@@ -6661,16 +6691,16 @@
           "method": "The Dedaub post states the engine has run since September 2018 with more than 12,000 registered users across nine EVM chains. The proposal figures are higher and may be later. Not verified: user, request and subscriber counts come from the applicant's own pages; no independent public source was found."
         },
         {
-          "claim": "Dedaub published audit reports.",
-          "status": "Not verified",
+          "claim": "Dedaub’s public audit-report index lists reports for SatLayer and iLayer.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Dedaub audits page named in the proposal",
-              "url": "https://dedaub.com/audits"
+              "label": "Dedaub’s public audit reports",
+              "url": "https://dedaub.com/audit-reports/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The page returned a bot check or error to an automated request, so contents were not read."
+          "method": "The report index includes entries for both projects."
         }
       ],
       "questions": [
@@ -6960,6 +6990,10 @@
             {
               "label": "Snapshot election proposal",
               "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x131574819442cb6da293795ee9faeec4754a5af664b535b654b3d9d3d53f47e1"
+            },
+            {
+              "label": "Arbitrum Foundation audit program launch",
+              "url": "https://forum.arbitrum.foundation/t/arbitrum-audit-program-is-now-live-accepting-applications/29748"
             }
           ],
           "checkedOn": "2026-11-28",
@@ -6978,20 +7012,16 @@
           "method": "No public employment record was fetched."
         },
         {
-          "claim": "The Echidna repository is public and maintained, and the 2.3 releases added symbolic verification and an experimental MCP interface.",
-          "status": "Not verified",
+          "claim": "The Echidna repository documents symbolic execution in v2.3.0 and an experimental MCP interface in the v2.3.2 agents preview.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "GitHub repository crytic/echidna",
-              "url": "https://github.com/crytic/echidna"
-            },
-            {
-              "label": "Roadmap discussion 1612",
-              "url": "https://github.com/crytic/echidna/issues/1612"
+              "label": "Echidna releases",
+              "url": "https://github.com/crytic/echidna/releases"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API: AGPL-3.0, created 2017-08-27, last push 2026-11-28, latest release v2.4.0 on 2026-11-04, 30 releases. The repository facts are verified. The 2.3 feature list was not checked against release notes. Issue 1612 is open and titled 'Roadmap discussion for 2026 and 2027'."
+          "method": "The versioned release notes distinguish the symbolic execution release from the experimental agents preview. The features were not run."
         },
         {
           "claim": "The public fuzzing campaigns list shows Echidna in real audit work.",
@@ -7173,16 +7203,16 @@
           "method": "Both files exist on HEAD. The guide describes ERC-8176 hashing, EAS offchain attestations and PR submission to a sigs folder."
         },
         {
-          "claim": "All attestations in the registry are signed by one firm.",
+          "claim": "All 169 signature filenames in the checked ERC-7730 registry tree carry the same signer address.",
           "status": "Verified",
           "sources": [
             {
-              "label": "clear-signing-erc7730-registry",
-              "url": "https://github.com/ethereum/clear-signing-erc7730-registry"
+              "label": "ERC-7730 registry tree snapshot",
+              "url": "https://api.github.com/repos/ethereum/clear-signing-erc7730-registry/git/trees/4754709c888d56175e2184252a8017239a8fa8c9?recursive=1"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "On 2026-11-28 the repository tree has 169 sig files under registry/*/sigs, and all 169 file names carry the same signer address 0x3846c3A30E62075Fa916216b35EF04B8F53931f6. The dropped-attestations list names Cyfrin as auditor in each row. The proposal counted 166 on 2026-10-31."
+          "method": "The checked repository tree shows one signer address across the 169 signature filenames. This check did not establish the address owner."
         },
         {
           "claim": "The registry had 739 descriptors on 2026-10-31.",
@@ -7503,24 +7533,28 @@
           "status": "Verified",
           "sources": [
             {
-              "label": "Snapshot proposal GIP-153",
-              "url": "https://snapshot.org/#/s:gnosis.eth/proposal/0x5522f4cbd034c966a08d6901b05c7ad7300041b3e0d75a0ad3da868af1a98b98"
-            }
-          ],
-          "checkedOn": "2026-11-28",
-          "method": "Snapshot hub API: space gnosis.eth, status closed, scores For about 123,158, Against about 115, Abstain about 151. The GIP body states it asks for alignment on direction and requests no funds. Quorum rules were not checked."
-        },
-        {
-          "claim": "Gnosis Chain is the first governance-backed adopter.",
-          "status": "Not verified",
-          "sources": [
+              "label": "GnosisDAO August 2026 community summary",
+              "url": "https://gnosisdao.ghost.io/gnosis-dao-community-summary-august-2026/"
+            },
             {
               "label": "Snapshot proposal GIP-153",
               "url": "https://snapshot.org/#/s:gnosis.eth/proposal/0x5522f4cbd034c966a08d6901b05c7ad7300041b3e0d75a0ad3da868af1a98b98"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Only the opening part of the GIP text was read. No source was found that confirms or contradicts the ordering."
+          "method": "The GnosisDAO community summary records the passage of GIP-153."
+        },
+        {
+          "claim": "GIP-153 approved a transition for Gnosis Chain to become the first ZK-proven EEZ rollup.",
+          "status": "Verified",
+          "sources": [
+            {
+              "label": "GnosisDAO August 2026 community summary",
+              "url": "https://gnosisdao.ghost.io/gnosis-dao-community-summary-august-2026/"
+            }
+          ],
+          "checkedOn": "2026-11-28",
+          "method": "The governance record describes an approved transition. This check did not establish completion."
         },
         {
           "claim": "Gnosis commits $30,000 to this goal and hosts the testnet nodes.",
@@ -7763,6 +7797,10 @@
             {
               "label": "Follow-up proposal recap of the April 2024 launch",
               "url": "https://research.lido.fi/t/strengthen-d-u-c-k-governance-assurance-and-real-world-adoption/9849"
+            },
+            {
+              "label": "D.U.C.K. public launch and outputs",
+              "url": "https://research.lido.fi/t/d-u-c-k-distributed-utilization-of-configurations-and-knowledge-proposal/5848/17"
             }
           ],
           "checkedOn": "2026-11-28"
@@ -7780,6 +7818,10 @@
             {
               "label": "ValOS GitHub repository",
               "url": "https://github.com/lidofinance/valos"
+            },
+            {
+              "label": "Lido NOM delivery confirmation",
+              "url": "https://research.lido.fi/t/strengthen-d-u-c-k-governance-assurance-and-real-world-adoption/9849/5"
             }
           ],
           "checkedOn": "2026-11-28"
@@ -8739,20 +8781,16 @@
           "method": "Crossref lists the paper in the Proceedings of the 14th ACM Workshop on Artificial Intelligence and Security (2021-11-15). Authors include Pritha Gupta, Eyke Hullermeier and Juraj Somorovsky."
         },
         {
-          "claim": "AutoSCA was developed in the context of Achelos.",
-          "status": "Not verified",
+          "claim": "The LeakDetectAI proposal attributes predecessor AutoSCA work to the context of Achelos.",
+          "status": "Applicant statement",
           "sources": [
             {
-              "label": "Proposal link to github.com/achelos/AutoSCA",
-              "url": "https://github.com/achelos/AutoSCA"
-            },
-            {
-              "label": "Achelos website",
-              "url": "https://www.achelos.de/en"
+              "label": "LeakDetectAI public proposal",
+              "url": "https://github.com/SEC4AI-AI4SEC/leakdetect-giveth-qf/blob/main/LeakDetectAI_Ethereum_1TS_Proposal.md"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The GitHub API returned 404 for achelos/AutoSCA, so the linked repository was not found. The Achelos relationship was not confirmed by a public source."
+          "method": "The applicant makes the attribution in its public proposal. The linked Achelos repository returned 404."
         },
         {
           "claim": "LeakDetectAI was selected for the Ethereum Security Quadratic Funding round with support from Giveth and TheDAO Security Fund.",
@@ -9589,16 +9627,20 @@
       ],
       "claimChecks": [
         {
-          "claim": "A working prototype exists as a Tauri desktop app with an embedded Helios light client and local Sourcify verification.",
+          "claim": "The public Onay repository describes a Tauri prototype with a Helios client and local Sourcify verification.",
           "status": "Verified",
           "sources": [
             {
-              "label": "GitHub repository sourcifyeth/project-independence",
-              "url": "https://github.com/sourcifyeth/project-independence"
+              "label": "Onay repository",
+              "url": "https://github.com/sourcifyeth/project-onay"
+            },
+            {
+              "label": "Sourcify’s Onay project article",
+              "url": "https://docs.sourcify.dev/blog/onay-local-signing-companion/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API: the repository (now named project-onay, same URL redirects) was created 2026-06-06, last push 2026-06-12, no releases. Its README describes Helios chain state, local recompilation against Sourcify sources, ERC-7730 clear signing, local EVM simulation and Ledger signing. The app was not run, so these capabilities are not confirmed."
+          "method": "The repository documents the prototype design. The app was not installed or run."
         },
         {
           "claim": "The browser build runs at explorer.sourcify.app against live contracts on mainnet.",
@@ -9921,8 +9963,8 @@
           "method": "Applicant statement. No public repository with that name was found among the organization's public repositories listed by the GitHub API (21 public repositories, none named for the risk map). A private repository cannot be seen."
         },
         {
-          "claim": "Shahaf Nacson is a co-author of ERC-4337 and was formerly with the Ethereum Foundation.",
-          "status": "Not verified",
+          "claim": "The official ERC-4337 page lists Shahaf Nacson as a co-author.",
+          "status": "Verified",
           "sources": [
             {
               "label": "EIP-4337",
@@ -9930,19 +9972,23 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "EIP-4337 lists Shahaf Nacson (@shahafn) among its authors, so co-authorship is confirmed. The former Ethereum Foundation role was not confirmed in a source."
+          "method": "The EIP lists him in the author field. This source does not establish employment history."
         },
         {
-          "claim": "Henri Binsztok is an OKcontract Labs co-founder, previously at WALLIX.",
-          "status": "Not verified",
+          "claim": "OKcontract credits Henri Binsztok as a co-founder, and the WALLIX awless repository credits him for work on the tool.",
+          "status": "Verified",
           "sources": [
+            {
+              "label": "OKcontract’s ETHSF recap",
+              "url": "https://okcontract.com/blog/wrapping-up-ethsf-ai-meets-blockchain-in-the-bay/"
+            },
             {
               "label": "awless README",
               "url": "https://github.com/wallix/awless/blob/master/README.md"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The awless README names him as a creator of the project at WALLIX. His OKcontract Labs co-founder role and dates were not confirmed."
+          "method": "The project post and repository document these two roles. Dates and employment terms were not confirmed."
         },
         {
           "claim": "Ida Swarczewskaja is an OKcontract Labs co-founder, previously Head of UX/UI at Mirakl.",
@@ -10286,20 +10332,20 @@
           "method": "The page loads and shows a default-risk prediction interface. GitHub API: public MIT repository created 2026-08-04, last push 2026-10-25, 0 stars, contributors include nvm1410. Market behavior was not tested. Trading figures on the page are live data and are not recorded."
         },
         {
-          "claim": "Gitcoin's GG24 Deep Funding round used Seer's markets to help allocate USD 350,000 across 98 open-source repositories.",
+          "claim": "Gitcoin’s GG24 round used weights from the concluded Seer market to calculate allocations for a $350,000 distribution covering 98 repositories and their dependencies.",
           "status": "Verified",
           "sources": [
             {
-              "label": "Gitcoin governance: Deep Funding GG24 round update",
-              "url": "https://gov.gitcoin.co/t/deep-funding-gg24-web3-tooling-and-infra-round/25040"
+              "label": "Gitcoin GG24 final distribution memo",
+              "url": "https://gov.gitcoin.co/t/gg24-deep-funding-distribution/25467"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The forum post states the round approved USD 350,000 for allocation via deep funding on a Seer prediction market and gives a total set of 98 repos. The post is dated 2026-01-11 and was read in part; the final allocation outcome was not checked."
+          "method": "Gitcoin’s final distribution memo publishes calculated allocation weights. Individual transfers were not traced."
         },
         {
-          "claim": "Seer and Kleros have run and settled markets with a similar stack (Foresight movie experiment).",
-          "status": "Verified",
+          "claim": "Kleros reported that its second Foresight movie experiment settled and redemptions were enabled.",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "Kleros blog: season 2 of the Foresight movie experiment",
@@ -10307,7 +10353,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The Kleros blog post dated 31 Aug 2026 says session 2 resolved with twenty markets and redemption live. The post is by Kleros, so this is a self-published source. It does not name the same stack as the risk market."
+          "method": "The project’s post reports the outcome. It does not establish a deployment relationship with the proposed risk-pricing system."
         },
         {
           "claim": "A risk-scoring platform has already asked to show the price next to its own score.",
@@ -11055,7 +11101,7 @@
       ],
       "claimChecks": [
         {
-          "claim": "Daric has published RTL, SDK and documentation.",
+          "claim": "CrossBar publishes Daric hardware, SDK and documentation repositories and identifies Baochip-1x RTL as available.",
           "status": "Verified",
           "sources": [
             {
@@ -11069,10 +11115,14 @@
             {
               "label": "daric-doc",
               "url": "https://github.com/crossbar-inc/daric-doc"
+            },
+            {
+              "label": "CrossBar hardware overview",
+              "url": "https://crossbar-inc.com/blogs/all/overview-of-crossbar-hardware-reram-and-chip"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API: all three public repositories exist. daric-hardware (Apache-2.0, created 2026-04-23, last push 2026-08-31, 3 stars), daric-sdk (Apache-2.0, created 2026-04-23, last push 2026-10-13, 15 stars) and daric-doc (created 2026-08-16, sections Daric, EVB, RISCV Development, Download Tool, FAQ). Whether the hardware repository contains complete RTL was not checked."
+          "method": "The repositories exist. CrossBar describes the Baochip-1x release. Complete third-party RTL coverage was not assessed."
         },
         {
           "claim": "The post-quantum library (ML-DSA, ML-KEM) is NIST CAVP-validated on the RISC-V core.",
@@ -11084,7 +11134,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The NIST CSRC page lists the CrossBar Daric PQC Cryptographic Library, vendor Crossbar, Inc., with ML-DSA KeyGen, SigGen and SigVer and ML-KEM entries for both the Arm Cortex-M7 and RISC-V core operating environments, last updated 9/28/2026."
+          "method": "NIST lists CAVP certificate A9051 for CrossBar Daric V1.0.0 with ML-DSA and ML-KEM on RISC-V and Cortex-M7. NIST records September 28, 2026 as the first validation date."
         },
         {
           "claim": "The shared Ethereum signer runs on Ostros hardware with verifiable signing (ERC-8213), demoed at Devcon 8.",
@@ -11648,6 +11698,10 @@
           "status": "Verified",
           "sources": [
             {
+              "label": "Gnosis launch announcement",
+              "url": "https://www.gnosis.io/blog/shutterized-gnosis-chain-is-live"
+            },
+            {
               "label": "Shutter blog: decommissioning post",
               "url": "https://blog.shutter.network/decommissioning-the-encrypted-mempool-on-gnosis-chain/"
             },
@@ -11657,7 +11711,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Shutter's blog says Gnosis Chain was the first mainnet to run a Shutter encrypted mempool, for over two years, and that it would be decommissioned on 2026-11-25. The deployment is therefore past, not live. These are Shutter's own statements."
+          "method": "Gnosis announced that its Shutter integration went live. Shutter's later post describes plans to decommission it."
         },
         {
           "claim": "A Shutterized OP Stack testnet was launched on Sepolia.",
@@ -12269,8 +12323,8 @@
           "method": "GitHub API: public Apache-2.0 repository created 2026-10-08, last push 2026-11-14, 0 stars, no GitHub releases. The npm registry lists the package with latest tag 0.7.1. The install page says release 0.12.0 is built but not on npm yet. The Snap was not installed or run."
         },
         {
-          "claim": "The live analyzer checked 12 real Ethereum transactions involving 97 contract calls.",
-          "status": "Verified",
+          "claim": "The Proof Before Sign demo reports 12 signed simulations across nine protocols, covering 97 simulated contract calls.",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "Proof Before Sign demo",
@@ -12278,35 +12332,27 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The demo page records 12 signed simulations, 9 protocols and 97 simulated contract calls at blocks 26,403,765 to 26,404,864. These are the applicant's own recorded data, and the simulations were not rerun."
+          "method": "The public demo table covers blocks 26,403,765 to 26,404,864. The simulations were not rerun."
         },
         {
-          "claim": "Only 2 of the 97 calls had a recorded byte-for-byte match to a reviewed build.",
-          "status": "Verified",
+          "claim": "The public demo reports 2 byte-for-byte matches, 69 other calls in audit scope, 26 calls without a matched audit report, and 0 unchecked.",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "Proof Before Sign demo",
               "url": "https://proofofaudits.com/demos/proof-before-sign"
-            }
-          ],
-          "checkedOn": "2026-11-28",
-          "method": "The per-transaction table on the demo page shows one byte-for-byte match each for the Aave V4 supply and the Uniswap V2 LP approval, two in total. This is the applicant's own record and was not rederived."
-        },
-        {
-          "claim": "Another 74 calls ran code in files named in audit reports and 21 had no matching public audit.",
-          "status": "Not verified",
-          "sources": [
+            },
             {
-              "label": "Proof Before Sign demo",
-              "url": "https://proofofaudits.com/demos/proof-before-sign"
+              "label": "Official proposal, revision 2",
+              "url": "https://initiatives.thedao.fund/api/initiatives/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a/revisions/2"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The demo page currently reads 71 calls in audit scope, which includes the 2 byte-for-byte matches, so 26 are not matched. The proposal figures are 2 plus 74 in scope and 21 unmatched. The page data may have been updated after the proposal, so no contradiction is asserted."
+          "method": "The demo rows sum to 71 in audit scope, including the 2 byte-for-byte matches. The proposal lists 74 other in-scope and 21 unmatched. The two sources show different figures. We checked the demo table and did not reproduce the simulations."
         },
         {
           "claim": "The function explorer lists 25,695 callable functions across fourteen protocols at block 26,392,435: 14,577 in a cited audit scope (56.7%), 11,118 not matched to a report (43.3%), and 0 not checked.",
-          "status": "Verified",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "Function explorer",
@@ -12314,69 +12360,101 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "totalLabel": "25,695 callable functions",
+          "method": "The source page states these counts at block 26,392,435. The scope matches were not independently reproduced. The proposal lists an earlier count for a different snapshot.",
           "breakdown": [
-            { "label": "In a cited audit scope", "count": 14577, "tone": "in_scope" },
-            { "label": "Not matched to a report", "count": 11118, "tone": "unmatched" },
-            { "label": "Not checked", "count": 0, "tone": "unchecked" }
-          ],
-          "method": "The explorer page states these four counts and block 26,392,435. Checked 28 Nov 2026. The functions were not re-counted here. The proposal's earlier figure of 656 functions across ten protocols is not this page."
-        },
-        {
-          "claim": "Deployed Aave V4 code was reproduced from the reviewed commit.",
-          "status": "Not verified",
-          "sources": [
             {
-              "label": "Aave V4 evidence record",
-              "url": "https://proofofaudits.com/deployed/evidence/aave-v4"
+              "label": "In a cited audit scope",
+              "count": 14577,
+              "tone": "in_scope"
             },
             {
-              "label": "Aave V4 repository commit cdacec509e4f",
+              "label": "Not matched to a report",
+              "count": 11118,
+              "tone": "unmatched"
+            },
+            {
+              "label": "Not checked",
+              "count": 0,
+              "tone": "unchecked"
+            }
+          ],
+          "totalLabel": "25,695 callable functions"
+        },
+        {
+          "claim": "The deployed Aave V4 Main Spoke implementation’s runtime matches the SpokeInstance build from ChainSecurity’s reviewed commit cdacec5.",
+          "status": "Verified",
+          "sources": [
+            {
+              "label": "ChainSecurity audit report, March 23, 2026",
+              "url": "https://raw.githubusercontent.com/aave/aave-v4/main/audits/2026-03-23_Aave-V4_ChainSecurity.pdf"
+            },
+            {
+              "label": "Aave V4 release commit cdacec5",
               "url": "https://github.com/aave/aave-v4/commit/cdacec509e4f848bff1a5556f503afa83eee3b79"
             },
             {
-              "label": "ChainSecurity public audit report list",
-              "url": "https://www.chainsecurity.com/smart-contract-audit-reports"
+              "label": "Sourcify runtime match",
+              "url": "https://repo.sourcify.dev/1/0xABd0E26FE17BDe4F1f1187Ed8aA80C274E03D8b5"
+            },
+            {
+              "label": "Proof of Audits Main Spoke record",
+              "url": "https://proofofaudits.com/deployed/evidence/aave-v4"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The evidence page claims the deployed SpokeInstance is byte for byte the build of a commit ChainSecurity reviewed, citing a report dated 23 March 2026. The commit exists in aave/aave-v4 (2026-03-20). The ChainSecurity list shows Aave V4 reports dated 2026-02-19 and 2026-02-24 but no 23 March 2026 entry was seen. The bytecode comparison was not rerun."
+          "method": "The audit report identifies SpokeInstance and commit cdacec5. All 58 sources in Sourcify’s record match the commit. After applying Sourcify’s recorded library address and immutable values, the rebuilt runtime matches the recorded deployed runtime. The check covers the Main Spoke implementation."
         },
         {
-          "claim": "Auditors have already joined the platform and an API exists for audit firms.",
-          "status": "Not verified",
+          "claim": "Proof of Audits publishes an API reference for audit-firm submissions.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Proof of Audits website",
-              "url": "https://proofofaudits.com"
+              "label": "Audit-firm API reference",
+              "url": "https://proofofaudits.com/firm/api"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The site menu lists a firm API page. Participating auditors were not identified in a public source."
+          "method": "The reference documents the schema, authentication and submission routes. This check covers the public documentation. Authorized submissions were not tested."
         },
         {
-          "claim": "The founder placed first in Sherlock's Allbridge Core Yield audit contest in 2025.",
-          "status": "Not verified",
+          "claim": "The proposal says auditors have joined Proof of Audits.",
+          "status": "Applicant statement",
           "sources": [
+            {
+              "label": "Official proposal, revision 2",
+              "url": "https://initiatives.thedao.fund/api/initiatives/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a/revisions/2"
+            }
+          ],
+          "checkedOn": "2026-11-28",
+          "method": "The proposal does not name participating auditors. The site’s public firm listings catalog audit reports and do not establish who joined the platform."
+        },
+        {
+          "claim": "Sherlock lists founder Veerendra Vamshi, competing as veerendravamshi, as tied for first in its July 2025 Allbridge Core Yield audit contest.",
+          "status": "Verified",
+          "sources": [
+            {
+              "label": "Sherlock contest leaderboard",
+              "url": "https://audits.sherlock.xyz/contests/1051/leaderboard"
+            },
             {
               "label": "Sherlock Watson profile",
               "url": "https://audits.sherlock.xyz/watson/veerendravamshi"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The profile shows one first place in total and a July 2025 Allbridge Core Yield entry with 699.73 USDC and two findings. The page text does not state the rank for that contest, so the link between the first place and Allbridge is not confirmed."
+          "method": "Sherlock’s contest leaderboard lists veerendravamshi at rank 1 alongside other rank 1 entrants. The Watson profile includes the July 2025 contest."
         },
         {
-          "claim": "Relationships with Sigma Prime, ChainSecurity, corpus.core and others were developed at Devcon and DSS Mumbai.",
-          "status": "Not verified",
+          "claim": "The proposal reports conversations with people from Sigma Prime, ChainSecurity and corpus.core at Devcon and DSS Mumbai.",
+          "status": "Applicant statement",
           "sources": [
             {
-              "label": "Proposal",
-              "url": "https://initiatives.thedao.fund/initiative/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a"
+              "label": "Official proposal, revision 2",
+              "url": "https://initiatives.thedao.fund/api/initiatives/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a/revisions/2"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The proposal itself says these are conversations and not signed partnerships. No public statement from these teams was found."
+          "method": "The proposal describes conversations. Public confirmation from the named teams was not found."
         }
       ],
       "questions": [
@@ -12562,8 +12640,7 @@
         "Other team members: Not found in public sources (the proposal describes one founder).",
         "Past grants or Round 1 record for Proof of Audits: Not found in public sources.",
         "Founder X or LinkedIn handle: Not found in public sources as published in the proposal.",
-        "Public identification of the auditors on the platform: Not found in public sources.",
-        "Sherlock contest rank for Allbridge Core Yield: Not found in public sources as read."
+        "Public identification of the auditors on the platform: Not found in public sources."
       ],
       "sourceLabel": "AI-assisted",
       "checkedOn": "2026-11-28"
@@ -12706,7 +12783,7 @@
             {
               "platform": "Website",
               "handle": "monperrus.net",
-              "url": "https://www.monperrus.net/martin",
+              "url": "https://www.monperrus.net/martin/",
               "publishedBy": "proposal"
             }
           ],
@@ -12722,6 +12799,12 @@
               "url": "https://blog.ethereum.org/2025/01/17/academic-grants-recipients",
               "checkedOn": "2026-11-28",
               "kind": "project"
+            },
+            {
+              "label": "KTH profile, Professor of Software Technology",
+              "url": "https://www.kth.se/profile/monp/",
+              "checkedOn": "2026-11-28",
+              "kind": "company"
             }
           ],
           "githubMonthlyCommits": [],
@@ -12892,7 +12975,7 @@
           "method": "GitHub API: public repository created 2024-05-06, last push 2024-11-12, 3 stars, contributors monperrus and vivi365. The DiVA page was behind a bot check and was not read. The tool was not run."
         },
         {
-          "claim": "Vivi Andersson reported to the Geth team that build-machine file paths were left in the release and that a different compiler version was used, and the Geth team fixed its builds in 2024 and tagged her.",
+          "claim": "Vivi Andersson reported reproducibility issues in Geth releases. Geth merged build changes in August 2024 that reference the report and credit her.",
           "status": "Verified",
           "sources": [
             {
@@ -12905,7 +12988,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API: vivi365 commented on issue 28987 on 2024-04-30 listing /home/travis paths in the release binary and on 2024-05-13 on the Ubuntu focal versus noble compiler. Pull request 30321 (build: attempt at reproducible builds) was merged 2024-08-20 by holiman and its text says cc @vivi365."
+          "method": "The issue names the reproducibility differences. PR 30321 was merged on August 20, 2024, references the issue and credits vivi365. The changes were not rebuilt here."
         },
         {
           "claim": "Reth and Lighthouse have started reproducible builds work on their own.",
@@ -12936,7 +13019,7 @@
           "method": "A survey finding stated by the applicant. It would require rebuilding each client release and was not checked."
         },
         {
-          "claim": "A single tampered build tool can silently spread to nearly all software of a Linux distribution (Julien Malka and co-authors).",
+          "claim": "Malka and co-authors report that their experiment on one Nixpkgs revision affected almost all binaries in its resulting installer.",
           "status": "Verified",
           "sources": [
             {
@@ -12945,7 +13028,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The arXiv abstract page confirms the paper title and authors (Julien Malka, Aman Sharma, Martin Monperrus and others). The finding itself was not independently reproduced."
+          "method": "The cited paper describes this experiment and its measured scope. The experiment was not rerun."
         },
         {
           "claim": "The Ethereum Foundation funded the team's earlier research on client diversity.",
@@ -13178,7 +13261,7 @@
             {
               "platform": "Website",
               "handle": "monperrus.net",
-              "url": "https://www.monperrus.net/martin",
+              "url": "https://www.monperrus.net/martin/",
               "publishedBy": "proposal"
             }
           ],
@@ -13188,6 +13271,12 @@
               "url": "https://arxiv.org/abs/2608.13191",
               "checkedOn": "2026-11-28",
               "kind": "paper"
+            },
+            {
+              "label": "KTH profile, Professor of Software Technology",
+              "url": "https://www.kth.se/profile/monp/",
+              "checkedOn": "2026-11-28",
+              "kind": "company"
             }
           ],
           "githubMonthlyCommits": [],
@@ -13274,8 +13363,8 @@
           "method": "GitHub API: public MIT repository created 2026-03-02, last push 2026-11-12, 1 star, contributor sofiabobadilla and monperrus, with a pondereplay package and test-case folder. The tool was not run."
         },
         {
-          "claim": "A tested guard that stops an attack on Yearn yDAI also blocks 88 legitimate keeper calls.",
-          "status": "Not verified",
+          "claim": "The authors report that their Yearn yDAI guard stopped the attack in replay and also reverted 88 legitimate keeper calls.",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "arXiv 2608.13191",
@@ -13283,7 +13372,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The arXiv paper exists (submitted 13 Aug 2026, authors Sofia Bobadilla, Humaira Afrin, Angela Novelli, Martin Monperrus). The 88 keeper calls figure was not located in the text read."
+          "method": "The result comes from the authors’ public research. The replay was not independently repeated."
         },
         {
           "claim": "PoCo studies how AI agents turn vulnerability reports into runnable Foundry proofs of concept.",
@@ -13748,7 +13837,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Page text includes a SECURITY.md template. A sample security.txt was not located in the text read."
+          "method": "The Security Contact guide provides examples under both its SECURITY.md and .well-known/security.txt headings."
         },
         {
           "claim": "disclose.io's dioterms offers public-domain VDP and safe harbor templates.",
@@ -14555,16 +14644,16 @@
           "status": "Verified",
           "sources": [
             {
-              "label": "npm package",
-              "url": "https://www.npmjs.com/package/@saviours/audit"
+              "label": "npm registry latest package metadata",
+              "url": "https://registry.npmjs.org/@saviours%2faudit/latest"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "npm registry: latest version 0.1.0, MIT, published 2026-11-18. Package behavior was not run."
+          "method": "The npm registry identifies @saviours/audit 0.1.0 as published under MIT."
         },
         {
-          "claim": "www.saviours.xyz/audit and a pilots page are live.",
-          "status": "Not verified",
+          "claim": "Saviour publishes an audit input page and a pilots page listing a team-run Term Safe example.",
+          "status": "Verified",
           "sources": [
             {
               "label": "Audit page",
@@ -14576,7 +14665,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Both pages return HTTP 200 with the described content (Safe address form; a team proof, Term Safe at block 26435999). No audit was run and the digest was not recomputed."
+          "method": "The example and input form were visible. No audit was run and use by an outside team was not confirmed."
         },
         {
           "claim": "No outside team has run a pilot yet.",
@@ -15252,8 +15341,8 @@
           "method": "GitHub API: Apache-2.0, tasks directory holds four tasks. The README says MCAI on Ethereum and NGP, GoldReserve and Bitallx on BNB Chain."
         },
         {
-          "claim": "48 published receipts; 26 stop the replayed exploit; 15 of those still fail.",
-          "status": "Verified",
+          "claim": "SCAR reports that 26 of 48 published receipts blocked its replay, and that 15 of those 26 did not meet all its repair criteria.",
+          "status": "Applicant statement",
           "sources": [
             {
               "label": "SCAR receipts page",
@@ -15261,7 +15350,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The page states 48 receipts, 26 block the exploit, 11 grade as complete repairs and 15 block the exploit but still fail. These are the applicant's own results and no receipt was rerun."
+          "method": "The project publishes this split on its public receipts page. The replays were not independently repeated."
         },
         {
           "claim": "Revision checks: 10 of 10 valid versions accepted and 6 of 6 planted faults rejected on four public changes.",
@@ -16561,7 +16650,35 @@
     },
     {
       "initiativeId": "01M29K92BMFXAB2TQVZZRJS5YE",
-      "members": [],
+      "members": [
+        {
+          "name": "Thomas Marchand",
+          "role": "Leads security delivery and the Verity framework, according to Verity Labs",
+          "pseudonymous": false,
+          "handles": [],
+          "pastWork": [
+            {
+              "label": "ETHReS 2026 accepted papers",
+              "url": "https://www.ethres.org/program",
+              "checkedOn": "2026-11-28",
+              "kind": "paper"
+            }
+          ],
+          "githubMonthlyCommits": [],
+          "sourceUrl": "https://veritylabs.dev/security-testing",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "name": "Benjamin Flores",
+          "role": "Client coordination and research scoping, according to Verity Labs",
+          "pseudonymous": false,
+          "handles": [],
+          "pastWork": [],
+          "githubMonthlyCommits": [],
+          "sourceUrl": "https://veritylabs.dev/security-testing",
+          "checkedOn": "2026-11-28"
+        }
+      ],
       "organization": {
         "name": "Verity Labs (LFG Labs AG)",
         "summary": "Formal verification services and tooling. Its site footer reads LFG Labs AG, Verity Labs, and the GitHub organization lfglabs-dev was created 2022-07-04. The site says it has worked with 40+ teams and takes 4 protocols per quarter. Its portfolio lists work for Lido, Unlink, Pareto, Starknet and the Ethereum Foundation.",
@@ -16698,20 +16815,16 @@
           "method": "The homepage links case-study pages for Lido, Safe, Morpho, Balancer, 1inch and Pendle. Only the Lido page was read, so this claim is limited to it. The other pages were not read. Proofs were not rerun and the protocol's own confirmation was not sought."
         },
         {
-          "claim": "Public case studies also cover Safe owner lists, Morpho, Balancer, 1inch and Pendle.",
-          "status": "Not verified",
+          "claim": "Verity Labs publishes case studies on Safe owner lists, Morpho, Balancer ReClamm, 1inch Aqua and Pendle V2.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Verity Labs research",
-              "url": "https://veritylabs.dev/research"
-            },
-            {
-              "label": "Lido V3 vault solvency page",
-              "url": "https://veritylabs.dev/research/lido-vault-solvency"
+              "label": "Verity Labs case studies",
+              "url": "https://veritylabs.dev/research/case-studies"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The homepage links a page for each protocol. Those pages were not read here."
+          "method": "The public case-study index links each project. The proofs and independent protocol adoption were not checked."
         },
         {
           "claim": "Verity's public work covers 40+ protocols.",
@@ -16726,16 +16839,16 @@
           "method": "The site says 45 protocols and 40+ teams. About 16 case-study pages are linked from the homepage. No full list was found."
         },
         {
-          "claim": "The paper A Formally Verified Smart Contract Compiler in Lean 4 was accepted at ETHReS 2026.",
-          "status": "Not verified",
+          "claim": "ETHReS 2026 lists Thomas Marchand of LFG Labs for A Verified Compiler for a Core Fragment of EVM Smart Contracts in Lean 4.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Verity paper page",
-              "url": "https://veritylabs.dev/research/verity"
+              "label": "ETHReS 2026 program",
+              "url": "https://www.ethres.org/program"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Only the Verity Labs page states the acceptance. No ETHReS program or proceedings entry was found."
+          "method": "The conference program places the paper in the Accepted Papers section under Smart Contracts Security & Safety."
         },
         {
           "claim": "The team has done unbounded formal-verification work with leading protocols such as Lido, Morpho and Safe.",
@@ -16888,7 +17001,6 @@
         "claims": true
       },
       "notFound": [
-        "Named team members: the proposal and the Verity Labs site name no individuals. GitHub shows contributors under the handles Th0rgal and fricoben, but neither the proposal nor the site links them, so no person card or handle was added",
         "Verity Labs public team size and founders Not found in public sources",
         "Company founding date: only the GitHub organization creation date (2022-07-04) was found",
         "Ethereum Foundation grant report, amount and milestones Not found in public sources",
@@ -16992,16 +17104,16 @@
         {
           "grant": "Argot-funded milestone 1: testing and validation infrastructure (13,000 USD)",
           "funder": "Argot Collective",
-          "promised": "Automated test and validation infrastructure for ethdebug output running in public CI. A merged pull request with a matching title exists in the solc repository, but no public source found links its author to Walnut, and the acceptance wording was not reviewed. The pull request is shown as unmatched to the grantee.",
+          "promised": "Improve current testing infrastructure. Public pull request #16727 from the Walnut fork merged on May 28, 2026. The artifact was found. Acceptance of the complete milestone was not independently established.",
           "status": "No public evidence",
           "sources": [
             {
-              "label": "solidity pull request 16727, merged 2026-05-28",
+              "label": "Solidity pull request #16727",
               "url": "https://github.com/argotorg/solidity/pull/16727"
             },
             {
-              "label": "Proposal",
-              "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+              "label": "GitHub merge metadata for #16727",
+              "url": "https://api.github.com/repos/argotorg/solidity/pulls/16727"
             }
           ],
           "checkedOn": "2026-11-28"
@@ -17009,16 +17121,16 @@
         {
           "grant": "Argot-funded milestone 2: internal debug data specification (19,000 USD)",
           "funder": "Argot Collective",
-          "promised": "Internal specification of how solc represents and propagates debug data, published for review. A merged pull request with a matching title exists in the solc repository, but no public source found links its author to Walnut, and the acceptance wording was not reviewed. The pull request is shown as unmatched to the grantee.",
+          "promised": "Add internal debug-info specification. Public pull request #16780 from the Walnut fork merged on August 19, 2026. The artifact was found. Acceptance of the complete milestone was not independently established.",
           "status": "No public evidence",
           "sources": [
             {
-              "label": "solidity pull request 16780, merged 2026-08-19",
+              "label": "Solidity pull request #16780",
               "url": "https://github.com/argotorg/solidity/pull/16780"
             },
             {
-              "label": "Proposal",
-              "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+              "label": "GitHub merge metadata for #16780",
+              "url": "https://api.github.com/repos/argotorg/solidity/pulls/16780"
             }
           ],
           "checkedOn": "2026-11-28"
@@ -17026,7 +17138,7 @@
         {
           "grant": "Argot-funded milestone 3: Yul serialization (33,000 USD, due 2026-10)",
           "funder": "Argot Collective",
-          "promised": "Debug info survives compilation round-trips through Yul, shown by automated tests in public CI. Two open pull requests on this topic exist, but no public source found links their author to Walnut.",
+          "promised": "Yul pipeline work is visible in two open pull requests from the Walnut fork. The public records do not show completed review or grant acceptance.",
           "status": "No public evidence",
           "sources": [
             {
@@ -17040,6 +17152,14 @@
             {
               "label": "Proposal",
               "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+            },
+            {
+              "label": "Solidity pull request 17270 metadata",
+              "url": "https://api.github.com/repos/argotorg/solidity/pulls/17270"
+            },
+            {
+              "label": "Solidity pull request 17271 metadata",
+              "url": "https://api.github.com/repos/argotorg/solidity/pulls/17271"
             }
           ],
           "checkedOn": "2026-11-28"
@@ -17047,28 +17167,36 @@
       ],
       "claimChecks": [
         {
-          "claim": "The first milestone (test infrastructure) is complete, linked to pull request 16727.",
-          "status": "Not verified",
+          "claim": "Solidity pull request #16727 from the Walnut fork was merged on May 28, 2026. It covers improve current testing infrastructure.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Pull request 16727",
+              "label": "Solidity pull request #16727",
               "url": "https://github.com/argotorg/solidity/pull/16727"
+            },
+            {
+              "label": "GitHub merge metadata for #16727",
+              "url": "https://api.github.com/repos/argotorg/solidity/pulls/16727"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API shows the pull request titled 'ethdebug: Improve current testing infra' is merged (2026-05-28). Whether the CI meets the acceptance wording was not reviewed. No public source found linking the author to Walnut."
+          "method": "The GitHub pull request metadata identifies its head repository as walnuthq/solidity and records the merge. Official milestone acceptance is a separate question."
         },
         {
-          "claim": "The second milestone (internal debug data specification) is complete, linked to pull request 16780.",
-          "status": "Not verified",
+          "claim": "Solidity pull request #16780 from the Walnut fork was merged on August 19, 2026. It covers add internal debug-info specification.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Pull request 16780",
+              "label": "Solidity pull request #16780",
               "url": "https://github.com/argotorg/solidity/pull/16780"
+            },
+            {
+              "label": "GitHub merge metadata for #16780",
+              "url": "https://api.github.com/repos/argotorg/solidity/pulls/16780"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub API shows the pull request titled 'feat: add internal spec for debug-info' is merged (2026-08-19). The specification text was not reviewed. No public source found linking the author to Walnut."
+          "method": "The GitHub pull request metadata identifies its head repository as walnuthq/solidity and records the merge. Official milestone acceptance is a separate question."
         },
         {
           "claim": "The ethdebug format is an open specification with a public repository, comparable in intent to DWARF.",
@@ -17087,23 +17215,19 @@
           "method": "The site resolves and the repository is active (last push 2026-11-24, 81 stars, 12 forks, no tagged release). The README states the DWARF comparison. The site marks the specification as Draft."
         },
         {
-          "claim": "The implementation is underway at Walnut and lands in the official solc repository.",
-          "status": "Not verified",
+          "claim": "Argot Collective says it and the Solidity team have been working with Walnut to extend ethdebug output in solc.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Open ethdebug pull requests in solidity",
-              "url": "https://github.com/argotorg/solidity/pulls?q=is%3Apr+ethdebug"
-            },
-            {
-              "label": "Pull request 17271",
-              "url": "https://github.com/argotorg/solidity/pull/17271"
+              "label": "Argot Collective ethdebug update",
+              "url": "https://www.argot.org/blog/2026-10-ethdebug"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "GitHub search shows over a dozen open ethdebug pull requests in argotorg/solidity opened 2026-11-23 to 2026-11-27, plus merged 16727 and 16780. No public source found linking the pull request authors (for example djolertrk, author of 16727 and 16780) to Walnut. Private organization membership cannot be seen, so this is a gap in public evidence only."
+          "method": "Argot describes the review process, pull requests and experimental scope. This check does not establish completion of all milestones."
         },
         {
-          "claim": "Walnut is building soldb, the first ETHDebug consumer, a CLI debugger and tracer for Solidity.",
+          "claim": "Walnut publishes SolDB, a command-line Solidity debugger that reads ethdebug data.",
           "status": "Verified",
           "sources": [
             {
@@ -17116,7 +17240,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The repository exists (GPL-3.0, 34 stars, last push 2026-11-26). The ethdebug site says debuggers such as Walnut's soldb read the format. Debugging output quality was not tested."
+          "method": "The ethdebug format documentation links SolDB and its public repository describes the tool. First-to-market and behavior were not checked."
         },
         {
           "claim": "solc emits ethdebug data for the full unoptimized pipeline and then optimized builds, and soldb debugs optimized builds without source maps.",
@@ -17147,20 +17271,16 @@
           "method": "This is a future adoption milestone. No written provider engagement was found."
         },
         {
-          "claim": "The 2025 Solidity Developer Survey had 925 responses and ranked step-through debugging, variable inspection and transaction replay highest.",
-          "status": "Not verified",
+          "claim": "The official 2025 Solidity Developer Survey reports 1,095 usable responses, including 640 fully completed. Debugging issues were reported by 33% of the 702 who answered the recurring issues question.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "Walnut announcement",
-              "url": "https://walnut.dev/blog/argot-announcement"
-            },
-            {
-              "label": "Solidity blog",
-              "url": "https://blog.soliditylang.org"
+              "label": "Official 2025 Solidity Developer Survey",
+              "url": "https://www.soliditylang.org/survey-2025/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "Walnut's post repeats the figures. The survey report itself was not located in this check."
+          "method": "The official survey report gives both denominators. The figures differ from the earlier number quoted in the Walnut announcement."
         }
       ],
       "questions": [
@@ -17812,7 +17932,7 @@
           "method": "No public statement from CODESPECT, Hacken or CORE3 about this framework was found."
         },
         {
-          "claim": "AtlasYield publishes independent risk ratings of DeFi vaults.",
+          "claim": "AtlasYield publishes ratings for onchain vaults.",
           "status": "Verified",
           "sources": [
             {
@@ -17821,7 +17941,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The AtlasYield homepage describes independent risk ratings on 16 factors for onchain vaults. It does not mention Owney. Score figures are not recorded."
+          "method": "The AtlasYield page publishes and describes the ratings. The independence of the rating process was not assessed."
         }
       ],
       "questions": [
@@ -18128,8 +18248,8 @@
         {
           "grant": "Starknet Foundation grant (25,000 USDC, 2024), per the proposal",
           "funder": "Starknet Foundation",
-          "promised": "The proposal says Starknet support shipped in January 2025 under this grant. The grant terms and milestones were not found in a funder report.",
-          "status": "Partly delivered",
+          "promised": "The proposal reports a Starknet Foundation grant. The project has a public Starknet view. The public sources checked did not establish the grant terms, award or delivery against a commitment.",
+          "status": "No public evidence",
           "sources": [
             {
               "label": "Proposal",
@@ -18645,16 +18765,16 @@
           "method": "The file on HEAD imports Colibri provider and prover URL helpers. This shows code support, not usage levels."
         },
         {
-          "claim": "Freedom browser lists Colibri as primary for a chain.",
+          "claim": "Freedom browser’s public configuration lists Colibri as the primary verification provider for Ethereum mainnet.",
           "status": "Verified",
           "sources": [
             {
-              "label": "Freedom browser chains.json",
+              "label": "Freedom browser chain configuration",
               "url": "https://github.com/solardev-xyz/freedom-browser/blob/HEAD/src/shared/chains.json"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The file on HEAD sets 'primary': 'colibri' in a chain entry and lists colibri in the read and order lists. Which chain was not recorded."
+          "method": "The linked chain configuration lists Colibri as the primary verifier for chain ID 1. Usage was not measured."
         },
         {
           "claim": "beel.com (formerly Tokenize.it) runs Colibri.",
@@ -19263,16 +19383,20 @@
           "method": "The docs resolve and describe these features, and the preprint reports measurements. A reachable page is not proof of capability, and the tool was not installed or run here."
         },
         {
-          "claim": "Wake fuzzing was used in the public Lido NEST security work.",
+          "claim": "Ack3 reports using Wake fuzzing for its Lido NEST audit, which Lido lists in its audit repository.",
           "status": "Verified",
           "sources": [
+            {
+              "label": "Lido public audit repository",
+              "url": "https://github.com/lidofinance/audits"
+            },
             {
               "label": "Lido NEST audit summary",
               "url": "https://ack3.ai/research/lido-nest-audit-summary/"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The ack3 report says the review (2026-06-22 to 2026-07-07) prepared a differential manually guided fuzz test with Wake, and names the four team members. Lido's own confirmation was not checked."
+          "method": "The public audit report names Wake. Lido lists the Ack3 audit in its own repository."
         },
         {
           "claim": "ack3 works with clients including Lido and Safe.",
@@ -19527,7 +19651,7 @@
             },
             {
               "label": "Uniswap v4 documentation contributor (page linked from the Zealynx site)",
-              "url": "https://docs.uniswap.org/contracts/v4/guides/read-pool-state",
+              "url": "https://github.com/Uniswap/docs/pull/793",
               "checkedOn": "2026-11-28",
               "kind": "project"
             },
@@ -19539,7 +19663,7 @@
             },
             {
               "label": "Cyfrin blog profile: From QA Engineer to Web3 Security Expert",
-              "url": "https://www.cyfrin.io/blog/from-qa-engineer-to-web3-security-expert",
+              "url": "https://www.cyfrin.io/success-stories/from-qa-engineer-to-web3-security-expert",
               "checkedOn": "2026-11-28",
               "kind": "talk"
             }
@@ -19666,7 +19790,7 @@
       ],
       "claimChecks": [
         {
-          "claim": "Academy Defence already provides simulated security drills.",
+          "claim": "The Academy Defence site lists simulated drills by channel.",
           "status": "Verified",
           "sources": [
             {
@@ -19675,7 +19799,7 @@
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The URL returns HTTP 200 and the page lists drills by channel (LinkedIn, Telegram, wallet, browser, terminal). It says 21 live drills with 5 free. Drills were not played and the count was not verified."
+          "method": "The public page lists drills by channel. The drills were not run."
         },
         {
           "claim": "Zealynx has sourced research on scams and attacks to inform the programme.",
@@ -20091,23 +20215,6 @@
             }
           ],
           "checkedOn": "2026-11-28"
-        },
-        {
-          "grant": "ETHGlobal hackathon prizes (four in two years, including ZKLARITY at Cannes 2026)",
-          "funder": "ETHGlobal and sponsors",
-          "promised": "The proposal says four prizes, two of them first prizes, the latest for the proof of concept this grant starts from. ZKNOX lists the ZKLARITY, FROSTGUN, PQKINGS, ZKIPPER and RailBao projects.",
-          "status": "Partly delivered",
-          "sources": [
-            {
-              "label": "ZKNOX hackathons page",
-              "url": "https://zknox.com/hackathons.html"
-            },
-            {
-              "label": "ZKlarity repository",
-              "url": "https://github.com/ZKNoxHQ/ZKlarity"
-            }
-          ],
-          "checkedOn": "2026-11-28"
         }
       ],
       "claimChecks": [
@@ -20140,24 +20247,28 @@
           "method": "GitHub API shows 50 public repositories in the organization, with pushes as recent as 2026-11-28."
         },
         {
-          "claim": "ZKNOX holds three EIPs.",
-          "status": "Not verified",
+          "claim": "Renaud Dubois and Simon Masson are listed as co-authors of draft EIPs 7885, 8051 and 8052.",
+          "status": "Verified",
           "sources": [
             {
-              "label": "EIP-7885",
+              "label": "Draft EIP-7885",
               "url": "https://eips.ethereum.org/EIPS/eip-7885"
             },
             {
-              "label": "EIP-8051",
+              "label": "Draft EIP-8051",
               "url": "https://eips.ethereum.org/EIPS/eip-8051"
             },
             {
-              "label": "EIP-8052",
+              "label": "Draft EIP-8052",
               "url": "https://eips.ethereum.org/EIPS/eip-8052"
+            },
+            {
+              "label": "ZKNOX team page",
+              "url": "https://zknox.com/team.html"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "All three EIP pages resolve. Their author fields were not extracted, so authorship by ZKNOX members was not confirmed. The ZKNOX EIPs page names EIP-8051 and EIP-8052 as its own."
+          "method": "Both names appear in the Author field of each draft EIP. The ZKNOX team page identifies them as members."
         },
         {
           "claim": "ZKNOX won first prize in the Ledger track at ETHGlobal Cannes 2026 with ZKlarity.",
@@ -20176,16 +20287,20 @@
           "method": "ZKNOX lists ZKLARITY (ETHGlobal Cannes 2026) but does not name a prize. The ETHGlobal showcase returned a browser challenge page and could not be read."
         },
         {
-          "claim": "Founders include a Ledger co-founder and former CTO.",
-          "status": "Not verified",
+          "claim": "Nicolas Bacca, named on ZKNOX’s team page, was a Ledger co-founder and CTO.",
+          "status": "Verified",
           "sources": [
+            {
+              "label": "Ledger article naming Nicolas Bacca",
+              "url": "https://www.ledger.com/attestation-redux-proving-code-execution-on-the-ledger-platform"
+            },
             {
               "label": "ZKNOX team page",
               "url": "https://zknox.com/team.html"
             }
           ],
           "checkedOn": "2026-11-28",
-          "method": "The team page states it for Nicolas Bacca. No independent Ledger source was checked."
+          "method": "Ledger names Nicolas Bacca as co-founder and CTO in its own publication."
         },
         {
           "claim": "Verifier v1.0 runs on Nano S+, Nano X, Stax and Flex within 3.0 s (BLS12-381) and 2.5 s (BN254); the Ledger app ships in its catalog; the Kohaku integration is merged.",

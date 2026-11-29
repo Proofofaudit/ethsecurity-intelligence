@@ -17,11 +17,11 @@ export function PageHead({ eyebrow, title, lede, aside, className, as: H = "h1" 
 }
 
 /** Report section heading: a heavy top rule, title, optional note and action link. */
-export function Block({ title, note, href, hrefLabel, children, className, id }: { title: string; note?: ReactNode; href?: string; hrefLabel?: string; children: ReactNode; className?: string; id?: string }) {
+export function Block({ title, note, href, hrefLabel, children, className, id, panel = false }: { title: string; note?: ReactNode; href?: string; hrefLabel?: string; children: ReactNode; className?: string; id?: string; panel?: boolean }) {
   return (
-    <section className={cn("border-t border-ink pt-3", className)} aria-labelledby={id ? `${id}-h` : undefined} id={id}>
+    <section className={cn(panel ? "research-panel" : "border-t border-ink pt-3", className)} aria-labelledby={id ? `${id}-h` : undefined} id={id}>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h2 id={id ? `${id}-h` : undefined} className="text-md font-semibold">
+        <h2 id={id ? `${id}-h` : undefined} className={panel ? "text-xl leading-snug font-semibold" : "text-md font-semibold"}>
           {title}
         </h2>
         {href && (
@@ -30,7 +30,7 @@ export function Block({ title, note, href, hrefLabel, children, className, id }:
           </Link>
         )}
       </div>
-      {note && <div className="mb-3 text-xs text-ink-3">{note}</div>}
+      {note && <div className={panel ? "mb-5 max-w-[75ch] text-sm leading-relaxed text-ink-2" : "mb-3 text-xs text-ink-3"}>{note}</div>}
       {children}
     </section>
   );

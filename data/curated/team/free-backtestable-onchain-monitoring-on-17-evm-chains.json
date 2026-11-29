@@ -112,16 +112,16 @@
       "method": "The Dedaub post states the engine has run since September 2018 with more than 12,000 registered users across nine EVM chains. The proposal figures are higher and may be later. Not verified: user, request and subscriber counts come from the applicant's own pages; no independent public source was found."
     },
     {
-      "claim": "Dedaub published audit reports.",
-      "status": "Not verified",
+      "claim": "Dedaub’s public audit-report index lists reports for SatLayer and iLayer.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Dedaub audits page named in the proposal",
-          "url": "https://dedaub.com/audits"
+          "label": "Dedaub’s public audit reports",
+          "url": "https://dedaub.com/audit-reports/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The page returned a bot check or error to an automated request, so contents were not read."
+      "method": "The report index includes entries for both projects."
     }
   ],
   "passes": {

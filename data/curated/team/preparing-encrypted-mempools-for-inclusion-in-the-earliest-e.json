@@ -138,6 +138,10 @@
       "status": "Verified",
       "sources": [
         {
+          "label": "Gnosis launch announcement",
+          "url": "https://www.gnosis.io/blog/shutterized-gnosis-chain-is-live"
+        },
+        {
           "label": "Shutter blog: decommissioning post",
           "url": "https://blog.shutter.network/decommissioning-the-encrypted-mempool-on-gnosis-chain/"
         },
@@ -147,7 +151,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Shutter's blog says Gnosis Chain was the first mainnet to run a Shutter encrypted mempool, for over two years, and that it would be decommissioned on 2026-11-25. The deployment is therefore past, not live. These are Shutter's own statements."
+      "method": "Gnosis announced that its Shutter integration went live. Shutter's later post describes plans to decommission it."
     },
     {
       "claim": "A Shutterized OP Stack testnet was launched on Sepolia.",

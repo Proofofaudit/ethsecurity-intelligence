@@ -171,7 +171,7 @@
   ],
   "claims": [
     {
-      "claim": "Daric has published RTL, SDK and documentation.",
+      "claim": "CrossBar publishes Daric hardware, SDK and documentation repositories and identifies Baochip-1x RTL as available.",
       "status": "Verified",
       "sources": [
         {
@@ -185,10 +185,14 @@
         {
           "label": "daric-doc",
           "url": "https://github.com/crossbar-inc/daric-doc"
+        },
+        {
+          "label": "CrossBar hardware overview",
+          "url": "https://crossbar-inc.com/blogs/all/overview-of-crossbar-hardware-reram-and-chip"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "GitHub API: all three public repositories exist. daric-hardware (Apache-2.0, created 2026-04-23, last push 2026-08-31, 3 stars), daric-sdk (Apache-2.0, created 2026-04-23, last push 2026-10-13, 15 stars) and daric-doc (created 2026-08-16, sections Daric, EVB, RISCV Development, Download Tool, FAQ). Whether the hardware repository contains complete RTL was not checked."
+      "method": "The repositories exist. CrossBar describes the Baochip-1x release. Complete third-party RTL coverage was not assessed."
     },
     {
       "claim": "The post-quantum library (ML-DSA, ML-KEM) is NIST CAVP-validated on the RISC-V core.",
@@ -200,7 +204,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The NIST CSRC page lists the CrossBar Daric PQC Cryptographic Library, vendor Crossbar, Inc., with ML-DSA KeyGen, SigGen and SigVer and ML-KEM entries for both the Arm Cortex-M7 and RISC-V core operating environments, last updated 9/28/2026."
+      "method": "NIST lists CAVP certificate A9051 for CrossBar Daric V1.0.0 with ML-DSA and ML-KEM on RISC-V and Cortex-M7. NIST records September 28, 2026 as the first validation date."
     },
     {
       "claim": "The shared Ethereum signer runs on Ostros hardware with verifiable signing (ERC-8213), demoed at Devcon 8.",

@@ -37,7 +37,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Page text includes a SECURITY.md template. A sample security.txt was not located in the text read."
+      "method": "The Security Contact guide provides examples under both its SECURITY.md and .well-known/security.txt headings."
     },
     {
       "claim": "disclose.io's dioterms offers public-domain VDP and safe harbor templates.",

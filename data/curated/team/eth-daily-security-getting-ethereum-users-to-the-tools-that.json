@@ -51,16 +51,20 @@
       "method": "The Advertise page states 6,000+ audio subscribers, 4,000+ newsletter subscribers and 26,000+ combined social followers. Not verified: user, request and subscriber counts come from the applicant's own pages; no independent public source was found."
     },
     {
-      "claim": "ETH Daily has covered Ethereum for over 4 years.",
+      "claim": "ETH Daily published an Ethereum briefing in June 2022 and maintains a public archive.",
       "status": "Verified",
       "sources": [
         {
-          "label": "ETH Daily Advertise page",
-          "url": "https://ethdaily.io/ads"
+          "label": "June 2022 Ethereum briefing",
+          "url": "https://ethdaily.io/000"
+        },
+        {
+          "label": "ETH Daily archive",
+          "url": "https://ethdaily.io/archive"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The Advertise page says the briefing runs 'since 2022'. Four years from 2022 reaches 2026. Continuity was not checked."
+      "method": "The dated episode and archive are public. Every intervening release was not enumerated."
     },
     {
       "claim": "A public security archive exists.",

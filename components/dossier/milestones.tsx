@@ -3,7 +3,7 @@ import { ExternalLink } from "@/components/ui/button";
 import { ClaimLine } from "./inspector";
 
 const MONTH = new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric", timeZone: "UTC" });
-function month(v: string | null) {
+export function formatMilestoneMonth(v: string | null) {
   if (!v) return null;
   const t = Date.parse(/^\d{4}-\d{2}$/.test(v) ? `${v}-01T00:00:00Z` : v);
   return Number.isFinite(t) ? MONTH.format(t) : v;
@@ -25,7 +25,7 @@ export function MilestoneXRay({ milestones, claims }: { milestones: Milestone[];
       <ol className="border-t border-ink">
         {milestones.map((m) => {
           const ev = claims.filter((c) => c.section === `milestone:${m.index}`);
-          const target = month(m.targetMonth);
+          const target = formatMilestoneMonth(m.targetMonth);
           return (
             <li key={m.id} className="grid gap-x-6 gap-y-3 border-b border-rule py-4 md:grid-cols-[minmax(0,1fr)_220px]">
               <div className="min-w-0">

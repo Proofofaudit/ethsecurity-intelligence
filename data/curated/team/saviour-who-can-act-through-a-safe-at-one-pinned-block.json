@@ -76,16 +76,16 @@
       "status": "Verified",
       "sources": [
         {
-          "label": "npm package",
-          "url": "https://www.npmjs.com/package/@saviours/audit"
+          "label": "npm registry latest package metadata",
+          "url": "https://registry.npmjs.org/@saviours%2faudit/latest"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "npm registry: latest version 0.1.0, MIT, published 2026-11-18. Package behavior was not run."
+      "method": "The npm registry identifies @saviours/audit 0.1.0 as published under MIT."
     },
     {
-      "claim": "www.saviours.xyz/audit and a pilots page are live.",
-      "status": "Not verified",
+      "claim": "Saviour publishes an audit input page and a pilots page listing a team-run Term Safe example.",
+      "status": "Verified",
       "sources": [
         {
           "label": "Audit page",
@@ -97,7 +97,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Both pages return HTTP 200 with the described content (Safe address form; a team proof, Term Safe at block 26435999). No audit was run and the digest was not recomputed."
+      "method": "The example and input form were visible. No audit was run and use by an outside team was not confirmed."
     },
     {
       "claim": "No outside team has run a pilot yet.",

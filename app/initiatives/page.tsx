@@ -75,108 +75,116 @@ export default async function InitiativesPage({ searchParams }: { searchParams: 
   const recent = all.filter((c) => !fundingKinds.has(c.kind)).slice(0, 40);
 
   return (
-    <div className="space-y-14">
+    <div className="min-w-0">
       <PageHead
-        eyebrow={`${d.initiatives.length} initiatives · alphabetical by default`}
         title="Initiatives"
-        lede={<p>Every initiative on the ballot, in neutral alphabetical order. Filter by category, type, evidence status or affiliation, and select two to five to compare them side by side.</p>}
-        aside={
-          <a href="#changes" className="text-xs text-ink-3 hover:text-accent">
-            What changed
-          </a>
-        }
+        lede={<p>Find initiative dossiers, check their sources, and compare up to five side by side.</p>}
+        className="mb-5"
       />
 
-      <ResearchExplorer
-        params={params}
-        invalid={parsed.success ? null : (parsed.error.issues[0]?.message ?? "Invalid filter")}
-        items={items.map((r) => ({ ...r, evidenceCard: cards[r.id] ?? null }))}
-        total={items.length}
-        sortNote={result.sortNote}
-        facets={facets}
-        cards={buildCardData(d, loadTeamResearchFile())}
-      />
+      <nav aria-label="On this page" className="mb-8 flex flex-wrap gap-x-5 gap-y-2 rounded-md border border-rule bg-surface-explore px-4 py-3 text-sm">
+        <a className="link" href="#directory">Browse initiatives</a>
+        <a className="link" href="#compare">Compare</a>
+        <a className="link" href="#questions">Questions to check</a>
+        <a className="link" href="#milestones">Milestones</a>
+        <a className="link" href="#changes">What changed</a>
+      </nav>
 
-      <Block id="compare" title="Compare initiatives" note="Pick two to five. Rows where every initiative has the same value collapse into one line. Every value is copied from the official record or computed from the published dataset." className="scroll-mt-20">
-        {unknown.length > 0 && (
-          <p role="alert" className="mb-4 border-l-2 border-st-contradicted pl-3 text-sm">
-            Not found in the cohort: {unknown.join(", ")}.
-          </p>
-        )}
-        <CompareView
-          selected={found.map((i) => i.slug)}
-          options={options}
-          result={
-            cmp && {
-              initiatives: cmp.initiatives.map((s) => ({ id: s.id, slug: s.slug, shortTitle: displayName(d, s), title: s.title, organization: s.organization ?? s.recipientTeam, url: s.url })),
-              rows: cmp.rows,
-              hypotheses: cmp.hypotheses.map((h) => ({ id: h.id, type: h.type, reason: h.reason, a: name(h.from.id), b: name(h.to.id) })),
-              methodology: cmp.methodology,
+      <section id="directory" aria-labelledby="directory-title" className="scroll-mt-20">
+        <h2 id="directory-title" className="mb-4 text-xl font-semibold">Browse initiatives</h2>
+        <ResearchExplorer
+          params={params}
+          invalid={parsed.success ? null : (parsed.error.issues[0]?.message ?? "Invalid filter")}
+          items={items.map((r) => ({ ...r, evidenceCard: cards[r.id] ?? null }))}
+          total={items.length}
+          sortNote={result.sortNote}
+          facets={facets}
+          cards={buildCardData(d, loadTeamResearchFile())}
+        />
+      </section>
+
+      <div className="mt-12 space-y-8">
+        <Block panel id="compare" title="Compare initiatives" note="Pick two to five. Rows where every initiative has the same value collapse into one line. Every value is copied from the official record or computed from the published dataset.">
+          {unknown.length > 0 && (
+            <p role="alert" className="mb-4 border-l-2 border-st-contradicted pl-3 text-sm">
+              Not found in the cohort: {unknown.join(", ")}.
+            </p>
+          )}
+          <CompareView
+            selected={found.map((i) => i.slug)}
+            options={options}
+            result={
+              cmp && {
+                initiatives: cmp.initiatives.map((s) => ({ id: s.id, slug: s.slug, shortTitle: displayName(d, s), title: s.title, organization: s.organization ?? s.recipientTeam, url: s.url })),
+                rows: cmp.rows,
+                hypotheses: cmp.hypotheses.map((h) => ({ id: h.id, type: h.type, reason: h.reason, a: name(h.from.id), b: name(h.to.id) })),
+                methodology: cmp.methodology,
+              }
             }
-          }
-        />
-        {found.length < 2 && pairs.length > 0 && (
-          <details className="mt-6">
-            <summary className="cursor-pointer text-sm font-medium">Pairs flagged as possibly overlapping</summary>
-            <p className="mt-1 mb-3 text-xs text-ink-3">Research hypotheses from the collaboration analysis, listed alphabetically. A starting point for comparison, not a finding.</p>
-            <ul className="grid gap-x-8 md:grid-cols-2">
-              {pairs.map((x) => (
-                <li key={x.id} className="border-b border-rule py-2 text-sm">
-                  <Link href={`/initiatives?ids=${x.a?.slug},${x.b?.slug}#compare`} className="hover:text-accent">
-                    {name(x.a?.id ?? "")} and {name(x.b?.id ?? "")}
-                  </Link>
-                </li>
-              ))}
+          />
+          {found.length < 2 && pairs.length > 0 && (
+            <details className="mt-6">
+              <summary className="cursor-pointer text-sm font-medium">Pairs flagged as possibly overlapping</summary>
+              <p className="mt-1 mb-3 text-xs text-ink-3">Research hypotheses from the collaboration analysis, listed alphabetically. A starting point for comparison, not a finding.</p>
+              <ul className="grid gap-x-8 md:grid-cols-2">
+                {pairs.map((x) => (
+                  <li key={x.id} className="border-b border-rule py-2 text-sm">
+                    <Link href={`/initiatives?ids=${x.a?.slug},${x.b?.slug}#compare`} className="hover:text-accent">
+                      {name(x.a?.id ?? "")} and {name(x.b?.id ?? "")}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
+        </Block>
+
+        <Block panel id="questions" title="Questions to check" note={`Open questions and blind spots in one list, each phrased as a question and listed once. ${QUESTIONS_NOTE}`}>
+          <QuestionsList items={questions} initialInitiative={focus?.slug ?? ""} />
+        </Block>
+
+        <Block panel id="milestones" title="Milestones" note="Every milestone with its status, target month and acceptance criteria. Amounts stay on TheDAO.">
+          <MilestoneTable rows={msRows} initialInitiative={focus?.slug ?? ""} initiatives={[...new Map(msRows.map((r) => [r.slug, r.initiative])).entries()].map(([slug, label]) => ({ slug, label }))} />
+        </Block>
+
+        <Block panel id="funding" title="Funding and voting" note="Live figures, pledges and the vote stay on TheDAO.">
+          <TheDaoStatus href="https://initiatives.thedao.fund/" />
+        </Block>
+
+        <Block panel id="coverage" title="Security coverage map" note="Lifecycle stage of each initiative, from a rule-based reading of its proposal text. Dark: primary stage. Gray: also addresses. A prompt for investigation, not a finding.">
+          <HBarList
+            caption="Number of initiatives addressing each security lifecycle stage."
+            rows={cov.stages.map((s) => ({ key: s.stage, label: s.label, value: s.totalCount, inner: s.primaryCount, valueLabel: `${s.totalCount}`, sub: `${s.primaryCount} primary`, href: `/initiatives?stage=${s.stage}` }))}
+          />
+        </Block>
+
+        <Block panel id="changes" title="What changed" note={`Proposal revisions, milestone text and corrections. Funding movements are not copied from TheDAO.${focus ? ` Showing ${displayName(d, focus)} only.` : ""}`}>
+          {recent.length === 0 ? (
+            <Note>No changes recorded.</Note>
+          ) : (
+            <ul className="divide-y divide-rule border-y border-rule">
+              {recent.map((c) => {
+                const ini = c.initiativeId ? byId.get(c.initiativeId) : undefined;
+                return (
+                  <li key={c.id} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-3 text-sm leading-relaxed">
+                    <span className="min-w-0">
+                      {ini ? (
+                        <Link href={`/initiatives/${ini.slug}`} className="font-medium hover:text-accent">
+                          {ini.shortTitle}
+                        </Link>
+                      ) : (
+                        <span className="font-medium">Cohort</span>
+                      )}{" "}
+                      <span className="mt-0.5 block text-ink-2">{c.summary}</span>
+                    </span>
+                    <DateTime iso={c.detectedAt} className="shrink-0 text-2xs text-ink-3" />
+                  </li>
+                );
+              })}
             </ul>
-          </details>
-        )}
-      </Block>
-
-      <Block id="questions" title="Questions to check" note={`Open questions and blind spots in one list, each phrased as a question and listed once. ${QUESTIONS_NOTE}`} className="scroll-mt-20">
-        <QuestionsList items={questions} initialInitiative={focus?.slug ?? ""} />
-      </Block>
-
-      <Block id="milestones" title="Milestones" note="Every milestone with its status, target month and acceptance criteria. Amounts stay on TheDAO." className="scroll-mt-20">
-        <MilestoneTable rows={msRows} initialInitiative={focus?.slug ?? ""} initiatives={[...new Map(msRows.map((r) => [r.slug, r.initiative])).entries()].map(([slug, label]) => ({ slug, label }))} />
-      </Block>
-
-      <Block id="funding" title="Funding and voting" note="Live figures, pledges and the vote stay on TheDAO." className="scroll-mt-20">
-        <TheDaoStatus href="https://initiatives.thedao.fund/" />
-      </Block>
-
-      <Block id="coverage" title="Security coverage map" note="Lifecycle stage of each initiative, from a rule-based reading of its proposal text. Dark: primary stage. Gray: also addresses. A prompt for investigation, not a finding." className="scroll-mt-20">
-        <HBarList
-          caption="Number of initiatives addressing each security lifecycle stage."
-          rows={cov.stages.map((s) => ({ key: s.stage, label: s.label, value: s.totalCount, inner: s.primaryCount, valueLabel: `${s.totalCount}`, sub: `${s.primaryCount} primary`, href: `/initiatives?stage=${s.stage}` }))}
-        />
-      </Block>
-
-      <Block id="changes" title="What changed" note={`Proposal revisions, milestone text and corrections. Funding movements are not copied from TheDAO.${focus ? ` Showing ${displayName(d, focus)} only.` : ""}`} className="scroll-mt-20">
-        {recent.length === 0 ? (
-          <Note>No changes recorded.</Note>
-        ) : (
-          <ul className="divide-y divide-rule border-y border-rule">
-            {recent.map((c) => {
-              const ini = c.initiativeId ? byId.get(c.initiativeId) : undefined;
-              return (
-                <li key={c.id} className="flex flex-wrap items-baseline justify-between gap-x-4 py-2 text-sm">
-                  <span className="min-w-0">
-                    {ini ? (
-                      <Link href={`/initiatives/${ini.slug}`} className="font-medium hover:text-accent">
-                        {ini.shortTitle}
-                      </Link>
-                    ) : (
-                      <span className="font-medium">Cohort</span>
-                    )}{" "}
-                    <span className="text-ink-2">{c.summary}</span>
-                  </span>
-                  <DateTime iso={c.detectedAt} className="shrink-0 text-2xs text-ink-3" />
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </Block>
+          )}
+        </Block>
+      </div>
     </div>
   );
 }

@@ -70,7 +70,7 @@ function Item({ item, n, open }: { item: BriefingItem; n: number; open?: boolean
         </span>
         <ReadMark id={item.id} title={item.title} />
       </div>
-      <div className="mt-1 pl-8">
+      <div className="mt-2 sm:pl-8">
         <p className="flex flex-wrap items-baseline gap-x-2 text-xs text-ink-3">
           {item.kind !== "evidence_card" && <SourceLabel kind={KIND_LABEL[item.kind]} />}
           <span className="num">{item.words} words</span>
@@ -81,8 +81,8 @@ function Item({ item, n, open }: { item: BriefingItem; n: number; open?: boolean
           ))}
         </p>
         <details open={open} className="mt-1.5">
-          <summary className="cursor-pointer text-xs text-ink-2 hover:text-accent">Read the quoted text</summary>
-          <div className="mt-2 max-w-[820px] border-l-2 border-rule-2 pl-4">
+          <summary className="cursor-pointer text-sm font-medium text-ink-2 hover:text-accent">Read the quoted text</summary>
+          <div className="mt-2 max-w-[75ch] border-l-2 border-rule-2 pl-3 leading-relaxed sm:pl-4">
             <Body body={item.body} />
           </div>
         </details>
@@ -100,9 +100,9 @@ export function BriefingView({ briefing, chainHref, heading = "h2", children }: 
   const H = heading;
   const optionalFrom = briefing.items.find((i) => i.optional);
   return (
-    <section aria-labelledby={`briefing-${briefing.slug}`} data-testid="briefing" data-briefing-total={briefing.totalMinutes} className="mt-10 border-t border-ink pt-3">
+    <section aria-labelledby={`briefing-${briefing.slug}`} data-testid="briefing" data-briefing-total={briefing.totalMinutes} className="research-panel mt-8">
       <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <H id={`briefing-${briefing.slug}`} className="text-md font-semibold">
+        <H id={`briefing-${briefing.slug}`} className="scroll-mt-24 text-xl font-semibold">
           10-minute briefing
         </H>
         <p className="num text-sm" data-briefing-total-label>

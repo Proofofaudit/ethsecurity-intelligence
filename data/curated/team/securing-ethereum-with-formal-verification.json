@@ -1,5 +1,31 @@
 {
-  "members": [],
+  "members": [
+    {
+      "name": "Thomas Marchand",
+      "role": "Leads security delivery and the Verity framework, according to Verity Labs",
+      "handles": [],
+      "pastWork": [
+        {
+          "label": "ETHReS 2026 accepted papers",
+          "url": "https://www.ethres.org/program",
+          "kind": "paper",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "pseudonymous": false,
+      "sourceUrl": "https://veritylabs.dev/security-testing",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "name": "Benjamin Flores",
+      "role": "Client coordination and research scoping, according to Verity Labs",
+      "handles": [],
+      "pastWork": [],
+      "pseudonymous": false,
+      "sourceUrl": "https://veritylabs.dev/security-testing",
+      "checkedOn": "2026-11-28"
+    }
+  ],
   "organization": {
     "name": "Verity Labs (LFG Labs AG)",
     "summary": "Formal verification services and tooling. Its site footer reads LFG Labs AG, Verity Labs, and the GitHub organization lfglabs-dev was created 2022-07-04. The site says it has worked with 40+ teams and takes 4 protocols per quarter. Its portfolio lists work for Lido, Unlink, Pareto, Starknet and the Ethereum Foundation.",
@@ -136,20 +162,16 @@
       "method": "The homepage links case-study pages for Lido, Safe, Morpho, Balancer, 1inch and Pendle. Only the Lido page was read, so this claim is limited to it. The other pages were not read. Proofs were not rerun and the protocol's own confirmation was not sought."
     },
     {
-      "claim": "Public case studies also cover Safe owner lists, Morpho, Balancer, 1inch and Pendle.",
-      "status": "Not verified",
+      "claim": "Verity Labs publishes case studies on Safe owner lists, Morpho, Balancer ReClamm, 1inch Aqua and Pendle V2.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Verity Labs research",
-          "url": "https://veritylabs.dev/research"
-        },
-        {
-          "label": "Lido V3 vault solvency page",
-          "url": "https://veritylabs.dev/research/lido-vault-solvency"
+          "label": "Verity Labs case studies",
+          "url": "https://veritylabs.dev/research/case-studies"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The homepage links a page for each protocol. Those pages were not read here."
+      "method": "The public case-study index links each project. The proofs and independent protocol adoption were not checked."
     },
     {
       "claim": "Verity's public work covers 40+ protocols.",
@@ -164,16 +186,16 @@
       "method": "The site says 45 protocols and 40+ teams. About 16 case-study pages are linked from the homepage. No full list was found."
     },
     {
-      "claim": "The paper A Formally Verified Smart Contract Compiler in Lean 4 was accepted at ETHReS 2026.",
-      "status": "Not verified",
+      "claim": "ETHReS 2026 lists Thomas Marchand of LFG Labs for A Verified Compiler for a Core Fragment of EVM Smart Contracts in Lean 4.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Verity paper page",
-          "url": "https://veritylabs.dev/research/verity"
+          "label": "ETHReS 2026 program",
+          "url": "https://www.ethres.org/program"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Only the Verity Labs page states the acceptance. No ETHReS program or proceedings entry was found."
+      "method": "The conference program places the paper in the Accepted Papers section under Smart Contracts Security & Safety."
     },
     {
       "claim": "The team has done unbounded formal-verification work with leading protocols such as Lido, Morpho and Safe.",
@@ -210,7 +232,6 @@
     "claims": true
   },
   "notFound": [
-    "Named team members: the proposal and the Verity Labs site name no individuals. GitHub shows contributors under the handles Th0rgal and fricoben, but neither the proposal nor the site links them, so no person card or handle was added",
     "Verity Labs public team size and founders Not found in public sources",
     "Company founding date: only the GitHub organization creation date (2022-07-04) was found",
     "Ethereum Foundation grant report, amount and milestones Not found in public sources",

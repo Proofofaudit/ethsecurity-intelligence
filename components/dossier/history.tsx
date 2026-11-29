@@ -1,6 +1,7 @@
 import { diffWords } from "diff";
 import type { Revision } from "@/lib/domain/schemas";
 import { formatDateTime, Money } from "@/components/ui/money";
+import { ExternalLink } from "@/components/ui/button";
 
 export function Diff({ before, after }: { before: string; after: string }) {
   const parts = diffWords(before, after);
@@ -42,21 +43,28 @@ export function revisionDiffParts(prev: Revision, r: Revision, sectionHeadings: 
     if (a !== b) changed.push({ key: `s-${k}`, label: sectionHeadings[k] ?? k, before: a, after: b });
   }
   const ms = (x: Revision) => (x.milestones ?? []).map((m) => `${m.name} (${(m.amountCents / 100).toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 })})${m.adoption ? " [adoption]" : ""}${m.done ? " [complete]" : ""}: ${m.criteria.join("; ")}`).join("\n");
-  if (ms(prev) !== ms(r)) changed.push({ key: "milestones", label: "Milestones", before: ms(prev), after: ms(r) });
+  const before = ms(prev);
+  const after = ms(r);
+  if (before !== after) changed.unshift({ key: "milestones", label: "Milestones and acceptance criteria", before, after });
   return changed;
 }
 
 /** Official proposal revisions, newest first, each compared with the revision before it. */
-export function ProposalHistory({ revisions, sectionHeadings }: { revisions: Revision[]; sectionHeadings: Record<string, string> }) {
+export function ProposalHistory({ revisions, sectionHeadings, officialUrl }: { revisions: Revision[]; sectionHeadings: Record<string, string>; officialUrl: string }) {
   if (!revisions.length) return <p className="text-sm text-ink-3">No revisions are recorded.</p>;
   const byN = new Map(revisions.map((r) => [r.n, r]));
+  const revisionUrl = (n: number) => {
+    const url = new URL(officialUrl);
+    url.searchParams.set("rev", String(n));
+    return url.href;
+  };
   return (
     <div>
       <p className="mb-3 text-xs text-ink-3">
         Text from each official revision compared word by word with the previous one. <ins className="bg-accent-wash text-ink no-underline">Added</ins> and <del className="text-ink-3">removed</del> text is marked.
       </p>
       <ol className="border-t border-ink">
-        {revisions.map((r) => {
+        {revisions.map((r, index) => {
           const prev = byN.get(r.n - 1);
           const changed = prev && r.fetched && prev.fetched ? revisionDiffParts(prev, r, sectionHeadings) : [];
           const goalChanged = prev && prev.goalCents !== null && r.goalCents !== null && prev.goalCents !== r.goalCents;
@@ -65,6 +73,7 @@ export function ProposalHistory({ revisions, sectionHeadings }: { revisions: Rev
               <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
                 <span className="num text-sm font-semibold">Revision {r.n}</span>
                 <span className="num text-xs text-ink-3">{formatDateTime(r.createdAt)}</span>
+                <ExternalLink href={revisionUrl(r.n)} className="text-xs">Official revision {r.n}</ExternalLink>
                 {r.state && <span className="text-xs text-ink-3">State: {r.state}</span>}
                 {r.archived && <span className="text-xs text-ink-3">Archived</span>}
                 {goalChanged && (
@@ -78,17 +87,27 @@ export function ProposalHistory({ revisions, sectionHeadings }: { revisions: Rev
               ) : !r.fetched || !prev.fetched ? (
                 <p className="mt-1 text-xs text-ink-3">Full text for this comparison was not retrieved.</p>
               ) : changed.length === 0 ? (
-                <p className="mt-1 text-xs text-ink-3">No text, milestone or goal changes compared with revision {prev.n}.</p>
+                <p className="mt-1 text-xs text-ink-3">{goalChanged ? "Only the goal changed" : "No text, milestone or goal changes"} compared with revision {prev.n}.</p>
               ) : (
-                <details className="group mt-1">
+                <details className="group mt-2" open={index === 0}>
                   <summary className="text-xs text-ink-2 hover:text-accent">
                     Changed: {changed.map((c) => c.label).join(", ")} <span className="text-ink-3 group-open:hidden">· show differences</span>
                   </summary>
                   <div className="mt-3 space-y-4">
+                    <ExternalLink href={revisionUrl(prev.n)} className="text-xs">Official revision {prev.n} (before)</ExternalLink>
                     {changed.map((c) => (
                       <div key={c.key}>
                         <p className="eyebrow mb-1">{c.label}</p>
-                        <Diff before={c.before} after={c.after} />
+                        {c.key === "milestones" ? (
+                          <div className="grid gap-px border border-rule bg-rule sm:grid-cols-2">
+                            {[{ label: "Before", text: c.before }, { label: "After", text: c.after }].map((side) => (
+                              <div key={side.label} className="min-w-0 bg-paper p-3">
+                                <p className="mb-1 text-xs font-semibold text-ink">{side.label}</p>
+                                <p className="text-xs whitespace-pre-wrap wrap-anywhere text-ink-2">{side.text || "No milestones listed."}</p>
+                              </div>
+                            ))}
+                          </div>
+                        ) : <Diff before={c.before} after={c.after} />}
                       </div>
                     ))}
                   </div>

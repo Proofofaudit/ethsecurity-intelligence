@@ -2,26 +2,30 @@
 
 /*
  * ETHSecurity Intelligence design tokens.
- * Editorial "printed research report": warm paper, near-black ink, 1px rules instead of cards,
- * one accent (links, focus, selection). Green, amber and gray are reserved for evidence status.
- * Dark mode is the same system inverted. Theme is set with data-theme on <html>.
+ * Warm paper, near-black ink, and one interaction color. Muted surfaces distinguish
+ * research sections. Verification colors remain reserved for status.
  */
 
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@utility research-panel {
+  @apply min-w-0 scroll-mt-20 rounded-md border border-rule-2 bg-paper p-4 sm:p-6;
+}
 
 :root {
   color-scheme: light;
-  --paper: #f7f5f0;
-  --paper-2: #efece5;
+  --paper: #faf9f6;
+  --paper-2: #f0efea;
   --paper-3: #e6e2d8;
   --ink: #191917;
   --ink-2: #45443f;
   --ink-3: #66645d;
   --rule: #dcd8ce;
   --rule-2: #c3beb2;
-  --accent: #1d47b8;
+  --accent: #185267;
   --accent-ink: #ffffff;
-  --accent-wash: #e3e8f6;
+  --accent-wash: #e3edef;
+  --surface-evidence: #eaf1f6;
+  --surface-changes: #f3ede4;
+  --surface-explore: #efedf6;
   --st-verified: #24653a;
   --st-verified-wash: #e1ede2;
   --st-partial: #8a5300;
@@ -33,32 +37,6 @@
   --bar-received: #191917;
   --bar-pledged: #8f8a7e;
   --bar-needed: #e6e2d8;
-}
-
-[data-theme="dark"] {
-  color-scheme: dark;
-  --paper: #141412;
-  --paper-2: #1c1b19;
-  --paper-3: #26251f;
-  --ink: #ebe8e0;
-  --ink-2: #c0bcb1;
-  --ink-3: #9a968c;
-  --rule: #2f2e29;
-  --rule-2: #46443d;
-  --accent: #93abff;
-  --accent-ink: #10131c;
-  --accent-wash: #1d2338;
-  --st-verified: #7fc493;
-  --st-verified-wash: #1a2a1f;
-  --st-partial: #e2b25e;
-  --st-partial-wash: #2d2416;
-  --st-applicant: #b1ada3;
-  --st-future: #a29e94;
-  --st-official: #ebe8e0;
-  --st-contradicted: #f08a7f;
-  --bar-received: #ebe8e0;
-  --bar-pledged: #7d796f;
-  --bar-needed: #2b2a25;
 }
 
 @theme inline {
@@ -76,6 +54,9 @@
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-accent-wash: var(--accent-wash);
+  --color-surface-evidence: var(--surface-evidence);
+  --color-surface-changes: var(--surface-changes);
+  --color-surface-explore: var(--surface-explore);
   --color-st-verified: var(--st-verified);
   --color-st-verified-wash: var(--st-verified-wash);
   --color-st-partial: var(--st-partial);

@@ -85,8 +85,8 @@
       "method": "GitHub API: public Apache-2.0 repository created 2026-10-08, last push 2026-11-14, 0 stars, no GitHub releases. The npm registry lists the package with latest tag 0.7.1. The install page says release 0.12.0 is built but not on npm yet. The Snap was not installed or run."
     },
     {
-      "claim": "The live analyzer checked 12 real Ethereum transactions involving 97 contract calls.",
-      "status": "Verified",
+      "claim": "The Proof Before Sign demo reports 12 signed simulations across nine protocols, covering 97 simulated contract calls.",
+      "status": "Applicant statement",
       "sources": [
         {
           "label": "Proof Before Sign demo",
@@ -94,35 +94,27 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The demo page records 12 signed simulations, 9 protocols and 97 simulated contract calls at blocks 26,403,765 to 26,404,864. These are the applicant's own recorded data, and the simulations were not rerun."
+      "method": "The public demo table covers blocks 26,403,765 to 26,404,864. The simulations were not rerun."
     },
     {
-      "claim": "Only 2 of the 97 calls had a recorded byte-for-byte match to a reviewed build.",
-      "status": "Verified",
+      "claim": "The public demo reports 2 byte-for-byte matches, 69 other calls in audit scope, 26 calls without a matched audit report, and 0 unchecked.",
+      "status": "Applicant statement",
       "sources": [
         {
           "label": "Proof Before Sign demo",
           "url": "https://proofofaudits.com/demos/proof-before-sign"
-        }
-      ],
-      "checkedOn": "2026-11-28",
-      "method": "The per-transaction table on the demo page shows one byte-for-byte match each for the Aave V4 supply and the Uniswap V2 LP approval, two in total. This is the applicant's own record and was not rederived."
-    },
-    {
-      "claim": "Another 74 calls ran code in files named in audit reports and 21 had no matching public audit.",
-      "status": "Not verified",
-      "sources": [
+        },
         {
-          "label": "Proof Before Sign demo",
-          "url": "https://proofofaudits.com/demos/proof-before-sign"
+          "label": "Official proposal, revision 2",
+          "url": "https://initiatives.thedao.fund/api/initiatives/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a/revisions/2"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The demo page currently reads 71 calls in audit scope, which includes the 2 byte-for-byte matches, so 26 are not matched. The proposal figures are 2 plus 74 in scope and 21 unmatched. The page data may have been updated after the proposal, so no contradiction is asserted."
+      "method": "The demo rows sum to 71 in audit scope, including the 2 byte-for-byte matches. The proposal lists 74 other in-scope and 21 unmatched. The two sources show different figures. We checked the demo table and did not reproduce the simulations."
     },
     {
       "claim": "The function explorer lists 25,695 callable functions across fourteen protocols at block 26,392,435: 14,577 in a cited audit scope (56.7%), 11,118 not matched to a report (43.3%), and 0 not checked.",
-      "status": "Verified",
+      "status": "Applicant statement",
       "sources": [
         {
           "label": "Function explorer",
@@ -132,67 +124,99 @@
       "checkedOn": "2026-11-28",
       "totalLabel": "25,695 callable functions",
       "breakdown": [
-        { "label": "In a cited audit scope", "count": 14577, "tone": "in_scope" },
-        { "label": "Not matched to a report", "count": 11118, "tone": "unmatched" },
-        { "label": "Not checked", "count": 0, "tone": "unchecked" }
-      ],
-      "method": "The explorer page states these four counts and block 26,392,435. Checked 28 Nov 2026. The functions were not re-counted here. The proposal's earlier figure of 656 functions across ten protocols is not this page."
-    },
-    {
-      "claim": "Deployed Aave V4 code was reproduced from the reviewed commit.",
-      "status": "Not verified",
-      "sources": [
         {
-          "label": "Aave V4 evidence record",
-          "url": "https://proofofaudits.com/deployed/evidence/aave-v4"
+          "label": "In a cited audit scope",
+          "count": 14577,
+          "tone": "in_scope"
         },
         {
-          "label": "Aave V4 repository commit cdacec509e4f",
+          "label": "Not matched to a report",
+          "count": 11118,
+          "tone": "unmatched"
+        },
+        {
+          "label": "Not checked",
+          "count": 0,
+          "tone": "unchecked"
+        }
+      ],
+      "method": "The source page states these counts at block 26,392,435. The scope matches were not independently reproduced. The proposal lists an earlier count for a different snapshot."
+    },
+    {
+      "claim": "The deployed Aave V4 Main Spoke implementation’s runtime matches the SpokeInstance build from ChainSecurity’s reviewed commit cdacec5.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "ChainSecurity audit report, March 23, 2026",
+          "url": "https://raw.githubusercontent.com/aave/aave-v4/main/audits/2026-03-23_Aave-V4_ChainSecurity.pdf"
+        },
+        {
+          "label": "Aave V4 release commit cdacec5",
           "url": "https://github.com/aave/aave-v4/commit/cdacec509e4f848bff1a5556f503afa83eee3b79"
         },
         {
-          "label": "ChainSecurity public audit report list",
-          "url": "https://www.chainsecurity.com/smart-contract-audit-reports"
+          "label": "Sourcify runtime match",
+          "url": "https://repo.sourcify.dev/1/0xABd0E26FE17BDe4F1f1187Ed8aA80C274E03D8b5"
+        },
+        {
+          "label": "Proof of Audits Main Spoke record",
+          "url": "https://proofofaudits.com/deployed/evidence/aave-v4"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The evidence page claims the deployed SpokeInstance is byte for byte the build of a commit ChainSecurity reviewed, citing a report dated 23 March 2026. The commit exists in aave/aave-v4 (2026-03-20). The ChainSecurity list shows Aave V4 reports dated 2026-02-19 and 2026-02-24 but no 23 March 2026 entry was seen. The bytecode comparison was not rerun."
+      "method": "The audit report identifies SpokeInstance and commit cdacec5. All 58 sources in Sourcify’s record match the commit. After applying Sourcify’s recorded library address and immutable values, the rebuilt runtime matches the recorded deployed runtime. The check covers the Main Spoke implementation."
     },
     {
-      "claim": "Auditors have already joined the platform and an API exists for audit firms.",
-      "status": "Not verified",
+      "claim": "Proof of Audits publishes an API reference for audit-firm submissions.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Proof of Audits website",
-          "url": "https://proofofaudits.com"
+          "label": "Audit-firm API reference",
+          "url": "https://proofofaudits.com/firm/api"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The site menu lists a firm API page. Participating auditors were not identified in a public source."
+      "method": "The reference documents the schema, authentication and submission routes. This check covers the public documentation. Authorized submissions were not tested."
     },
     {
-      "claim": "The founder placed first in Sherlock's Allbridge Core Yield audit contest in 2025.",
-      "status": "Not verified",
+      "claim": "The proposal says auditors have joined Proof of Audits.",
+      "status": "Applicant statement",
       "sources": [
+        {
+          "label": "Official proposal, revision 2",
+          "url": "https://initiatives.thedao.fund/api/initiatives/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a/revisions/2"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The proposal does not name participating auditors. The site’s public firm listings catalog audit reports and do not establish who joined the platform."
+    },
+    {
+      "claim": "Sherlock lists founder Veerendra Vamshi, competing as veerendravamshi, as tied for first in its July 2025 Allbridge Core Yield audit contest.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "Sherlock contest leaderboard",
+          "url": "https://audits.sherlock.xyz/contests/1051/leaderboard"
+        },
         {
           "label": "Sherlock Watson profile",
           "url": "https://audits.sherlock.xyz/watson/veerendravamshi"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The profile shows one first place in total and a July 2025 Allbridge Core Yield entry with 699.73 USDC and two findings. The page text does not state the rank for that contest, so the link between the first place and Allbridge is not confirmed."
+      "method": "Sherlock’s contest leaderboard lists veerendravamshi at rank 1 alongside other rank 1 entrants. The Watson profile includes the July 2025 contest."
     },
     {
-      "claim": "Relationships with Sigma Prime, ChainSecurity, corpus.core and others were developed at Devcon and DSS Mumbai.",
-      "status": "Not verified",
+      "claim": "The proposal reports conversations with people from Sigma Prime, ChainSecurity and corpus.core at Devcon and DSS Mumbai.",
+      "status": "Applicant statement",
       "sources": [
         {
-          "label": "Proposal",
-          "url": "https://initiatives.thedao.fund/initiative/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a"
+          "label": "Official proposal, revision 2",
+          "url": "https://initiatives.thedao.fund/api/initiatives/proof-of-audits-proof-before-sign-for-ethereum-wallets-and-a/revisions/2"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The proposal itself says these are conversations and not signed partnerships. No public statement from these teams was found."
+      "method": "The proposal describes conversations. Public confirmation from the named teams was not found."
     }
   ],
   "passes": {
@@ -204,8 +228,7 @@
     "Other team members: Not found in public sources (the proposal describes one founder).",
     "Past grants or Round 1 record for Proof of Audits: Not found in public sources.",
     "Founder X or LinkedIn handle: Not found in public sources as published in the proposal.",
-    "Public identification of the auditors on the platform: Not found in public sources.",
-    "Sherlock contest rank for Allbridge Core Yield: Not found in public sources as read."
+    "Public identification of the auditors on the platform: Not found in public sources."
   ],
   "researcher": "agent",
   "checkedOn": "2026-11-28"

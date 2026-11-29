@@ -6,7 +6,6 @@ import { useState } from "react";
 import { cn } from "@/lib/util/cn";
 import { PaletteButton } from "./command-palette";
 import { PRIMARY_NAV } from "./nav";
-import { ThemeToggle } from "./theme-toggle";
 
 function isActive(path: string, href: string) {
   if (href === "/") return path === "/";
@@ -14,15 +13,15 @@ function isActive(path: string, href: string) {
   return path.startsWith(href);
 }
 
-export function Header({ cohortLine }: { cohortLine: string }) {
+export function Header() {
   const path = usePathname() ?? "/";
   const [menu, setMenu] = useState(false);
   return (
     <header className="sticky top-0 z-30 border-b border-rule bg-paper">
-      <div className="mx-auto flex h-13 max-w-[1320px] items-center gap-6 px-5 md:px-8">
-        <Link href="/" className="flex shrink-0 items-baseline gap-2">
-          <span className="text-[15px] font-semibold tracking-[-0.01em]">ETHSecurity Intelligence</span>
-          <span className="num hidden text-2xs text-ink-3 lg:inline">{cohortLine}</span>
+      <div className="mx-auto flex h-13 max-w-[1320px] items-center gap-3 px-5 md:gap-5 md:px-8">
+        <Link href="/" className="flex shrink-0 items-center gap-2">
+          <span aria-hidden="true" className="flex size-7 items-center justify-center rounded-sm bg-accent text-lg leading-none font-semibold text-accent-ink">V</span>
+          <span className="text-[18px] font-semibold tracking-[-0.025em]">Veersec</span>
         </Link>
         <nav aria-label="Primary" className="max-md:hidden">
           <ul className="flex items-center gap-1">
@@ -44,7 +43,6 @@ export function Header({ cohortLine }: { cohortLine: string }) {
         </nav>
         <div className="ml-auto flex items-center gap-1.5">
           <PaletteButton />
-          <ThemeToggle />
           <button
             type="button"
             className="flex h-8 items-center rounded-sm px-2 text-sm text-ink-2 hover:bg-paper-2 md:hidden"

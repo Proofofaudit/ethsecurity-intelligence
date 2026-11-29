@@ -65,17 +65,21 @@ test("a handle with or without @ finds the holder; one exact match needs no pick
   await input(page).fill("example_alex");
   await expect(page.locator('[data-name-search-state="results"]')).toContainText("@example_alex");
   await input(page).fill("sam sample");
-  await expect(page.locator('[data-name-search-state="no-match"]')).toBeVisible();
+  const box = page.locator('[data-name-search-state="no-link"]');
+  await expect(box).toContainText("Sam Sample");
+  await box.getByRole("link", { name: "Find related initiatives" }).click();
+  await expect(page).toHaveURL(/\/workspace#may-interest$/);
+  await expect(page.getByRole("heading", { name: "May interest you" })).toBeInViewport();
 });
 
-test("no match shows the honest message with links to browse all and My Affiliations", async ({ page }) => {
+test("no match offers topic-based suggestions and a link to browse all", async ({ page }) => {
   await page.goto("/");
   await page.waitForLoadState("networkidle");
   await input(page).fill("zzqx nobody");
   const box = page.locator('[data-name-search-state="no-match"]');
   await expect(box).toContainText("No public connection was found for that name or handle.");
   await expect(box.getByRole("link", { name: `Browse all ${dataset.initiatives.length} initiatives` })).toHaveAttribute("href", "/initiatives");
-  await expect(box.getByRole("link", { name: "My Affiliations" })).toHaveAttribute("href", "/workspace#affiliations");
+  await expect(box.getByRole("link", { name: "Find related initiatives" })).toHaveAttribute("href", "/workspace#may-interest");
 });
 
 test("the typed query is never sent, stored or put in the URL", async ({ page }) => {
@@ -123,6 +127,7 @@ test("onboarding shows four steps, dismisses, and stays dismissed in this browse
   await page.goto("/");
   const box = page.locator("[data-onboarding]");
   await expect(box).toBeVisible();
+  await box.locator("summary").click();
   await expect(box.getByRole("listitem")).toHaveCount(4);
   await expect(box).toContainText("Voting happens only on TheDAO's site, this tool never sees your vote");
   const requests = watch(page);
@@ -134,17 +139,24 @@ test("onboarding shows four steps, dismisses, and stays dismissed in this browse
   await expect(page.locator("[data-onboarding]")).toHaveCount(0);
 });
 
-test("Home shows one official strip, compact calendar, one what-changed line, people map and Why AI", async ({ page }) => {
+test("Home leads with its purpose, initiative browsing and a dated evidence example", async ({ page }) => {
   await page.goto("/");
   await page.waitForLoadState("networkidle");
   await expect(page.getByTestId("official-strip")).toHaveCount(0);
   await expect(page.locator("[data-vote-calendar]")).toHaveCount(0);
   await expect(page.locator("[data-thedao-status]")).toHaveCount(1);
   await expect(page.locator("[data-what-changed]")).toHaveCount(1);
-  await expect(page.locator("[data-people-map-entry] a")).toHaveAttribute("href", "/teams");
-  await expect(page.locator("[data-why-ai]")).toContainText("never sees your vote");
-  const y = (sel: string) => page.locator(sel).first().evaluate((el) => el.getBoundingClientRect().top + window.scrollY);
-  expect(await y("[data-name-search]")).toBeLessThan(await y("[data-thedao-status]"));
+  await expect(page.locator("[data-people-map-entry]").getByRole("link", { name: "Explore teams" })).toHaveAttribute("href", "/teams");
+  await expect(page.getByRole("link", { name: `Browse all ${dataset.initiatives.length} initiatives` })).toHaveAttribute("href", "/initiatives");
+  const example = page.locator("section[aria-labelledby=evidence-example-h]");
+  await expect(example.getByRole("link", { name: /Public record/ })).toHaveAttribute("href", /^https:\/\//);
+  await expect(example).toContainText("Checked");
+  await expect(page.getByRole("heading", { name: "Why AI is here" })).toHaveCount(0);
+  const heading = page.getByRole("heading", { level: 1, name: "Review Ethereum security proposals" });
+  await expect(heading).toBeVisible();
+  const browse = page.getByRole("link", { name: `Browse all ${dataset.initiatives.length} initiatives` });
+  expect((await browse.boundingBox())!.y).toBeLessThan((await input(page).boundingBox())!.y);
+  await expect(page.getByRole("link", { name: "Compare proposals" })).toHaveAttribute("href", "/initiatives#compare");
 });
 
 test("initiative cards: letter mark, no summary paragraph, badges with text, dossier link, alphabetical", async ({ page }) => {
@@ -171,14 +183,11 @@ test("dossier puts team research above the link to TheDAO and shows no funding c
   await expect(page.getByRole("img", { name: /still needed/ })).toHaveCount(0);
 });
 
-for (const theme of ["light", "dark"] as const) {
-  test(`Home with results has no serious WCAG AA violations (${theme})`, async ({ page }) => {
-    await page.addInitScript((t) => localStorage.setItem("esi.theme", t), theme);
-    await page.goto("/");
-    await page.waitForLoadState("networkidle");
-    await input(page).fill("alex example");
-    await expect(page.locator('[data-name-search-state="results"]')).toBeVisible();
-    const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).include("main").analyze();
-    expect(axe.violations.map((v) => `${v.id}: ${v.help} (${v.nodes.length}) ${v.nodes[0]?.target}`)).toEqual([]);
-  });
-}
+test("Home with results has no serious WCAG AA violations", async ({ page }) => {
+  await page.goto("/");
+  await page.waitForLoadState("networkidle");
+  await input(page).fill("alex example");
+  await expect(page.locator('[data-name-search-state="results"]')).toBeVisible();
+  const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).include("main").analyze();
+  expect(axe.violations.map((v) => `${v.id}: ${v.help} (${v.nodes.length}) ${v.nodes[0]?.target}`)).toEqual([]);
+});

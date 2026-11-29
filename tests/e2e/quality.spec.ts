@@ -28,11 +28,11 @@ test.describe("every key page", () => {
     });
   }
 
-  test("dark theme passes the same contrast checks", async ({ page }) => {
-    await page.addInitScript(() => localStorage.setItem("esi.theme", "dark"));
+  test("light-only site passes contrast checks even when the device prefers dark", async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark" });
     for (const path of ["/", "/initiatives", `/initiatives/${byTitle[0]!.slug}`, "/dev"]) {
       await page.goto(path);
-      await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+      await expect(page.locator("html")).toHaveCSS("color-scheme", "light");
       const axe = await new AxeBuilder({ page }).withRules(["color-contrast"]).analyze();
       expect(axe.violations.map((v) => `${path} ${v.id} (${v.nodes.length}) ${v.nodes.slice(0, 2).map((n) => n.target.join(" ")).join(" | ")}`)).toEqual([]);
     }

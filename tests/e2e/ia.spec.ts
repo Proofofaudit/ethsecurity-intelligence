@@ -4,7 +4,10 @@ import { loadTeamResearchFile } from "@/lib/team/load";
 import { dataset, expectNoHorizontalOverflow, isMobile } from "./helpers";
 
 test.describe("redirects", () => {
-  for (const [source, destination] of REDIRECTS) {
+  for (const [pattern, target] of REDIRECTS) {
+    const slug = dataset.initiatives[0]!.slug;
+    const source = pattern.replace(":slug", slug);
+    const destination = target.replace(":slug", slug);
     test(`${source} redirects permanently to ${destination}`, async ({ request }) => {
       const res = await request.get(source, { maxRedirects: 0 });
       expect(res.status()).toBe(308);
@@ -13,6 +16,12 @@ test.describe("redirects", () => {
       expect(live.status()).toBe(200);
     });
   }
+
+  test("For Me opens the topic matcher after the workspace loads", async ({ page }) => {
+    await page.goto("/for-me");
+    await expect(page).toHaveURL(/workspace#may-interest$/);
+    await expect(page.locator("#may-interest h2")).toBeInViewport();
+  });
 
   test("query strings survive the redirect", async ({ request }) => {
     const res = await request.get("/research/compare?ids=a,b", { maxRedirects: 0 });

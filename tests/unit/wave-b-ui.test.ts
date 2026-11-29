@@ -11,14 +11,14 @@ describe("Wave B look", () => {
   it("onboarding has the four steps in order", () => {
     expect(ONBOARDING_STEPS.map((s) => s.text)).toEqual([
       "Type your name or X handle",
-      "See initiatives that may interest you, and why",
-      "Open a card to see the team and what they have already shipped",
+      "See documented team connections and proposals related to public work",
+      "Open a dossier to see public evidence and past delivery",
       "Voting happens only on TheDAO's site, this tool never sees your vote",
     ]);
   });
 
   it("badge labels are the specified words", () => {
-    expect(Object.values(EVIDENCE_BADGE_LABEL)).toEqual(["Verified", "Not verified", "Contradicted", "Not found"]);
+    expect(Object.values(EVIDENCE_BADGE_LABEL)).toEqual(["Verified", "Not verified", "Contradicted", "Applicant statement", "Not found"]);
     expect(Object.values(DELIVERY_BADGE_LABEL)).toEqual(["Delivered", "Partly delivered", "No public evidence"]);
   });
 
@@ -36,8 +36,11 @@ describe("Wave B look", () => {
 
   it("Home keeps the intro to one title and one sentence", () => {
     const page = read("app/page.tsx");
-    expect(page).toContain("lede={<p>");
-    expect(page.match(/lede=\{<p>([^<]*)<\/p>\}/)![1]!.split(/[.!?]\s/).length).toBeLessThanOrEqual(2);
+    const header = page.match(/<header[^>]*>([\s\S]*?)<\/header>/)?.[1] ?? "";
+    expect(header.match(/<h1\b/g)).toHaveLength(1);
+    const intro = header.match(/<p[^>]*>([^<]+)<\/p>/)?.[1]?.trim();
+    expect(intro).toBeTruthy();
+    expect(intro?.split(/[.!?]\s+/)).toHaveLength(1);
   });
 
   it("the new UI files contain no em dash", () => {

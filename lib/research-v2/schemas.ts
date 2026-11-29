@@ -6,7 +6,7 @@
 import { z } from "zod";
 
 export const DELIVERY_STATUSES = ["Delivered", "Partly delivered", "No public evidence"] as const;
-export const CLAIM_STATUSES = ["Verified", "Not verified", "Contradicted by source"] as const;
+export const CLAIM_STATUSES = ["Verified", "Not verified", "Contradicted by source", "Applicant statement"] as const;
 export const PAST_WORK_KINDS = ["company", "project", "audit", "cve", "bounty", "talk", "paper"] as const;
 export const HANDLE_PUBLISHERS = ["proposal", "website", "profile"] as const;
 

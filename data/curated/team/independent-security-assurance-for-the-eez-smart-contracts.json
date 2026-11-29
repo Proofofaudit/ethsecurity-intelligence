@@ -113,24 +113,28 @@
       "status": "Verified",
       "sources": [
         {
-          "label": "Snapshot proposal GIP-153",
-          "url": "https://snapshot.org/#/s:gnosis.eth/proposal/0x5522f4cbd034c966a08d6901b05c7ad7300041b3e0d75a0ad3da868af1a98b98"
-        }
-      ],
-      "checkedOn": "2026-11-28",
-      "method": "Snapshot hub API: space gnosis.eth, status closed, scores For about 123,158, Against about 115, Abstain about 151. The GIP body states it asks for alignment on direction and requests no funds. Quorum rules were not checked."
-    },
-    {
-      "claim": "Gnosis Chain is the first governance-backed adopter.",
-      "status": "Not verified",
-      "sources": [
+          "label": "GnosisDAO August 2026 community summary",
+          "url": "https://gnosisdao.ghost.io/gnosis-dao-community-summary-august-2026/"
+        },
         {
           "label": "Snapshot proposal GIP-153",
           "url": "https://snapshot.org/#/s:gnosis.eth/proposal/0x5522f4cbd034c966a08d6901b05c7ad7300041b3e0d75a0ad3da868af1a98b98"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Only the opening part of the GIP text was read. No source was found that confirms or contradicts the ordering."
+      "method": "The GnosisDAO community summary records the passage of GIP-153."
+    },
+    {
+      "claim": "GIP-153 approved a transition for Gnosis Chain to become the first ZK-proven EEZ rollup.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "GnosisDAO August 2026 community summary",
+          "url": "https://gnosisdao.ghost.io/gnosis-dao-community-summary-august-2026/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The governance record describes an approved transition. This check did not establish completion."
     },
     {
       "claim": "Gnosis commits $30,000 to this goal and hosts the testnet nodes.",

@@ -105,7 +105,7 @@
         {
           "platform": "Website",
           "handle": "monperrus.net",
-          "url": "https://www.monperrus.net/martin",
+          "url": "https://www.monperrus.net/martin/",
           "publishedBy": "proposal"
         }
       ],
@@ -120,6 +120,12 @@
           "label": "Ethereum Foundation 2024 academic grant: Sound Foundations for Client Diversity (with Javier Ron)",
           "kind": "project",
           "url": "https://blog.ethereum.org/2025/01/17/academic-grants-recipients",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "KTH profile, Professor of Software Technology",
+          "kind": "company",
+          "url": "https://www.kth.se/profile/monp/",
           "checkedOn": "2026-11-28"
         }
       ],
@@ -262,7 +268,7 @@
       "method": "GitHub API: public repository created 2024-05-06, last push 2024-11-12, 3 stars, contributors monperrus and vivi365. The DiVA page was behind a bot check and was not read. The tool was not run."
     },
     {
-      "claim": "Vivi Andersson reported to the Geth team that build-machine file paths were left in the release and that a different compiler version was used, and the Geth team fixed its builds in 2024 and tagged her.",
+      "claim": "Vivi Andersson reported reproducibility issues in Geth releases. Geth merged build changes in August 2024 that reference the report and credit her.",
       "status": "Verified",
       "sources": [
         {
@@ -275,7 +281,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "GitHub API: vivi365 commented on issue 28987 on 2024-04-30 listing /home/travis paths in the release binary and on 2024-05-13 on the Ubuntu focal versus noble compiler. Pull request 30321 (build: attempt at reproducible builds) was merged 2024-08-20 by holiman and its text says cc @vivi365."
+      "method": "The issue names the reproducibility differences. PR 30321 was merged on August 20, 2024, references the issue and credits vivi365. The changes were not rebuilt here."
     },
     {
       "claim": "Reth and Lighthouse have started reproducible builds work on their own.",
@@ -306,7 +312,7 @@
       "method": "A survey finding stated by the applicant. It would require rebuilding each client release and was not checked."
     },
     {
-      "claim": "A single tampered build tool can silently spread to nearly all software of a Linux distribution (Julien Malka and co-authors).",
+      "claim": "Malka and co-authors report that their experiment on one Nixpkgs revision affected almost all binaries in its resulting installer.",
       "status": "Verified",
       "sources": [
         {
@@ -315,7 +321,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The arXiv abstract page confirms the paper title and authors (Julien Malka, Aman Sharma, Martin Monperrus and others). The finding itself was not independently reproduced."
+      "method": "The cited paper describes this experiment and its measured scope. The experiment was not rerun."
     },
     {
       "claim": "The Ethereum Foundation funded the team's earlier research on client diversity.",

@@ -10,7 +10,7 @@ import { isSubDollarNoise, meaningfulChanges } from "@/lib/intelligence/what-cha
 import { PRIMARY_NAV } from "@/components/shell/nav";
 
 const ROOT = process.cwd();
-const OLD = ["/research", "/research/compare", "/research/graph", "/research/coverage", "/research/questions", "/research/blind-spots", "/research/changes", "/research/what-if", "/research/milestones", "/research/funding", "/research/collaboration", "/lab", "/methodology", "/status", "/corrections"];
+const OLD = ["/initiative/:slug", "/for-me", "/explore", "/research", "/research/compare", "/research/graph", "/research/coverage", "/research/questions", "/research/blind-spots", "/research/changes", "/research/what-if", "/research/milestones", "/research/funding", "/research/collaboration", "/lab", "/methodology", "/status", "/corrections"];
 
 const hasPage = (route: string) => existsSync(path.join(ROOT, "app", route === "/" ? "" : route, "page.tsx"));
 
@@ -29,7 +29,7 @@ describe("route redirects", () => {
 
   it("send every old route to a live page, and no old page is left behind", () => {
     for (const [source, destination] of REDIRECTS) {
-      const dest = destination.split("#")[0]!;
+      const dest = destination.split("#")[0]!.replace(":slug", "[slug]");
       expect(hasPage(dest), `${source} -> ${destination}`).toBe(true);
       expect(hasPage(source), `${source} must not keep its own page`).toBe(false);
       expect(dest.startsWith("/research")).toBe(false);

@@ -9,6 +9,7 @@ const EVIDENCE_UI: Record<EvidenceBadgeKind, { glyph: Glyph; tone: string }> = {
   verified: { glyph: "full", tone: "bg-st-verified-wash text-st-verified border-st-verified" },
   not_verified: { glyph: "ring", tone: "bg-paper-3 text-ink-2 border-rule-2" },
   contradicted: { glyph: "cross", tone: "bg-paper-3 text-st-contradicted border-st-contradicted" },
+  applicant_statement: { glyph: "half", tone: "bg-paper-2 text-ink-2 border-rule-2" },
   not_found: { glyph: "dash", tone: "bg-paper-2 text-ink-3 border-rule-2" },
 };
 const DELIVERY_UI: Record<DeliveryBadgeKind, { glyph: Glyph; tone: string }> = {
@@ -60,6 +61,9 @@ export function BadgeKey() {
       </li>
       <li>
         <EvidenceBadge kind="contradicted" />
+      </li>
+      <li>
+        <EvidenceBadge kind="applicant_statement" />
       </li>
       <li>
         <EvidenceBadge kind="not_found" />

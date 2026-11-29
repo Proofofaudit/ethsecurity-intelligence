@@ -68,8 +68,8 @@
     {
       "grant": "Starknet Foundation grant (25,000 USDC, 2024), per the proposal",
       "funder": "Starknet Foundation",
-      "promised": "The proposal says Starknet support shipped in January 2025 under this grant. The grant terms and milestones were not found in a funder report.",
-      "status": "Partly delivered",
+      "promised": "The proposal reports a Starknet Foundation grant. The project has a public Starknet view. The public sources checked did not establish the grant terms, award or delivery against a commitment.",
+      "status": "No public evidence",
       "sources": [
         {
           "label": "Proposal",

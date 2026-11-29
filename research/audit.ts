@@ -51,6 +51,7 @@ import { hasPrivateContact } from "@/lib/research-v2/schemas";
 import { findBannedPhrases } from "@/lib/neutralLanguage";
 import { mergedQuestions, questionLine } from "@/lib/research-v2/questions";
 import { readTeamMachineResult, type TeamMachineResult } from "./team";
+import type { Coverage as TeamCoverage } from "./team-build";
 import { DATA_DIR, readJson, readObject, RESEARCH_DIR, REVISIONS_DIR, type SnapshotManifest } from "./store";
 import type { RepoFacts } from "./github";
 import type { CuratedAlias } from "@/lib/domain/identity";
@@ -77,7 +78,7 @@ export interface AuditResult {
 
 const norm = (s: string) => s.replace(/[“”"’']/g, "").replace(/\s+/g, " ").trim().toLowerCase();
 
-export async function auditDataset(d: Dataset, manifest: SnapshotManifest): Promise<AuditResult> {
+export async function auditDataset(d: Dataset, manifest: SnapshotManifest, teamFile?: TeamFileShape): Promise<AuditResult> {
   const failures: string[] = [];
   const byCheck: AuditResult["byCheck"] = {};
   const tick = (check: string, ok: boolean, msg: string) => {
@@ -347,7 +348,7 @@ export async function auditDataset(d: Dataset, manifest: SnapshotManifest): Prom
 
   await auditRound1(d, tick);
   await auditEvidenceCards(d, raw, tick);
-  await auditTeamResearch(d, await loadTeamFile(), tick);
+  await auditTeamResearch(d, teamFile ?? (await loadTeamFile()), tick);
 
   return { checked: Object.values(byCheck).reduce((s, x) => s + x.checked, 0), failures, byCheck };
 }
@@ -601,12 +602,12 @@ async function auditEvidenceCards(d: Dataset, raw: Map<string, DetailResponse>, 
 const HTTP_URL = /^https?:\/\/\S+$/;
 const validDate = (x: unknown) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}/.test(x) && Number.isFinite(Date.parse(x));
 const DELIVERY = ["Delivered", "Partly delivered", "No public evidence"];
-const CLAIMS = ["Verified", "Not verified", "Contradicted by source"];
+const CLAIMS = ["Verified", "Not verified", "Contradicted by source", "Applicant statement"];
 const TEAM_FILE = path.join(DATA_DIR, "published", "team-research.json");
 
 type Src = { label?: unknown; url?: unknown };
 type TeamFileShape = {
-  meta?: { coverage?: Record<string, number> };
+  meta?: { coverage?: Partial<TeamCoverage> };
   initiatives?: {
     initiativeId: string;
     members?: { name?: string; sourceUrl?: unknown; checkedOn?: unknown; githubMonthlyCommits?: number[]; handles?: { platform?: string; handle?: string; url?: unknown; publishedBy?: string }[]; pastWork?: { url?: unknown; checkedOn?: unknown }[] }[];
@@ -695,6 +696,7 @@ async function auditTeamResearch(d: Dataset, file: TeamFileShape | null, tick: T
       tick("team_source", (c.sources ?? []).length > 0 && (c.sources ?? []).every(srcOk) && validDate(c.checkedOn), `${tag}/claim ${ci}: missing source or checked-on date`);
       tick("team_status", CLAIMS.includes(c.status ?? ""), `${tag}/claim ${ci}: status "${c.status}" is not allowed`);
       if (c.status === "Verified") tick("team_verified_cited", (c.sources ?? []).length > 0, `${tag}/claim ${ci}: Verified without a cited source`);
+      if (c.status === "Applicant statement") tick("team_applicant_cited", (c.sources ?? []).length > 0, `${tag}/claim ${ci}: Applicant statement without a cited source`);
     }
     for (const [qi, q] of (t.questions ?? []).entries()) tick("team_source", typeof q === "string" && /https?:\/\/\S+/.test(q), `${tag}/question ${qi}: no source link in the question text`);
     if (t.structuredQuestions !== undefined) {
@@ -710,5 +712,5 @@ async function auditTeamResearch(d: Dataset, file: TeamFileShape | null, tick: T
   const done = (k: "team" | "delivery" | "claims") => list.filter((t) => t.passes?.[k] === true).length;
   const expected = { total: d.initiatives.length, teamDossier: done("team"), delivery: done("delivery"), claimChecks: done("claims"), complete: list.filter((t) => t.passes?.team && t.passes?.delivery && t.passes?.claims).length };
   const published = file.meta?.coverage;
-  tick("team_coverage", !!published && Object.entries(expected).every(([k, v]) => published[k] === v), `coverage meta ${JSON.stringify(published)} differs from recomputed ${JSON.stringify(expected)}`);
+  tick("team_coverage", !!published && (Object.keys(expected) as (keyof TeamCoverage)[]).every((k) => published[k] === expected[k]), `coverage meta ${JSON.stringify(published)} differs from recomputed ${JSON.stringify(expected)}`);
 }

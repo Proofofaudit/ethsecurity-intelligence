@@ -187,23 +187,6 @@
         }
       ],
       "checkedOn": "2026-11-28"
-    },
-    {
-      "grant": "ETHGlobal hackathon prizes (four in two years, including ZKLARITY at Cannes 2026)",
-      "funder": "ETHGlobal and sponsors",
-      "promised": "The proposal says four prizes, two of them first prizes, the latest for the proof of concept this grant starts from. ZKNOX lists the ZKLARITY, FROSTGUN, PQKINGS, ZKIPPER and RailBao projects.",
-      "status": "Partly delivered",
-      "sources": [
-        {
-          "label": "ZKNOX hackathons page",
-          "url": "https://zknox.com/hackathons.html"
-        },
-        {
-          "label": "ZKlarity repository",
-          "url": "https://github.com/ZKNoxHQ/ZKlarity"
-        }
-      ],
-      "checkedOn": "2026-11-28"
     }
   ],
   "claims": [
@@ -236,24 +219,28 @@
       "method": "GitHub API shows 50 public repositories in the organization, with pushes as recent as 2026-11-28."
     },
     {
-      "claim": "ZKNOX holds three EIPs.",
-      "status": "Not verified",
+      "claim": "Renaud Dubois and Simon Masson are listed as co-authors of draft EIPs 7885, 8051 and 8052.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "EIP-7885",
+          "label": "Draft EIP-7885",
           "url": "https://eips.ethereum.org/EIPS/eip-7885"
         },
         {
-          "label": "EIP-8051",
+          "label": "Draft EIP-8051",
           "url": "https://eips.ethereum.org/EIPS/eip-8051"
         },
         {
-          "label": "EIP-8052",
+          "label": "Draft EIP-8052",
           "url": "https://eips.ethereum.org/EIPS/eip-8052"
+        },
+        {
+          "label": "ZKNOX team page",
+          "url": "https://zknox.com/team.html"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "All three EIP pages resolve. Their author fields were not extracted, so authorship by ZKNOX members was not confirmed. The ZKNOX EIPs page names EIP-8051 and EIP-8052 as its own."
+      "method": "Both names appear in the Author field of each draft EIP. The ZKNOX team page identifies them as members."
     },
     {
       "claim": "ZKNOX won first prize in the Ledger track at ETHGlobal Cannes 2026 with ZKlarity.",
@@ -272,16 +259,20 @@
       "method": "ZKNOX lists ZKLARITY (ETHGlobal Cannes 2026) but does not name a prize. The ETHGlobal showcase returned a browser challenge page and could not be read."
     },
     {
-      "claim": "Founders include a Ledger co-founder and former CTO.",
-      "status": "Not verified",
+      "claim": "Nicolas Bacca, named on ZKNOX’s team page, was a Ledger co-founder and CTO.",
+      "status": "Verified",
       "sources": [
+        {
+          "label": "Ledger article naming Nicolas Bacca",
+          "url": "https://www.ledger.com/attestation-redux-proving-code-execution-on-the-ledger-platform"
+        },
         {
           "label": "ZKNOX team page",
           "url": "https://zknox.com/team.html"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The team page states it for Nicolas Bacca. No independent Ledger source was checked."
+      "method": "Ledger names Nicolas Bacca as co-founder and CTO in its own publication."
     },
     {
       "claim": "Verifier v1.0 runs on Nano S+, Nano X, Stax and Flex within 3.0 s (BLS12-381) and 2.5 s (BN254); the Ledger app ships in its catalog; the Kohaku integration is merged.",

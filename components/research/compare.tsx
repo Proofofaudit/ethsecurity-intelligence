@@ -59,7 +59,7 @@ export function CompareView({ selected, options, result }: { selected: string[];
   const shown = onlyDiff ? rows.filter((r) => r.differs) : rows;
   const groups = [...new Set(shown.map((r) => r.group))];
   const alreadySaved = w.comparisons.some((c) => c.ids.join(",") === selected.join(","));
-  const cols = { gridTemplateColumns: `minmax(150px, 200px) repeat(${Math.max(inis.length, 1)}, minmax(220px, 1fr))` };
+  const cols = { gridTemplateColumns: `minmax(clamp(105px, 14vw, 150px), 200px) repeat(${Math.max(inis.length, 1)}, minmax(clamp(155px, 24vw, 220px), 1fr))` };
 
   return (
     <div className={cn("space-y-6", pending && "opacity-70")}>
@@ -67,8 +67,8 @@ export function CompareView({ selected, options, result }: { selected: string[];
         <AddPicker options={options} selected={selected} max={5} onAdd={(id) => go([...selected, id])} placeholder="Add an initiative by name" label="Add an initiative to the comparison" />
         <ul className="flex flex-wrap gap-2" aria-label="Initiatives in this comparison">
           {inis.map((i) => (
-            <li key={i.id} className="inline-flex h-7 items-center gap-1.5 rounded-sm border border-rule-2 pl-2 text-xs">
-              <span className="max-w-[220px] truncate">{i.shortTitle}</span>
+            <li key={i.id} className="inline-flex min-h-8 max-w-full items-center gap-1.5 rounded-sm border border-rule-2 pl-2 text-sm">
+              <span className="min-w-0 py-1 wrap-anywhere">{i.shortTitle}</span>
               <button type="button" onClick={() => go(selected.filter((s) => s !== i.slug))} className="h-full px-1.5 text-ink-3 hover:text-accent" aria-label={`Remove ${i.shortTitle}`}>
                 ✕
               </button>
@@ -102,16 +102,17 @@ export function CompareView({ selected, options, result }: { selected: string[];
             </Button>
           </div>
 
-          <div className="overflow-x-auto">
+          <p className="text-sm text-ink-2 md:hidden">Scroll sideways to see all selected initiatives.</p>
+          <div className="overflow-x-auto rounded-md border border-rule" tabIndex={0} role="region" aria-label="Side-by-side comparison">
             <div className="min-w-fit text-sm">
-              <div className="sticky top-0 z-10 grid border-b border-ink bg-paper" style={cols}>
-                <div className="py-2 pr-3 text-2xs tracking-wide text-ink-3 uppercase">Attribute</div>
+              <div className="sticky top-0 z-10 grid border-b border-rule-2 bg-paper-2" style={cols}>
+                <div className="px-3 py-3 text-sm font-medium text-ink-2">Attribute</div>
                 {inis.map((i) => (
                   <div key={i.id} className="min-w-0 border-l border-rule px-3 py-2">
                     <Link href={`/initiatives/${i.slug}`} className="block font-semibold hover:text-accent" title={i.title}>
                       {i.shortTitle}
                     </Link>
-                    <span className="block truncate text-xs text-ink-3">{i.organization ?? "No designated recipient (RFP)"}</span>
+                    <span className="block text-sm text-ink-2 wrap-anywhere">{i.organization ?? "No designated recipient (RFP)"}</span>
                     <span className="mt-1 flex gap-3 text-2xs">
                       <ExternalLink href={i.url}>Official page</ExternalLink>
                       <Link href={`/initiatives/${i.slug}#sources`} className="text-ink-3 hover:text-accent">
@@ -123,11 +124,11 @@ export function CompareView({ selected, options, result }: { selected: string[];
               </div>
               {groups.map((g) => (
                 <section key={g} aria-label={g}>
-                  <div className="grid items-end border-b border-rule pt-4 pb-1.5" style={cols}>
-                    <h3 className="eyebrow">{g}</h3>
+                  <div className="grid items-center border-b border-rule bg-paper-2/70 py-2.5" style={cols}>
+                    <h3 className="px-3 text-sm font-semibold">{g}</h3>
                     {EVIDENCE_ANCHOR[g] &&
                       inis.map((i) => (
-                        <Link key={i.id} href={`/initiatives/${i.slug}#${EVIDENCE_ANCHOR[g]}`} className="px-3 text-2xs text-ink-3 hover:text-accent">
+                        <Link key={i.id} href={`/initiatives/${i.slug}#${EVIDENCE_ANCHOR[g]}`} className="link px-3 text-xs">
                           Source in dossier
                         </Link>
                       ))}
@@ -136,18 +137,18 @@ export function CompareView({ selected, options, result }: { selected: string[];
                     .filter((r) => r.group === g)
                     .map((r) => (
                       <div key={r.key} className={cn("grid border-b border-rule align-top", !r.differs && "bg-paper-2/60")} style={cols}>
-                        <div className="py-2 pr-3 text-xs font-medium text-ink-2">
+                        <div className="px-3 py-3 text-sm font-medium text-ink-2">
                           {r.label}
                           {!r.differs && <span className="mt-0.5 block text-2xs font-normal text-st-verified">Same for all</span>}
                         </div>
                         {r.differs ? (
                           r.values.map((v, idx) => (
-                            <div key={idx} className="min-w-0 border-l border-rule px-3 py-2 text-xs">
+                            <div key={idx} className="min-w-0 border-l border-rule px-3 py-3 text-sm leading-relaxed">
                               <Value v={v} />
                             </div>
                           ))
                         ) : (
-                          <div className="min-w-0 border-l border-rule px-3 py-2 text-xs" style={{ gridColumn: `span ${inis.length}` }}>
+                          <div className="min-w-0 border-l border-rule px-3 py-3 text-sm leading-relaxed" style={{ gridColumn: `span ${inis.length}` }}>
                             <Value v={r.values[0] ?? ""} />
                           </div>
                         )}

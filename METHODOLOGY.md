@@ -252,6 +252,12 @@ Every dossier opens with an evidence card, and every Research row carries a one-
 
 **Audit.** The truth audit (check 13) recomputes every card: same section keys and order, an http(s) source and a checked-on date on every item, funding figures and backers equal to the raw official record, repository facts equal to the stored GitHub results, product flags equal to the stored checks, self-pledge flags recomputed by an independent implementation, no private contact detail, and "Not found" items consistent with the data.
 
+## Team and delivery claim checks
+
+People and roles include links to the public record used for the displayed role. A profile marked “listed in proposal” comes from the applicant's proposal. An organization's staff, historical contributors, and named reviewers may appear with their stated roles.
+
+Claim checks distinguish a verified public artifact or independently corroborated claim, an **Applicant statement**, a claim with insufficient public evidence, and a claim contradicted by a cited source. Reports, demos and public documentation can establish what a source publishes. Testing a product, reproducing a result, confirming adoption, or establishing grant delivery requires separate evidence for that claim. Each row links its sources and provides the check date and method.
+
 ## Briefing and reading time
 
 Every dossier has a 10-minute briefing built by `buildBriefing` in [lib/intelligence/briefing.ts](lib/intelligence/briefing.ts) from the published dataset. It runs no model and writes no prose. The order is the same for every initiative; an item is left out when its source data is missing: summary, proposal sections quoted verbatim (`why`, `in_scope`, `out_scope`, then milestones with criteria, then `commitments` and `team` for grants or `existing`, `who` and `hard_req` for RFPs), links, Round 1 history (only with matches) and the evidence card. The official grant section `why_grant` is not in the requested order; the dossier names it under "Other official sections not in this order".
@@ -389,7 +395,7 @@ Proof of Audits builds this site and has an initiative on this ballot. The same 
 
 The Methodology page lists the same items, and `tests/unit/privacy.test.ts` checks them against the code.
 
-- **Stored only in your browser** (local storage): `esi.workspace` (My Workspace, including the Ballot Prep draft, the TheDAO asks you last saw, your affiliations and marks, your May interest you chips and keywords, the open questions you marked as asked or resolved, your review progress states and reasons, the record last seen for "Since your last visit", and your briefing read marks), `esi.lab.templates` (AI Lab templates), `esi.theme` (theme). The stored contents are never sent to the server. Opening My Workspace requests the public record of each bookmarked statement by its id (a same-origin GET, up to 60), so those ids reach the server as part of a public read. The site's own request logging is off.
+- **Stored only in your browser** (local storage): `esi.workspace` (My Workspace, including the Ballot Prep draft, the TheDAO asks you last saw, your affiliations and marks, your May interest you chips and keywords, the open questions you marked as asked or resolved, your review progress states and reasons, the record last seen for "Since your last visit", and your briefing read marks), `esi.lab.templates` (AI Lab templates) and `esi.onboarding` (whether the intro was dismissed). The stored contents are never sent to the server. Opening My Workspace requests the public record of each bookmarked statement by its id (a same-origin GET, up to 60), so those ids reach the server as part of a public read. The site's own request logging is off.
 - **Stored on the server:** the public dataset; corrections you choose to submit; an optional private contact on a correction, encrypted with AES-256-GCM, never returned by the API or MCP, deleted 30 days after submission at the latest; an HMAC-SHA-256 of the submitting network address to limit submissions to five per hour; error logs with a fixed event name and error type only.
 - **Never stored:** votes, ballots, wallet addresses or signatures (the site never connects a wallet); search text; AI Lab prompts and briefs (built in the browser); workspace contents; analytics, tracking cookies or third-party requests.
 

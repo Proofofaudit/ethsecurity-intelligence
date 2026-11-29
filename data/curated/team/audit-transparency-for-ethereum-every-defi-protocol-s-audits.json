@@ -214,7 +214,7 @@
   ],
   "claims": [
     {
-      "claim": "A public preview covers the 20 largest Ethereum DeFi protocols.",
+      "claim": "The public Audit Transparency preview lists 20 Ethereum DeFi protocols.",
       "status": "Verified",
       "sources": [
         {
@@ -223,7 +223,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The preview page returns HTTP 200 and its embedded data lists 20 protocol slugs (Lido, Aave, SSV Network, Spark, LayerZero, Ethena, Morpho, Maker, Uniswap, Chainlink and others). Whether they are the 20 largest by TVL was not checked."
+      "method": "The public preview listed 20 protocols. The ordering by total value locked and coverage of the largest protocols were not checked."
     },
     {
       "claim": "The prototype maps contracts and proxies, collects audits with stated commit and scope, rebuilds audited code and compares it to live bytecode.",
@@ -238,20 +238,16 @@
       "method": "The page presents per-contract results with audit report links and describes its method and limits. No repository or tooling is linked, so the comparison was not reproduced. The page calls itself an early prototype with results that are incomplete and some wrong."
     },
     {
-      "claim": "92 of 157 protocols on the Rekt list were hacked through unaudited or out-of-scope code (Ackee, 2023).",
+      "claim": "Ackee reports that 92 of the 157 protocols it examined on the Rekt list were hacked through unaudited code or code outside audit scope.",
       "status": "Verified",
       "sources": [
         {
-          "label": "Ackee article, archived 2024-08-16",
-          "url": "http://web.archive.org/web/20240816111703/https://ackee.xyz/blog/why-we-need-to-start-using-erc-7512-onchain-audit-representation-right-now/"
-        },
-        {
-          "label": "Ackee article, link in the proposal",
-          "url": "https://ackee.xyz/blog/why-we-need-to-start-using-erc-7512-onchain-audit-representation-right-now"
+          "label": "Ackee article on audit scope",
+          "url": "https://medium.com/ackee-blockchain/why-we-need-to-start-using-erc-7512-onchain-audit-representation-right-now-90a9a97ef03f"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The archived copy, dated 2023-09-19 and written by Josef Gattermayer, states 92 out of 157 protocols listed on Rekt. The live article URL returned HTTP 404 on 2026-11-28, so the archived copy was used."
+      "method": "The number comes from the cited article. The event classifications were not independently recounted."
     },
     {
       "claim": "SEAL 911 has handled 3,300+ tickets.",

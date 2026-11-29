@@ -3,7 +3,7 @@ import { dataset, expectNoHorizontalOverflow, isMobile, statValue } from "./help
 
 test("overview figures equal the values computed from the published dataset", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { level: 1 })).toContainText(`${dataset.initiatives.length} initiatives`);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText(`${dataset.initiatives.length} security initiatives`);
   expect(dataset.initiatives.length).toBe(55);
   expect(new Set(dataset.initiatives.map((i) => i.id)).size).toBe(55);
 
@@ -34,24 +34,14 @@ test("the five primary navigation items lead to their pages", async ({ page }) =
   }
 });
 
-test("theme choice switches to dark and persists across reloads", async ({ page }) => {
+test("the site stays light with a dark system preference and an old saved theme", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.addInitScript(() => localStorage.setItem("esi.theme", "dark"));
   await page.goto("/");
-  const html = page.locator("html");
-  const toggle = page.getByRole("button", { name: /^Theme:/ });
-  for (let i = 0; i < 3; i++) {
-    if ((await toggle.getAttribute("aria-label"))?.startsWith("Theme: Dark")) break;
-    await toggle.click();
-  }
-  await expect(toggle).toHaveAttribute("aria-label", /^Theme: Dark/);
-  await expect(html).toHaveAttribute("data-theme", "dark");
+  await expect(page.locator("html")).toHaveCSS("color-scheme", "light");
+  await expect(page.getByRole("button", { name: /^Theme:/ })).toHaveCount(0);
   await page.reload();
-  await expect(html).toHaveAttribute("data-theme", "dark");
-  await page.getByRole("button", { name: /^Theme: Dark/ }).click();
-  await page.getByRole("button", { name: /^Theme: System/ }).click();
-  await expect(page.getByRole("button", { name: /^Theme: Light/ })).toBeVisible();
-  await expect(html).toHaveAttribute("data-theme", "light");
-  await page.reload();
-  await expect(html).toHaveAttribute("data-theme", "light");
+  await expect(page.locator("html")).toHaveCSS("color-scheme", "light");
 });
 
 test("command palette opens from the keyboard and navigates", async ({ page }) => {

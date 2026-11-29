@@ -175,46 +175,46 @@ export function ResearchExplorer({ params, invalid, items, total, sortNote, face
   );
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[248px_minmax(0,1fr)]">
+    <div className="grid gap-6 lg:grid-cols-[248px_minmax(0,1fr)] xl:gap-8">
       <aside aria-label="Filters" className="max-lg:hidden">
-        <div className="sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto pr-2 pb-8">{filters}</div>
+        <div className="sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-md border border-rule bg-paper p-4">{filters}</div>
       </aside>
 
       <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-2">
-          <label className="relative min-w-0 flex-1">
-            <span className="sr-only">Search initiatives</span>
+        <div className="flex items-end gap-2">
+          <label className="min-w-0 flex-1">
+            <span className="mb-1.5 block text-sm font-medium">Search initiatives</span>
             <input
               type="search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
-              placeholder="Search by initiative, organization, technology or security problem"
-              className="h-10 w-full rounded-sm border border-rule-2 bg-paper px-3 text-base text-ink placeholder:text-ink-3 focus:border-ink focus:outline-none"
+              placeholder="Name, team or topic"
+              className="h-11 w-full rounded-sm border border-rule-2 bg-paper px-3 text-base text-ink placeholder:text-ink-3 focus:border-ink focus:outline-none"
             />
           </label>
-          <Button className="lg:hidden" onClick={() => setFiltersOpen((o) => !o)} aria-expanded={filtersOpen} aria-controls="mobile-filters">
+          <Button className="min-h-11 lg:hidden" onClick={() => setFiltersOpen((o) => !o)} aria-expanded={filtersOpen} aria-controls="mobile-filters">
             Filters{active ? ` (${active})` : ""}
           </Button>
         </div>
         {filtersOpen && (
-          <div id="mobile-filters" className="mt-3 border-y border-rule py-4 lg:hidden">
+          <div id="mobile-filters" className="mt-3 rounded-md border border-rule bg-paper p-4 lg:hidden">
             {filters}
           </div>
         )}
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-rule pb-3">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-b border-rule pb-3">
           <p className="text-sm" aria-live="polite">
             <span className="num font-medium">{total}</span> of <span className="num">{facets.cohortSize}</span> initiatives
             <span className="ml-2 text-xs text-ink-3">{sortNote}</span>
             {pending && <span className="ml-2 text-xs text-ink-3">Updating…</span>}
           </p>
           <div className="flex flex-wrap items-center gap-2">
-            <label className="flex items-center gap-1.5 text-xs text-ink-3">
+            <label className="flex items-center gap-1.5 text-sm text-ink-2">
               Sort
               <select
                 value={sortValue}
                 onChange={(e) => onSortSelect(e.target.value)}
-                className="h-7 rounded-xs border border-rule-2 bg-paper px-1.5 text-xs text-ink focus:border-ink focus:outline-none"
+                className="min-h-9 rounded-xs border border-rule-2 bg-paper px-2 text-sm text-ink focus:border-ink focus:outline-none"
               >
                 {SORT_OPTIONS.filter((o) => o.value !== "relevance" || params.q).map((o) => (
                   <option key={o.value} value={o.value}>
@@ -231,7 +231,7 @@ export function ResearchExplorer({ params, invalid, items, total, sortNote, face
                   type="button"
                   aria-pressed={params.view === v}
                   onClick={() => push({ view: v })}
-                  className={cn("h-6 rounded-xs px-2 text-xs capitalize", params.view === v ? "bg-ink text-paper" : "text-ink-2 hover:text-ink")}
+                  className={cn("min-h-8 rounded-xs px-2 text-sm capitalize", params.view === v ? "bg-ink text-paper" : "text-ink-2 hover:text-ink")}
                 >
                   {v}
                 </button>
@@ -243,14 +243,36 @@ export function ResearchExplorer({ params, invalid, items, total, sortNote, face
         {invalid && <p className="mt-3 text-sm text-st-partial">One filter value was not valid and was ignored: {invalid}</p>}
         {workspace.searches.length > 0 && <SavedSearches searches={workspace.searches} />}
 
-        <div className={cn("transition-opacity", pending && "opacity-60")}>
+        {selected.length > 0 && (
+          <div className="sticky top-20 z-20 mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-md border border-accent bg-paper px-3 py-2">
+            <p className="text-sm" aria-live="polite">
+              <span className="num font-medium">{selected.length}</span> selected
+              <span className="ml-2 text-xs text-ink-2">up to {MAX_COMPARE}</span>
+            </p>
+            <div className="flex items-center gap-2">
+              <Button variant="ghost" onClick={() => setSelected([])}>Clear</Button>
+              {selected.length >= 2 ? (
+                <ButtonLink variant="primary" href={`/initiatives?ids=${selected.map((id) => bySlug.get(id)?.slug ?? id).join(",")}#compare`}>
+                  Compare {selected.length}
+                </ButtonLink>
+              ) : (
+                <span className="text-xs text-ink-2">Select one more to compare</span>
+              )}
+            </div>
+            <p className="basis-full text-xs leading-snug text-ink-2 wrap-anywhere">
+              {selected.map((id) => bySlug.get(id)?.shortTitle ?? id).join(" · ")}
+            </p>
+          </div>
+        )}
+
+        <div className={cn("mt-4 transition-opacity", pending && "opacity-60")}>
           {items.length === 0 ? (
             <div className="border-b border-rule py-16 text-center">
               <p className="text-md font-medium">No initiative matches these filters.</p>
               <p className="mt-1 text-sm text-ink-3">Remove a filter or search for a broader term.</p>
             </div>
           ) : params.view === "cards" ? (
-            <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 2xl:grid-cols-3 [&>*]:min-w-0" data-initiative-grid>
+            <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 [&>*]:min-w-0" data-initiative-grid>
               {cardItems.map((r) => (
                 <Card key={r.id} r={r} card={cardById.get(r.id)} selected={selected.includes(r.id)} disabled={!selected.includes(r.id) && selected.length >= MAX_COMPARE} onToggle={() => toggle(r.id)} />
               ))}
@@ -269,28 +291,6 @@ export function ResearchExplorer({ params, invalid, items, total, sortNote, face
           )}
         </div>
       </div>
-
-      {selected.length > 0 && (
-        <div className="fixed inset-x-0 bottom-0 z-30 border-t border-ink bg-paper">
-          <div className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-3 px-5 py-3 md:px-8">
-            <span className="text-sm">
-              <span className="num font-medium">{selected.length}</span> selected
-              <span className="ml-2 text-xs text-ink-3">up to {MAX_COMPARE}</span>
-            </span>
-            <span className="min-w-0 flex-1 truncate text-xs text-ink-2">{selected.map((id) => bySlug.get(id)?.shortTitle ?? id).join(" · ")}</span>
-            <Button variant="ghost" size="sm" onClick={() => setSelected([])}>
-              Clear
-            </Button>
-            {selected.length >= 2 ? (
-              <ButtonLink variant="primary" size="sm" href={`/initiatives?ids=${selected.map((id) => bySlug.get(id)?.slug ?? id).join(",")}#compare`}>
-                Compare {selected.length}
-              </ButtonLink>
-            ) : (
-              <span className="text-xs text-ink-3">Select one more to compare</span>
-            )}
-          </div>
-        </div>
-      )}
     </div>
   );
 }
@@ -298,10 +298,10 @@ export function ResearchExplorer({ params, invalid, items, total, sortNote, face
 function TitleCell({ r }: { r: Row }) {
   return (
     <div className="min-w-0">
-      <Link href={`/initiatives/${r.slug}`} className="font-medium hover:text-accent" title={r.title}>
+      <Link href={`/initiatives/${r.slug}`} className="text-base leading-snug font-medium wrap-anywhere hover:text-accent" title={r.title}>
         {r.title}
       </Link>
-      <div className="mt-0.5 text-xs text-ink-3">{r.organization ?? r.recipientTeam ?? "Request for proposals, no designated recipient"}</div>
+      <div className="mt-1 text-sm text-ink-2 wrap-anywhere">{r.organization ?? r.recipientTeam ?? "Request for proposals, no designated recipient"}</div>
       <SharedGroupLine groups={r.affiliatedWith} className="mt-0.5" />
       <div className="mt-1.5 flex flex-wrap gap-1">
         {r.categories.map((c) => (
@@ -323,7 +323,7 @@ function TitleCell({ r }: { r: Row }) {
 
 function EvidenceCell({ r }: { r: Row }) {
   return (
-    <div className="space-y-0.5 text-xs whitespace-nowrap text-ink-2">
+    <div className="space-y-0.5 text-sm text-ink-2">
       <div>
         <span className="num text-sm text-ink">{r.supportedClaims}</span> of <span className="num">{r.claimCount}</span> supported
       </div>
@@ -359,13 +359,17 @@ function CompactRow({ r, selected, disabled, onToggle }: { r: Row; selected: boo
 function Card({ r, card, selected, disabled, onToggle }: { r: Row; card: CardData | undefined; selected: boolean; disabled: boolean; onToggle: () => void }) {
   if (!card) return null;
   return (
-    <li className={cn(selected && "bg-accent-wash/50")}>
+    <li>
       <InitiativeCard
         card={card}
+        className={selected ? "border-accent" : undefined}
         actions={
           <div className="flex shrink-0 items-center gap-2">
             <SaveButton id={r.id} title={r.shortTitle} compact />
-            <input type="checkbox" className="size-4 accent-[var(--accent)]" checked={selected} disabled={disabled} onChange={onToggle} aria-label={`Select ${r.shortTitle} for comparison`} />
+            <label className="flex min-h-9 cursor-pointer items-center gap-2 text-ink-2 has-disabled:cursor-default has-disabled:opacity-50">
+              <input type="checkbox" className="size-4 shrink-0 accent-[var(--accent)]" checked={selected} disabled={disabled} onChange={onToggle} aria-label={`Select ${r.shortTitle} for comparison`} />
+              Compare
+            </label>
           </div>
         }
       />
@@ -377,7 +381,7 @@ function SaveSearch({ query, disabled }: { query: string; disabled: boolean }) {
   const [done, setDone] = useState(false);
   return (
     <Button
-      size="sm"
+      className="min-h-9"
       disabled={disabled}
       title={disabled ? "Set a search or filter first" : "Save this search to My Workspace (this browser only)"}
       onClick={() => {
@@ -421,7 +425,7 @@ function SavedSearches({ searches }: { searches: { id: string; name: string; que
 function Group({ title, children }: { title: string; children: ReactNode }) {
   return (
     <fieldset className="border-b border-rule py-3 first:pt-0">
-      <legend className="eyebrow float-left mb-2 w-full">{title}</legend>
+      <legend className="float-left mb-2 w-full text-sm font-semibold text-ink">{title}</legend>
       <div className="clear-both">{children}</div>
     </fieldset>
   );
@@ -437,7 +441,7 @@ function Segmented<T extends string>({ name, value, options, onChange }: { name:
           role="radio"
           aria-checked={value === o.value}
           onClick={() => onChange(o.value)}
-          className={cn("h-6 rounded-xs border px-2 text-xs", value === o.value ? "border-ink bg-ink text-paper" : "border-rule-2 text-ink-2 hover:border-ink-3 hover:text-ink")}
+          className={cn("min-h-9 rounded-xs border px-2.5 text-sm", value === o.value ? "border-ink bg-ink text-paper" : "border-rule-2 text-ink-2 hover:border-ink-3 hover:text-ink")}
         >
           {o.label}
         </button>
@@ -453,14 +457,14 @@ function Checks({ options, values, onChange, limit = 99 }: { options: Option[]; 
     <ul className="space-y-1">
       {shown.map((o) => (
         <li key={o.value}>
-          <label className="flex cursor-pointer items-baseline gap-2 text-sm">
+          <label className="flex min-h-7 cursor-pointer items-start gap-2 text-sm leading-snug">
             <input
               type="checkbox"
-              className="size-3.5 translate-y-[2px] accent-[var(--accent)]"
+              className="mt-0.5 size-4 shrink-0 accent-[var(--accent)]"
               checked={values.includes(o.value)}
               onChange={(e) => onChange(e.target.checked ? [...values, o.value] : values.filter((v) => v !== o.value))}
             />
-            <span className="min-w-0 flex-1 truncate">{o.label}</span>
+            <span className="min-w-0 flex-1 wrap-anywhere">{o.label}</span>
             <span className="num text-2xs text-ink-3">{o.count}</span>
           </label>
         </li>
@@ -483,7 +487,7 @@ function Range({ label, unit, min, max, onCommit }: { label: string; unit: strin
     const clean = (s: string) => (/^\d+(\.\d+)?$/.test(s.trim()) ? s.trim() : "");
     if (clean(a) !== min || clean(b) !== max) onCommit(clean(a), clean(b));
   };
-  const input = "num h-7 w-full min-w-0 rounded-xs border border-rule-2 bg-paper px-2 text-xs focus:border-ink focus:outline-none";
+  const input = "num min-h-9 w-full min-w-0 rounded-xs border border-rule-2 bg-paper px-2 text-sm focus:border-ink focus:outline-none";
   return (
     <div className="flex items-center gap-2" onKeyDown={(e) => e.key === "Enter" && commit()}>
       <label className="min-w-0 flex-1">
@@ -506,7 +510,7 @@ const YN = [
 ];
 
 function FilterPanel({ params, facets, onChange, onClear, active }: { params: ResearchParams; facets: Facets; onChange: (p: Partial<ResearchParams>) => void; onClear: () => void; active: number }) {
-  const select = "h-7 w-full rounded-xs border border-rule-2 bg-paper px-1.5 text-xs text-ink focus:border-ink focus:outline-none";
+  const select = "min-h-9 w-full rounded-xs border border-rule-2 bg-paper px-2 text-sm text-ink focus:border-ink focus:outline-none";
   return (
     <div>
       <div className="mb-3 flex items-baseline justify-between">

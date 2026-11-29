@@ -155,7 +155,7 @@
     {
       "grant": "Ethereum Foundation Trillion Dollar Security grant (106,100 USD, 2025-07)",
       "funder": "Ethereum Foundation (ESP)",
-      "promised": "Finalize the wallet attribute set, define the stage system and rate at least 10 software and 3 hardware wallets above 90% (Rabby, Daimo, Ambire already rated), per the grant proposal.",
+      "promised": "The grant proposal calls for finalizing attributes and the stage system, assessing 10 additional software wallet versions (13 total) and 3 hardware wallets to at least 90% completeness. The public stage definitions are available. The completeness thresholds were not reproduced.",
       "status": "Partly delivered",
       "sources": [
         {
@@ -244,7 +244,7 @@
       "method": "Site returns HTTP 200. GitHub API shows MIT license, 137 stars, 106 forks, last push 2026-11-28 and about 3,411 commits on the default branch since 2025-11-28."
     },
     {
-      "claim": "A public test page applies the benchmark transactions to any wallet.",
+      "claim": "Walletbeat publishes a test playground with benchmark transaction options.",
       "status": "Verified",
       "sources": [
         {
@@ -253,7 +253,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The page loads a wallet test playground with ERC20 approve, transfer, Aave supply, EIP-7702 batch and custom transaction tests, and an ERC-8213 tab. No wallet was connected, so results were not run."
+      "method": "The public test page shows benchmark transaction options. Wallet connections and transaction execution were not tested."
     },
     {
       "claim": "An impact log file exists in the repository and lists dated wallet reactions.",

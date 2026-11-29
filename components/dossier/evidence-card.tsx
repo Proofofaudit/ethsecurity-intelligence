@@ -10,8 +10,8 @@ import { cn } from "@/lib/util/cn";
 function Fact({ item }: { item: CardItem }) {
   return (
     <div className="contents" data-testid="evidence-fact" data-source-kind={item.sourceKind} data-flag={item.flag?.kind ?? undefined}>
-      <dt className="border-b border-rule py-1.5 pr-3 text-ink-3 max-sm:border-0 max-sm:pb-0">{item.label}</dt>
-      <dd className="min-w-0 border-b border-rule py-1.5 max-sm:pt-0">
+      <dt className="border-b border-rule py-3 pr-3 font-medium text-ink-2 max-sm:border-0 max-sm:pb-0">{item.label}</dt>
+      <dd className="min-w-0 border-b border-rule py-3 max-sm:pt-1">
         <div className="flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-0.5 [overflow-wrap:anywhere]">
           {item.value &&
             (item.link ? (
@@ -27,16 +27,16 @@ function Fact({ item }: { item: CardItem }) {
             ) : (
               <span className="min-w-0 text-ink">{item.value}</span>
             ))}
-          {item.status && <StatusMark status={item.status} />}
+          {item.status && item.sourceName !== "HTTP check" && <StatusMark status={item.status} />}
         </div>
-        {item.details.length > 0 && <p className="mt-0.5 text-xs text-ink-2">{item.details.join(" · ")}</p>}
+        {item.details.length > 0 && <p className="mt-1 text-sm leading-relaxed text-ink-2">{item.details.join(" · ")}</p>}
         {item.flag && (
           <p className={cn("mt-0.5 text-xs font-medium", item.flag.kind === "self_pledge" ? "text-ink-2" : "text-st-partial")} data-testid="evidence-flag">
             {item.flag.text}
           </p>
         )}
         {item.note && <p className="mt-0.5 text-xs text-ink-3">{item.note}</p>}
-        <p className="mt-0.5 flex flex-wrap items-baseline gap-x-2 text-2xs text-ink-3">
+        <p className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xs text-ink-2">
           <SourceLabel kind={item.sourceKind} />
           <a href={item.sourceUrl} className="underline decoration-rule-2 underline-offset-2 hover:text-accent" rel="noreferrer" data-testid="evidence-source">
             {item.sourceName}
@@ -59,9 +59,9 @@ function Fact({ item }: { item: CardItem }) {
  */
 export function EvidenceCard({ card }: { card: Card }) {
   return (
-    <section aria-labelledby="evidence-card-title" data-testid="evidence-card" className="mt-10 scroll-mt-20 border-t border-ink pt-3">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <h2 id="evidence-card-title" className="text-md font-semibold">
+    <section aria-labelledby="evidence-card-title" data-testid="evidence-card" className="research-panel mt-8">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 rounded-sm bg-surface-evidence px-3 py-3 sm:px-4">
+        <h2 id="evidence-card-title" className="scroll-mt-24 text-xl font-semibold">
           Evidence card
         </h2>
         <p className="text-xs text-ink-3">
@@ -69,16 +69,16 @@ export function EvidenceCard({ card }: { card: Card }) {
           <time dateTime={card.publishedAt}>{formatDate(card.publishedAt)}</time>
         </p>
       </div>
-      <div className="mt-3 grid gap-x-10 gap-y-6 lg:grid-cols-2">
+      <div className="mt-5 grid gap-x-6 gap-y-4 lg:grid-cols-2">
         {card.sections.map((s) => (
-          <div key={s.key} data-testid="evidence-section" data-section={s.key} className="min-w-0">
-            <h3 className="eyebrow mb-1.5">{s.title}</h3>
+          <div key={s.key} data-testid="evidence-section" data-section={s.key} className="min-w-0 rounded-md border border-rule p-3 sm:p-4">
+            <h3 className="mb-2 text-base font-semibold">{s.title}</h3>
             {s.items.length === 0 ? (
               <p className="border-t border-rule py-1.5 text-sm text-ink-3" data-testid="evidence-empty">
                 {s.emptyText}
               </p>
             ) : (
-              <dl className="grid grid-cols-[minmax(0,150px)_1fr] border-t border-rule text-sm max-sm:grid-cols-1">
+              <dl className="grid grid-cols-[minmax(0,130px)_minmax(0,1fr)] border-t border-rule text-sm max-sm:grid-cols-1">
                 {s.items.map((i) => (
                   <Fact key={i.key} item={i} />
                 ))}

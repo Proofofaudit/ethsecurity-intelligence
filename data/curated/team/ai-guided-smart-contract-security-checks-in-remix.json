@@ -24,7 +24,7 @@
       "checkedOn": "2026-11-28"
     },
     {
-      "name": "Stephané Tetsing",
+      "name": "Stéphane Tetsing",
       "role": "AI Dev, Remix (per the proposal)",
       "pseudonymous": false,
       "handles": [
@@ -40,6 +40,12 @@
           "label": "Contributor to remix-project",
           "kind": "project",
           "url": "https://github.com/remix-project-org/remix-project",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "EthCC talk on Remix workflows",
+          "url": "https://ethcc.io/archives/new-ai-workflows-in-remix-from-concept-to-dapp",
+          "kind": "talk",
           "checkedOn": "2026-11-28"
         }
       ],

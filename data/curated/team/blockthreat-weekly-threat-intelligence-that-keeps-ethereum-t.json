@@ -82,12 +82,16 @@
       "status": "Verified",
       "sources": [
         {
-          "label": "DeFi Security Summit 2026 agenda",
-          "url": "https://defisecuritysummit.org/2026/agenda"
+          "label": "DeFi Security Summit session transcript",
+          "url": "https://defisecuritysummit.org/2026/transcripts/_l0JuHU2roQ/"
+        },
+        {
+          "label": "DeFi Security Summit recording",
+          "url": "https://defisecuritysummit.org/2026/videos?watch=_l0JuHU2roQ"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Agenda lists the talk under the speaker name Peter Kacherginsky, Day 1. Whether the speaker is the BlockThreat editor was not stated on the agenda; the name matches the proposal and the BlockThreat About page author."
+      "method": "The conference organizer publishes the session transcript and recording under Peter Kacherginsky’s name."
     },
     {
       "claim": "The editor has 20+ years in security and founded Coinbase's blockchain security team.",
@@ -102,16 +106,20 @@
       "method": "The About page states 20+ years of experience. The Coinbase claim was not found on a public page checked."
     },
     {
-      "claim": "The Ethereum Foundation and TheDAO Security Fund each sponsored BlockThreat once before.",
-      "status": "Not verified",
+      "claim": "TheDAO lists BlockThreat in Round 1, and the Ethereum Foundation’s ETH Rangers recap names Peter Kacherginsky and points to BlockThreat as an output.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "TheDAO Security Fund Round 1 record: BlockThreat",
-          "url": "https://thedao.fund/transparency/blockthreat"
+          "label": "TheDAO transparency",
+          "url": "https://thedao.fund/transparency"
+        },
+        {
+          "label": "Ethereum Foundation ETH Rangers recap",
+          "url": "https://blog.ethereum.org/2026/04/16/eth-rangers-recap"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "A Round 1 record named BlockThreat with the same website exists. No Ethereum Foundation source was found."
+      "method": "The Round 1 record matches by project name and site. The Foundation’s recap establishes the program connection; a direct grant from the Foundation to BlockThreat was not established."
     }
   ],
   "passes": {

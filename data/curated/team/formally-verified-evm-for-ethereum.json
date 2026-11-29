@@ -226,16 +226,16 @@
       "method": "Not checked against the EIP repository or a Microsoft MVP profile. The GitHub profile exists (login benaadams, created 2011-10-21)."
     },
     {
-      "claim": "Julian Sutherland holds an Imperial College London PhD with publications at ECOOP, ESOP and ACM TOPLAS.",
-      "status": "Not verified",
+      "claim": "Imperial’s profile lists Julian Sutherland’s 2022 PhD defense and publications at ECOOP, ESOP and ACM TOPLAS.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Imperial College VTSS profile",
+          "label": "Imperial College London research profile",
           "url": "https://vtss.doc.ic.ac.uk/people/sutherland.html"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The profile confirms he defended a PhD thesis in 2022 and is a Formal Verification Engineer at Nethermind. The listed venues were not checked, and his title there differs from the proposal's Head of Formal Verification."
+      "method": "The university’s profile lists his degree and links publications in all three venues."
     },
     {
       "claim": "Previous Ethereum Foundation funding supported Cancun formalisation.",

@@ -4,7 +4,6 @@ import { Suspense, type ReactNode } from "react";
 import { CommandPaletteProvider, type PaletteInitiative, type PaletteOrganization } from "@/components/shell/command-palette";
 import { CoiStrip, Footer } from "@/components/shell/footer";
 import { Header } from "@/components/shell/header";
-import { THEME_SCRIPT } from "@/components/shell/theme";
 import { TooltipProvider } from "@/components/ui/overlay";
 import { VisitTracker } from "@/components/workspace/tracker";
 import type { Dataset } from "@/lib/domain/schemas";
@@ -17,16 +16,11 @@ const symbols = Noto_Sans_Symbols_2({ subsets: ["symbols", "math"], weight: "400
 const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-plex-mono", display: "swap", adjustFontFallback: false });
 
 export const metadata: Metadata = {
-  title: { default: "ETHSecurity Intelligence", template: "%s · ETHSecurity Intelligence" },
+  title: { default: "Veersec · Ethereum Security Research", template: "%s · Veersec" },
   description: "Independent, evidence-first research on the initiatives on TheDAO Security Fund ballot. No ranking, no scores.",
 };
 
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f5f0" },
-    { media: "(prefers-color-scheme: dark)", color: "#141412" },
-  ],
-};
+export const viewport: Viewport = { themeColor: "#faf9f6", colorScheme: "light" };
 
 export const revalidate = 600;
 
@@ -57,12 +51,8 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
     d = null;
   }
   const palette = d ? paletteData(d) : { initiatives: [], organizations: [] };
-  const cohortLine = d ? `Ballot cohort · ${d.initiatives.length} initiatives` : "";
   return (
-    <html lang="en-US" data-theme="light" suppressHydrationWarning className={`${sans.variable} ${mono.variable} ${symbols.variable}`}>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
-      </head>
+    <html lang="en-US" className={`${sans.variable} ${mono.variable} ${symbols.variable}`}>
       <body className="bg-paper text-ink">
         <a href="#main" className="sr-only z-50 rounded-sm bg-accent px-3 py-2 text-accent-ink focus:not-sr-only focus:fixed focus:top-2 focus:left-2">
           Jump to content
@@ -70,7 +60,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <TooltipProvider>
           <CommandPaletteProvider initiatives={palette.initiatives} organizations={palette.organizations}>
             <CoiStrip />
-            <Header cohortLine={cohortLine} />
+            <Header />
             <main id="main" tabIndex={-1} className="mx-auto max-w-[1320px] px-5 pt-8 focus:outline-none md:px-8">
               {children}
             </main>

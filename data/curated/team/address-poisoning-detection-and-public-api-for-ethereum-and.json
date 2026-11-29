@@ -34,7 +34,7 @@
     },
     {
       "name": "Nick Zenchick",
-      "role": "DevOps (per the proposal)",
+      "role": "DevOps (per the proposal). The linked GitHub profile displays Nick Zenchik.",
       "pseudonymous": false,
       "handles": [
         {
@@ -66,7 +66,7 @@
     },
     {
       "name": "Yan Yaskov",
-      "role": "Lead QA (per the proposal)",
+      "role": "Lead QA (per the proposal). The linked GitHub profile displays Yan Vaskov.",
       "pseudonymous": false,
       "handles": [
         {
@@ -107,7 +107,7 @@
   "delivery": [],
   "claims": [
     {
-      "claim": "Pull request #14931 is a working draft of the address poisoning detection.",
+      "claim": "Blockscout pull request #14931 contains proposed address-poisoning detection code and tests.",
       "status": "Verified",
       "sources": [
         {
@@ -116,7 +116,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "GitHub API: open, not merged, author vbaranov, title 'feat: Detect address poisoning token transfers in the indexer', 14 commits, 52 changed files including poisoning_attack modules and tests, last update 2026-11-20. The GitHub draft flag is false. Behavior was not run."
+      "method": "The public pull request includes implementation and test changes. It was open at the time checked. The code and tests were not run."
     },
     {
       "claim": "The Blockscout repository is public and maintained.",
@@ -131,8 +131,8 @@
       "method": "GitHub API: created 2018-01-12, last push 2026-11-28, latest release v12.1.0 on 2026-11-24."
     },
     {
-      "claim": "Victor Baranov, Nikita Savik, Nick Zenchick, Tom Goriunov and Yan Yaskov work at Blockscout.",
-      "status": "Not verified",
+      "claim": "The proposal lists Victor Baranov, Nikita Savik, Nick Zenchick, Tom Goriunov and Yan Yaskov on its Blockscout team.",
+      "status": "Applicant statement",
       "sources": [
         {
           "label": "Proposal",
@@ -140,7 +140,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "Public GitHub profiles of vbaranov (company field '@blockscout') and tom2drum (company field 'Blockscout Technologies Ltd') name Blockscout. The other three profiles do not. Spelling of the fifth name differs between the proposal ('Yaskov') and the GitHub profile name ('Vaskov'); identity is taken only from the link in the proposal."
+      "method": "The proposal lists these names and roles. Two linked public profiles use variant spellings. Public employment records were not available for all five."
     }
   ],
   "passes": {

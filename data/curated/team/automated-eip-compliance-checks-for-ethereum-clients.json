@@ -69,7 +69,7 @@
   ],
   "claims": [
     {
-      "claim": "PRSpec is a working open-source project with a public repository.",
+      "claim": "PRSpec has a public MIT-licensed repository.",
       "status": "Verified",
       "sources": [
         {
@@ -78,7 +78,7 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "GitHub API: public MIT repository created 2026-02-03, last push 2026-11-12, 16 stars, 1 fork, not archived, contributors Fosurero (66), Hardisky (6) and abolukaa9 (2). The tool was not run."
+      "method": "The GitHub repository lists an MIT license. The tool was not run."
     },
     {
       "claim": "The witness engine runs 34 cross-client checks (EIP-1559 and EIP-4844): 34 matched, 0 mismatched, 0 incomplete, with two combinations lacking code anchors.",
@@ -141,16 +141,24 @@
       "method": "The verification record states 210 passed and 2 not run (they need an API key). The test suite was not run here."
     },
     {
-      "claim": "PRSpec's development history includes technical discussions with Nethermind, EF execution-specs contributors, Besu and go-ethereum.",
-      "status": "Not verified",
+      "claim": "Public discussions in the Besu, Nethermind and Ethereum execution-specs repositories cite PRSpec.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Proposal",
-          "url": "https://initiatives.thedao.fund/initiative/automated-eip-compliance-checks-for-ethereum-clients"
+          "label": "Besu issue 9850",
+          "url": "https://github.com/besu-eth/besu/issues/9850"
+        },
+        {
+          "label": "Nethermind issue 10522",
+          "url": "https://github.com/NethermindEth/nethermind/issues/10522"
+        },
+        {
+          "label": "Ethereum execution-specs issue 2212",
+          "url": "https://github.com/ethereum/execution-specs/issues/2212"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The proposal gives no links. The GitHub issue searches for such discussions returned errors and were not completed."
+      "method": "The linked issue threads cite PRSpec. An integration commitment was not confirmed."
     }
   ],
   "passes": {

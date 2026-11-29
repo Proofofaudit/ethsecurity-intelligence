@@ -100,6 +100,12 @@ export function WorkspaceView({ initiatives, changes, datasetVersion, vote, revi
   const byId = useMemo(() => new Map(initiatives.map((i) => [i.id, i])), [initiatives]);
   const label = (id: string | null) => (id ? (byId.get(id)?.label ?? "Initiative no longer in the cohort") : "General");
 
+  // Workspace sections replace the server placeholder after hydration.
+  useEffect(() => {
+    if (hydrated && window.location.hash) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+    }
+  }, [hydrated]);
 
   const bookmarkKey = w.bookmarks.map((b) => b.claimId).join(",");
   useEffect(() => {

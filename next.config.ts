@@ -5,8 +5,8 @@ const dev = process.env.NODE_ENV !== "production";
 
 /**
  * Same-origin only: no third-party scripts, fonts, styles, images or API calls from the browser.
- * Fonts are self-hosted by next/font at build time. 'unsafe-inline' covers the theme script and
- * the framework's inline hydration data; development adds eval and the hot-reload socket.
+ * Fonts are self-hosted by next/font at build time. 'unsafe-inline' covers the framework's
+ * inline hydration data. Development adds eval and the hot-reload socket.
  */
 const contentSecurityPolicy = [
   "default-src 'self'",

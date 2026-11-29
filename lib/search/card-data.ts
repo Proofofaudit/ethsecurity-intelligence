@@ -15,7 +15,7 @@ export interface CardData {
   slug: string;
   title: string;
   shortTitle: string;
-  /** Title shown on the card: the short title, or the full title when two initiatives share a short title. */
+  /** Readable title shown on the card. Use the full title if the short title was truncated or shared. */
   displayTitle: string;
   organization: string | null;
   /** Official initiative page on TheDAO. Funding figures are not copied onto the card. */
@@ -27,7 +27,7 @@ export interface CardData {
   logo: Logo | null;
 }
 
-const EVIDENCE_ORDER: EvidenceBadgeKind[] = ["verified", "not_verified", "contradicted", "not_found"];
+const EVIDENCE_ORDER: EvidenceBadgeKind[] = ["verified", "not_verified", "contradicted", "applicant_statement", "not_found"];
 const DELIVERY_ORDER: DeliveryBadgeKind[] = ["delivered", "partial", "none"];
 
 function count<K extends string>(order: K[], kinds: K[]): BadgeCount<K>[] {

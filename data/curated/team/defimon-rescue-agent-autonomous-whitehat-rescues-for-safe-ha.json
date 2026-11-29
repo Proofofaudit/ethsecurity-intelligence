@@ -50,7 +50,7 @@
   "delivery": [],
   "claims": [
     {
-      "claim": "Arseniy Reutov is CTO and Co-founder of Decurity.",
+      "claim": "Quicknode’s publication credits Arseniy Reutov as CTO and co-founder of Decurity.",
       "status": "Verified",
       "sources": [
         {
@@ -59,31 +59,35 @@
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The Quicknode post carries the byline 'By Arseniy Reutov, CTO and Co-founder, Decurity'. This is the author's own byline on a third-party blog."
+      "method": "The public author byline lists the title and company. Current employment was not independently checked."
     },
     {
-      "claim": "Defimon rescued $1.84M for Foom.cash on February 26, 2026.",
-      "status": "Not verified",
+      "claim": "Foom Cash reported about $1.84 million recovered in a response involving Duha and Decurity.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Defimon blog post named in the proposal",
-          "url": "https://defimon.xyz/blog/foom-cash-whitehat-rescue-february-2026"
+          "label": "Protocol announcement with reported recovery",
+          "url": "https://x.com/Foomclub_/status/2028231845788188747"
+        },
+        {
+          "label": "Account of the recovery",
+          "url": "https://usethebitcoin.com/news/foom-cash-recovery/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The Defimon page returned a bot check (HTTP 403) to an automated request. No independent report was checked."
+      "method": "The protocol's announcement reports a combined recovery. Public coverage attributes parts of the response to Duha and Decurity."
     },
     {
-      "claim": "Defimon rescued $512K for Squid Router on April 7, 2026.",
-      "status": "Not verified",
+      "claim": "Decurity reports that Defimon recovered about $512,000 for Squid Router on April 7, 2026.",
+      "status": "Applicant statement",
       "sources": [
         {
-          "label": "DefimonAlerts post named in the proposal",
-          "url": "https://x.com/DefimonAlerts/status/2041530294369386806"
+          "label": "Decurity's public research",
+          "url": "https://rescue-window.decurity.io/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The post is on X and could not be read. No independent report was checked."
+      "method": "Decurity lists the figure in its own research. The transfers were not independently totaled."
     },
     {
       "claim": "Defimon detects attacks across several EVM chains.",

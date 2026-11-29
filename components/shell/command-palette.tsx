@@ -7,7 +7,6 @@ import type { EvidenceStatus } from "@/lib/domain/schemas";
 import { StatusMark } from "@/components/ui/status";
 import { Kbd } from "@/components/ui/button";
 import { ADVANCED_VIEWS, PRIMARY_NAV, REFERENCE_PAGES, type PageItem } from "./nav";
-import { setTheme } from "./theme";
 
 export interface PaletteInitiative {
   slug: string;
@@ -171,23 +170,6 @@ export function CommandPaletteProvider({ initiatives, organizations, children }:
           {pageGroup("Go to", pages(PRIMARY_NAV))}
           {pageGroup("Advanced views", pages(ADVANCED_VIEWS))}
           {pageGroup("Reference", pages(REFERENCE_PAGES))}
-          {(!query || match(query, "theme dark light mode")) && (
-            <Command.Group heading="Preferences" className={group}>
-              {(["light", "dark", "system"] as const).map((t) => (
-                <Command.Item
-                  key={t}
-                  value={`theme:${t}`}
-                  onSelect={() => {
-                    setTheme(t);
-                    setOpen(false);
-                  }}
-                  className={item}
-                >
-                  <span className="text-ink">Theme: {t === "system" ? "match system" : t}</span>
-                </Command.Item>
-              ))}
-            </Command.Group>
-          )}
         </Command.List>
         <div className="flex items-center gap-3 border-t border-rule px-3.5 py-2 text-2xs text-ink-3">
           <span className="flex items-center gap-1">

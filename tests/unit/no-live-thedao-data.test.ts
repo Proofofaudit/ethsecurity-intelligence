@@ -40,7 +40,6 @@ describe("no duplicate live TheDAO data", () => {
     const html = renderToStaticMarkup(createElement(InitiativeCard, { card }));
     expect(html).toContain("View on TheDAO");
     expect(html).toContain("https://initiatives.thedao.fund/example");
-    expect(html).toContain("https://initiatives.thedao.fund/vote");
     expect(html).not.toMatch(/TheDAO ask|\$[0-9]|still needed|data-countdown/i);
   });
 });

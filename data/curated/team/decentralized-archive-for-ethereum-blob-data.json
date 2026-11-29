@@ -127,16 +127,16 @@
       "method": "No independent public source states this. The node's contents were not queried."
     },
     {
-      "claim": "EF funded the analytics workstream of the same Blobscan project.",
-      "status": "Not verified",
+      "claim": "The Ethereum Foundation lists a 2022 Layer 2 Community Grant for Blossom Labs’ Blobscan.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Blobscan funding page",
-          "url": "https://docs.blobscan.com/docs/funding"
+          "label": "Ethereum Foundation Layer 2 Community Grants roundup",
+          "url": "https://blog.ethereum.org/2023/02/14/layer-2-grants-roundup"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The Blobscan funding page (self-published) lists an Ethereum Foundation grant of USD 100,000 in 2022. The page does not name an analytics workstream, and no Ethereum Foundation source was found."
+      "method": "The Foundation’s roundup names the project. It does not specify an allocation amount or analytics workstream."
     }
   ],
   "passes": {

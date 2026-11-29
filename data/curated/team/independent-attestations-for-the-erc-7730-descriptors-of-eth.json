@@ -20,16 +20,16 @@
       "method": "Both files exist on HEAD. The guide describes ERC-8176 hashing, EAS offchain attestations and PR submission to a sigs folder."
     },
     {
-      "claim": "All attestations in the registry are signed by one firm.",
+      "claim": "All 169 signature filenames in the checked ERC-7730 registry tree carry the same signer address.",
       "status": "Verified",
       "sources": [
         {
-          "label": "clear-signing-erc7730-registry",
-          "url": "https://github.com/ethereum/clear-signing-erc7730-registry"
+          "label": "ERC-7730 registry tree snapshot",
+          "url": "https://api.github.com/repos/ethereum/clear-signing-erc7730-registry/git/trees/4754709c888d56175e2184252a8017239a8fa8c9?recursive=1"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "On 2026-11-28 the repository tree has 169 sig files under registry/*/sigs, and all 169 file names carry the same signer address 0x3846c3A30E62075Fa916216b35EF04B8F53931f6. The dropped-attestations list names Cyfrin as auditor in each row. The proposal counted 166 on 2026-10-31."
+      "method": "The checked repository tree shows one signer address across the 169 signature filenames. This check did not establish the address owner."
     },
     {
       "claim": "The registry had 739 descriptors on 2026-10-31.",

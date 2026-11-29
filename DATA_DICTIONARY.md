@@ -310,7 +310,7 @@ Kept in the browser's local storage; the stored contents are never sent to the s
 | `progress` | Review state per initiative id: `state` (`not_started`, `reading`, `reviewed`, `revisit`), `at`, `reason` (why Revisit was set, or null) and `seen` (`revision`, `commentCount`, `changeIds` when the mark was set, or null). Default `{}`. |
 | `visit` | `seen` and `baseline` snapshots of the published record for "Since your last visit": `at`, `datasetVersion` and `initiatives` (id to `revision`, `commentCount`, `changeIds`). |
 
-`esi.lab.templates`: AI Lab templates. `esi.theme`: `light`, `dark` or `system`.
+`esi.lab.templates`: AI Lab templates.
 
 ### Ballot draft export
 

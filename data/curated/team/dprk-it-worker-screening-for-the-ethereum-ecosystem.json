@@ -114,20 +114,16 @@
       "method": "The Radar page is dated Nov 07, 2025, credits SEAL Intel and Heiner Garcia, and describes Heiner as a SEAL Intel member."
     },
     {
-      "claim": "Heiner presented this research at Insomni'hack and DEF CON.",
-      "status": "Not verified",
+      "claim": "DEF CON 34’s agenda names Heiner García of NorthScan and Mauro Eldritch for a talk on DPRK IT-worker research.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Insomni'hack talk page",
-          "url": "https://insomnihack.ch/talks/smile-youre-on-camera-livestreaming-from-north-koreas-it-workers-laptop-farm/"
-        },
-        {
-          "label": "NorthScan About page",
-          "url": "https://northscan.co/about"
+          "label": "DEF CON 34 talk list",
+          "url": "https://defcon.outel.org/dcwp/dc34/activities/dctalkslist/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The NorthScan About page states both presentations. The Insomni'hack talk page loaded but the fetched text did not name the speaker, and no DEF CON page was found."
+      "method": "The conference agenda confirms the listing. A recording and the separate Insomni’hack talk were not confirmed."
     },
     {
       "claim": "A working private platform stores and connects GitHub accounts, takes profile snapshots and maps follower networks.",

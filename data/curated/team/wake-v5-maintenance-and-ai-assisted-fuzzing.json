@@ -332,16 +332,20 @@
       "method": "The docs resolve and describe these features, and the preprint reports measurements. A reachable page is not proof of capability, and the tool was not installed or run here."
     },
     {
-      "claim": "Wake fuzzing was used in the public Lido NEST security work.",
+      "claim": "Ack3 reports using Wake fuzzing for its Lido NEST audit, which Lido lists in its audit repository.",
       "status": "Verified",
       "sources": [
+        {
+          "label": "Lido public audit repository",
+          "url": "https://github.com/lidofinance/audits"
+        },
         {
           "label": "Lido NEST audit summary",
           "url": "https://ack3.ai/research/lido-nest-audit-summary/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The ack3 report says the review (2026-06-22 to 2026-07-07) prepared a differential manually guided fuzz test with Wake, and names the four team members. Lido's own confirmation was not checked."
+      "method": "The public audit report names Wake. Lido lists the Ack3 audit in its own repository."
     },
     {
       "claim": "ack3 works with clients including Lido and Safe.",

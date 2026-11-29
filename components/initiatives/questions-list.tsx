@@ -20,9 +20,9 @@ export function QuestionsList({ items, initialInitiative = "" }: { items: CheckQ
   }
   return (
     <div>
-      <div className="mb-3 flex flex-wrap items-end gap-3">
-        <label className="block min-w-[220px]">
-          <span className="mb-1 block text-xs text-ink-3">Initiative</span>
+      <div className="mb-4 flex flex-wrap items-end gap-3">
+        <label className="block w-full min-w-0 sm:w-56">
+          <span className="mb-1 block text-sm font-medium text-ink-2">Initiative</span>
           <select className={selectClass} value={ini} onChange={(e) => setIni(e.target.value)}>
             <option value="">All initiatives</option>
             {initiatives.map(([slug, label]) => (
@@ -32,8 +32,8 @@ export function QuestionsList({ items, initialInitiative = "" }: { items: CheckQ
             ))}
           </select>
         </label>
-        <label className="block min-w-[220px]">
-          <span className="mb-1 block text-xs text-ink-3">Kind of question</span>
+        <label className="block w-full min-w-0 sm:w-56">
+          <span className="mb-1 block text-sm font-medium text-ink-2">Kind of question</span>
           <select className={selectClass} value={kind} onChange={(e) => setKind(e.target.value)}>
             <option value="">All kinds</option>
             {kinds.map((k) => (
@@ -53,16 +53,17 @@ export function QuestionsList({ items, initialInitiative = "" }: { items: CheckQ
         <ul className="divide-y divide-rule border-y border-rule" data-testid="questions-to-check">
           {[...groups.entries()].map(([name, g]) => (
             <li key={g.slug}>
-              <details open={!!ini} className="py-2">
-                <summary className="flex cursor-pointer items-baseline justify-between gap-3 text-sm font-medium">
-                  <span>{name}</span>
-                  <span className="num text-xs font-normal text-ink-3">{g.list.length}</span>
+              <details open={!!ini} className="group py-3">
+                <summary className="flex cursor-pointer list-none items-start gap-3 text-sm font-semibold">
+                  <span className="wrap-anywhere">{name}</span>
+                  <span className="num ml-auto text-sm font-normal text-ink-2">{g.list.length}</span>
+                  <span aria-hidden="true" className="text-ink-3 group-open:rotate-90">›</span>
                 </summary>
-                <ul className="mt-2 space-y-2 pl-1 text-sm">
+                <ul className="mt-3 space-y-3 text-sm leading-relaxed">
                   {g.list.map((q) => (
-                    <li key={q.id}>
+                    <li key={q.id} className="rounded-sm bg-paper-2 px-3 py-2.5">
                       <p>{q.question}</p>
-                      <p className="text-xs text-ink-3">
+                      <p className="mt-1 text-sm text-ink-2">
                         {q.kind}
                         {q.context ? ` · ${q.context}` : ""} ·{" "}
                         <Link href={`/initiatives/${q.slug}#${q.anchor}`} className="link">

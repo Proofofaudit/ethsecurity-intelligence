@@ -18,6 +18,7 @@ const researched: TeamResearchResult = {
         handles: [{ platform: "X", handle: "@example_alex", url: "https://x.com/example_alex" }],
         pastWork: [{ label: "Example Tool", url: "https://github.com/example/tool", checkedOn: "2026-11-01" }],
         githubMonthlyCommits: [1, 0, 3, 4, 0, 0, 2, 5, 1, 0, 0, 7],
+        sourceUrl: "https://example.org/proposal",
         checkedOn: "2026-11-01",
       },
       { name: "Sam Sample", role: "", handles: [], pastWork: [], githubMonthlyCommits: [], checkedOn: "2026-11-01" },
@@ -27,12 +28,21 @@ const researched: TeamResearchResult = {
       { grant: "Example Grant", funder: "Example Fund", promised: "A tool", status: "Partly delivered", sources: [{ label: "Repo", url: "https://github.com/example/tool" }], checkedOn: "2026-11-01" },
       { grant: "Other Grant", funder: "Example Fund", promised: "A report", status: "No public evidence", sources: [], checkedOn: "2026-11-01" },
     ],
-    claimChecks: [{ claim: "Shipped a tool", status: "Contradicted by source", sources: [], checkedOn: "2026-11-01" }],
+    claimChecks: [
+      { claim: "Shipped a tool", status: "Contradicted by source", sources: [], checkedOn: "2026-11-01" },
+      {
+        claim: "The applicant reports results from a demo.",
+        status: "Applicant statement",
+        sources: [{ label: "Demo", url: "https://example.org/demo" }],
+        checkedOn: "2026-11-01",
+        method: "The demo was read. Its results were not reproduced.",
+      },
+    ],
     questions: [],
   },
 };
 
-const html = (r: TeamResearchResult) => renderToStaticMarkup(createElement(TooltipProvider, null, createElement(TeamResearchSection, { research: r })));
+const html = (r: TeamResearchResult) => renderToStaticMarkup(createElement(TooltipProvider, null, createElement(TeamResearchSection, { initiative: "Example initiative", research: r })));
 
 describe("dossier research rendering", () => {
   it("shows Not yet researched when no research exists", () => {
@@ -45,6 +55,10 @@ describe("dossier research rendering", () => {
     expect(out).toContain("Partly delivered");
     expect(out).toContain("No public evidence");
     expect(out).toContain("Contradicted");
+    expect(out).toContain('data-badge="evidence-applicant_statement"');
+    expect(out).toContain("How this was checked");
+    expect(out).toContain("The demo was read. Its results were not reproduced.");
+    expect(out).toContain('href="https://example.org/proposal"');
     expect(out).toContain(sparklineAlt(researched.researched ? researched.data.members[0]!.githubMonthlyCommits : []));
     expect(out).toContain("What is this? GitHub activity, 12 months");
     expect(out).toContain("Not found in public sources");

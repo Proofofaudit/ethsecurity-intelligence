@@ -135,16 +135,16 @@
       "method": "The guide page exists. Page availability does not show the Builder works, and no run was performed."
     },
     {
-      "claim": "A Notations prototype exists in its spec.",
-      "status": "Not verified",
+      "claim": "Blossom Labs has an open Notations design issue in the Assertions repository.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "Notations issue",
+          "label": "Assertions Notations design issue",
           "url": "https://github.com/BlossomLabs/Assertions/issues/10"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The issue URL is named in the proposal. Its content was not reviewed."
+      "method": "GitHub issue 10 describes the design. This does not establish a running prototype."
     }
   ],
   "passes": {

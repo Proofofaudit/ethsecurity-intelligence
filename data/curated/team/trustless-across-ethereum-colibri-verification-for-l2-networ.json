@@ -161,16 +161,16 @@
       "method": "The file on HEAD imports Colibri provider and prover URL helpers. This shows code support, not usage levels."
     },
     {
-      "claim": "Freedom browser lists Colibri as primary for a chain.",
+      "claim": "Freedom browser’s public configuration lists Colibri as the primary verification provider for Ethereum mainnet.",
       "status": "Verified",
       "sources": [
         {
-          "label": "Freedom browser chains.json",
+          "label": "Freedom browser chain configuration",
           "url": "https://github.com/solardev-xyz/freedom-browser/blob/HEAD/src/shared/chains.json"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "The file on HEAD sets 'primary': 'colibri' in a chain entry and lists colibri in the read and order lists. Which chain was not recorded."
+      "method": "The linked chain configuration lists Colibri as the primary verifier for chain ID 1. Usage was not measured."
     },
     {
       "claim": "beel.com (formerly Tokenize.it) runs Colibri.",

@@ -124,16 +124,20 @@
   ],
   "claims": [
     {
-      "claim": "A working prototype exists as a Tauri desktop app with an embedded Helios light client and local Sourcify verification.",
+      "claim": "The public Onay repository describes a Tauri prototype with a Helios client and local Sourcify verification.",
       "status": "Verified",
       "sources": [
         {
-          "label": "GitHub repository sourcifyeth/project-independence",
-          "url": "https://github.com/sourcifyeth/project-independence"
+          "label": "Onay repository",
+          "url": "https://github.com/sourcifyeth/project-onay"
+        },
+        {
+          "label": "Sourcify’s Onay project article",
+          "url": "https://docs.sourcify.dev/blog/onay-local-signing-companion/"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "GitHub API: the repository (now named project-onay, same URL redirects) was created 2026-06-06, last push 2026-06-12, no releases. Its README describes Helios chain state, local recompilation against Sourcify sources, ERC-7730 clear signing, local EVM simulation and Ledger signing. The app was not run, so these capabilities are not confirmed."
+      "method": "The repository documents the prototype design. The app was not installed or run."
     },
     {
       "claim": "The browser build runs at explorer.sourcify.app against live contracts on mainnet.",

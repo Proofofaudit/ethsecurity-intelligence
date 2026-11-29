@@ -33,6 +33,51 @@ const TRI: { value: Tri; label: string }[] = [
 ];
 const tri = (t: Tri, v: boolean) => t === "any" || (t === "yes") === v;
 
+function MilestoneDetails({ milestone: r }: { milestone: XrayRow }) {
+  return (
+    <details className="group">
+      <summary className="cursor-pointer font-medium wrap-anywhere">
+        <span className="num mr-1.5 text-ink-3">{r.index + 1}</span>
+        {r.name}
+        <span className="ml-1 text-xs text-ink-3 group-open:hidden">details</span>
+      </summary>
+      <div className="mt-3 space-y-3 border-l border-rule pl-3 text-sm leading-relaxed">
+        <div>
+          <p className="font-medium text-ink">Acceptance criteria</p>
+          {r.criteria.length ? (
+            <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-ink-2">
+              {r.criteria.map((c, i) => (
+                <li key={i}>{c}</li>
+              ))}
+            </ul>
+          ) : (
+            <p className="text-ink-3">None recorded</p>
+          )}
+        </div>
+        {r.thirdParty.length > 0 && <p className="text-ink-2">Criteria wording that names outside parties: {r.thirdParty.map((t) => `“${t}”`).join(", ")}</p>}
+        {r.link && (
+          <p>
+            Linked artifact:{" "}
+            <a href={r.link} target="_blank" rel="noopener noreferrer" className="link break-all">
+              {r.link.replace(/^https?:\/\//, "")}
+            </a>
+          </p>
+        )}
+        {r.questions.length > 0 && (
+          <div>
+            <p className="font-medium text-ink">Questions</p>
+            <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-ink-2">
+              {r.questions.map((q) => (
+                <li key={q}>{q}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+    </details>
+  );
+}
+
 export function MilestoneTable({ rows, initiatives, initialInitiative }: { rows: XrayRow[]; initiatives: { slug: string; label: string }[]; initialInitiative: string }) {
   const [ini, setIni] = useState(initialInitiative);
   const [adoption, setAdoption] = useState<Tri>("any");
@@ -85,46 +130,7 @@ export function MilestoneTable({ rows, initiatives, initialInitiative }: { rows:
         header: "Milestone",
         enableSorting: false,
         cell: ({ row: { original: r } }) => (
-          <details className="group">
-            <summary className="cursor-pointer">
-              <span className="num mr-1.5 text-ink-3">{r.index + 1}</span>
-              {r.name}
-              <span className="ml-1 text-2xs text-ink-3 group-open:hidden">details</span>
-            </summary>
-            <div className="mt-2 space-y-2 border-l border-rule pl-3 text-xs">
-              <div>
-                <p className="eyebrow">Acceptance criteria</p>
-                {r.criteria.length ? (
-                  <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-ink-2">
-                    {r.criteria.map((c, i) => (
-                      <li key={i}>{c}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  <p className="text-ink-3">None recorded</p>
-                )}
-              </div>
-              {r.thirdParty.length > 0 && <p className="text-ink-2">Criteria wording that names outside parties: {r.thirdParty.map((t) => `“${t}”`).join(", ")}</p>}
-              {r.link && (
-                <p>
-                  Linked artifact:{" "}
-                  <a href={r.link} target="_blank" rel="noopener noreferrer" className="link break-all">
-                    {r.link.replace(/^https?:\/\//, "")}
-                  </a>
-                </p>
-              )}
-              {r.questions.length > 0 && (
-                <div>
-                  <p className="eyebrow">Questions</p>
-                  <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-ink-2">
-                    {r.questions.map((q) => (
-                      <li key={q}>{q}</li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </div>
-          </details>
+          <MilestoneDetails milestone={r} />
         ),
       },
       {
@@ -151,9 +157,9 @@ export function MilestoneTable({ rows, initiatives, initialInitiative }: { rows:
 
   return (
     <div className="space-y-3">
-      <div className="grid gap-x-6 gap-y-3 border-y border-rule py-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
-        <label className="block">
-          <span className="mb-1 block text-ink-3">Initiative</span>
+      <div className="grid gap-x-6 gap-y-3 rounded-md border border-rule bg-paper-2 p-3 text-sm sm:grid-cols-2 lg:grid-cols-4">
+        <label className="block min-w-0">
+          <span className="mb-1 block font-medium text-ink-2">Initiative</span>
           <select className={selectClass} value={ini} onChange={(e) => setIni(e.target.value)}>
             <option value="">All initiatives</option>
             {initiatives.map((i) => (
@@ -193,13 +199,44 @@ export function MilestoneTable({ rows, initiatives, initialInitiative }: { rows:
           </Button>
         </div>
       </div>
-      <p className="text-2xs text-ink-3">&ldquo;Depends on third parties&rdquo; means an adoption milestone, or acceptance criteria that mention outside parties by rule-based wording.</p>
+      <p className="max-w-[75ch] text-sm text-ink-2">&ldquo;Depends on third parties&rdquo; means an adoption milestone, or acceptance criteria that mention outside parties by rule-based wording.</p>
       {filtered.length === 0 ? (
         <p className="py-6 text-sm text-ink-3">No milestone matches these filters.</p>
       ) : (
         <>
           <SortStatus sorting={sorting} onReset={() => setSorting([])} />
-          <DataTable data={filtered} columns={columns} sorting={sorting} onSortingChange={setSorting} getRowId={(r) => r.id} caption="Milestones across all cohort initiatives" />
+          <label className="flex items-center gap-2 text-sm xl:hidden">
+            Sort
+            <select className="min-h-9 max-w-full rounded-sm border border-rule-2 bg-paper px-2" value={sorting[0] ? `${sorting[0].id}:${sorting[0].desc ? "desc" : "asc"}` : ""} onChange={(e) => {
+              const [id, direction] = e.target.value.split(":");
+              setSorting(id ? [{ id, desc: direction === "desc" }] : []);
+            }}>
+              <option value="">Alphabetical (neutral)</option>
+              <option value="initiative:asc">Initiative A to Z</option>
+              <option value="initiative:desc">Initiative Z to A</option>
+              <option value="target:asc">Target month ascending</option>
+              <option value="target:desc">Target month descending</option>
+              <option value="questions:asc">Fewest questions first</option>
+              <option value="questions:desc">Most questions first</option>
+            </select>
+          </label>
+          <div className="hidden xl:block">
+            <DataTable data={filtered} columns={columns} sorting={sorting} onSortingChange={setSorting} getRowId={(r) => r.id} caption="Milestones across all cohort initiatives" />
+          </div>
+          <ul className="divide-y divide-rule rounded-md border border-rule xl:hidden" aria-label="Milestones across all cohort initiatives">
+            {filtered.map((r) => (
+              <li key={r.id} className="space-y-2 px-3 py-4 text-sm">
+                <Link href={`/initiatives/${r.slug}#milestones`} className="link font-medium wrap-anywhere">{r.initiative}</Link>
+                <MilestoneDetails milestone={r} />
+                <dl className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-ink-2">
+                  <div><dt className="sr-only">Type</dt><dd>{r.adoption ? "Adoption" : "Delivery"}</dd></div>
+                  <div><dt className="sr-only">Status</dt><dd>{r.done ? "Complete" : "Open"}</dd></div>
+                  <div><dt className="inline font-medium">Target</dt>{" "}<dd className="inline">{r.targetMonth ?? "Not stated"}</dd></div>
+                  <div><dt className="inline font-medium">Questions</dt>{" "}<dd className="num inline">{r.questions.length}</dd></div>
+                </dl>
+              </li>
+            ))}
+          </ul>
         </>
       )}
     </div>

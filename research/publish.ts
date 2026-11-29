@@ -31,6 +31,7 @@ import { extractClaims, finalizeClaims, type ClaimDraft } from "./claims";
 import { evidenceId, httpEvidence, officialEvidence, profileEvidence, proposalEvidence, pullEvidence, repoEvidence, txEvidence } from "./evidence";
 import { loadJobs } from "./queue";
 import { auditDataset } from "./audit";
+import { buildTeamResearchFromDisk, TEAM_RESEARCH_FILE } from "./team-build";
 import { buildRound1Section, ROUND1_EXPECTED_ROWS } from "./round1";
 import { computeRound1Matches } from "@/lib/intelligence/round1";
 import type { CuratedAlias } from "@/lib/domain/identity";
@@ -364,7 +365,8 @@ export async function publish(opts: { log?: (m: string) => void; dryRun?: boolea
   };
 
   const problems = validateDataset(dataset);
-  const audit = await auditDataset(dataset, manifest);
+  const teamResearch = await buildTeamResearchFromDisk(dataset, { now: new Date(now), write: false });
+  const audit = await auditDataset(dataset, manifest, teamResearch);
   problems.push(...audit.failures.slice(0, 50));
   log(`Truth audit: ${audit.checked} checks, ${audit.failures.length} failures`);
   if (!opts.dryRun) await writeJson(path.join(PUBLISHED_DIR, "audit.json"), { datasetVersion: dataset.meta.datasetVersion, at: now, ...audit });
@@ -373,9 +375,12 @@ export async function publish(opts: { log?: (m: string) => void; dryRun?: boolea
     for (const p of problems) log(`  - ${p}`);
     return { dataset, problems };
   }
-  if (!opts.dryRun) await writeJson(DATASET_FILE, dataset, false);
+  if (!opts.dryRun) {
+    await writeJson(DATASET_FILE, dataset, false);
+    await writeJson(TEAM_RESEARCH_FILE, teamResearch);
+  }
   log(
-    `Published ${dataset.meta.datasetVersion}: ${dataset.initiatives.length} initiatives, ${claims.length} claims, ${dataset.evidence.length} evidence, ${repositories.length} repos, ${organizations.length} organizations, ${dataset.relationships.length} relationships, ${dataset.changes.length} changes`,
+    `${opts.dryRun ? "Candidate validated" : "Published"} ${dataset.meta.datasetVersion}: ${dataset.initiatives.length} initiatives, ${claims.length} claims, ${dataset.evidence.length} evidence, ${repositories.length} repos, ${organizations.length} organizations, ${dataset.relationships.length} relationships, ${dataset.changes.length} changes`,
   );
   return { dataset, problems };
 }

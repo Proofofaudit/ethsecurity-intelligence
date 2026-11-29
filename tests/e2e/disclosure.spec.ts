@@ -57,14 +57,14 @@ test("the disclosure banner is on every route", async ({ page }) => {
   }
 });
 
-test("the banner shows on the 404 page and in dark mode", async ({ page }) => {
+test("the banner shows on the 404 page and on devices that prefer dark mode", async ({ page }) => {
   const res = await page.goto("/this-page-does-not-exist");
   expect(res?.status()).toBe(404);
   await expectBanner(page);
 
-  await page.addInitScript(() => localStorage.setItem("esi.theme", "dark"));
+  await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("/initiatives");
-  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await expect(page.locator("html")).toHaveCSS("color-scheme", "light");
   await expectBanner(page);
 });
 

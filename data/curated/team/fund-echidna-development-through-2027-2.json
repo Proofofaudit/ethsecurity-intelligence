@@ -81,6 +81,10 @@
         {
           "label": "Snapshot election proposal",
           "url": "https://snapshot.box/#/s:arbitrumfoundation.eth/proposal/0x131574819442cb6da293795ee9faeec4754a5af664b535b654b3d9d3d53f47e1"
+        },
+        {
+          "label": "Arbitrum Foundation audit program launch",
+          "url": "https://forum.arbitrum.foundation/t/arbitrum-audit-program-is-now-live-accepting-applications/29748"
         }
       ],
       "checkedOn": "2026-11-28",
@@ -99,20 +103,16 @@
       "method": "No public employment record was fetched."
     },
     {
-      "claim": "The Echidna repository is public and maintained, and the 2.3 releases added symbolic verification and an experimental MCP interface.",
-      "status": "Not verified",
+      "claim": "The Echidna repository documents symbolic execution in v2.3.0 and an experimental MCP interface in the v2.3.2 agents preview.",
+      "status": "Verified",
       "sources": [
         {
-          "label": "GitHub repository crytic/echidna",
-          "url": "https://github.com/crytic/echidna"
-        },
-        {
-          "label": "Roadmap discussion 1612",
-          "url": "https://github.com/crytic/echidna/issues/1612"
+          "label": "Echidna releases",
+          "url": "https://github.com/crytic/echidna/releases"
         }
       ],
       "checkedOn": "2026-11-28",
-      "method": "GitHub API: AGPL-3.0, created 2017-08-27, last push 2026-11-28, latest release v2.4.0 on 2026-11-04, 30 releases. The repository facts are verified. The 2.3 feature list was not checked against release notes. Issue 1612 is open and titled 'Roadmap discussion for 2026 and 2027'."
+      "method": "The versioned release notes distinguish the symbolic execution release from the experimental agents preview. The features were not run."
     },
     {
       "claim": "The public fuzzing campaigns list shows Echidna in real audit work.",

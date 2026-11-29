@@ -68,13 +68,13 @@ export function findInitiative(d: Dataset, idOrSlug: string): Initiative | undef
 
 /**
  * Label used where several initiatives appear together. Some recipients have more than one
- * initiative with the same short title (for example three "colibri" proposals), so those fall
- * back to the official title.
+ * initiative with the same short title. Use the official title when the short title is ambiguous
+ * or ends in an ellipsis.
  */
 export function displayName(d: Dataset, ini: Pick<Initiative, "id" | "shortTitle" | "title">): string {
   const dup = d.initiatives.some((x) => x.id !== ini.id && x.shortTitle.toLowerCase() === ini.shortTitle.toLowerCase());
-  if (!dup) return ini.shortTitle;
-  return ini.title.length > 64 ? `${ini.title.slice(0, 63).trimEnd()}…` : ini.title;
+  if (!dup && !/(?:…|\.\.\.)$/.test(ini.shortTitle)) return ini.shortTitle;
+  return ini.title.replace(/^RFP:\s+/i, "");
 }
 
 export function orgName(d: Dataset, id: string | null): string | null {

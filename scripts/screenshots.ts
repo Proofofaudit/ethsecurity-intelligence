@@ -3,7 +3,7 @@
  *
  * Starts `next start` on a free port with the published dataset (MONGODB_URI empty, corrections in
  * a temporary directory), or uses SCREENSHOT_BASE_URL when set. Captures every page at 1440x900
- * and 412x915 in light and dark into docs/screenshots/<page>-<viewport>-<theme>.png.
+ * and 412x915 into docs/screenshots/<page>-<viewport>-light.png.
  *
  * My Workspace is seeded in the browser with a sample draft built from the alphabetical order of
  * initiative titles, so no initiative is singled out. The sample affiliation is an example
@@ -26,7 +26,6 @@ const VIEWPORTS = [
   { name: "1440", width: 1440, height: 900, mobile: false },
   { name: "412", width: 412, height: 915, mobile: true },
 ] as const;
-const THEMES = ["light", "dark"] as const;
 
 const dataset = JSON.parse(await fs.readFile(path.join(process.cwd(), "data", "published", "dataset.json"), "utf8")) as Dataset;
 const alphabetical = [...dataset.initiatives].sort((a, b) => a.title.localeCompare(b.title));
@@ -140,36 +139,28 @@ let count = 0;
 try {
   await fs.mkdir(OUT, { recursive: true });
   for (const vp of VIEWPORTS) {
-    for (const theme of THEMES) {
-      const context = await browser.newContext({
-        viewport: { width: vp.width, height: vp.height },
-        deviceScaleFactor: 1,
-        isMobile: vp.mobile,
-        hasTouch: vp.mobile,
-        colorScheme: theme,
-        locale: "en-US",
-        timezoneId: "UTC",
-      });
-      await context.addInitScript(
-        ([ws, th]) => {
-          window.localStorage.setItem("esi.workspace", ws);
-          window.localStorage.setItem("esi.theme", th);
-        },
-        [JSON.stringify(WORKSPACE), theme] as const,
-      );
-      const page = await context.newPage();
-      for (const shot of SHOTS) {
-        await page.goto(`${BASE}${shot.path}`, { waitUntil: "load" });
-        // Some pages keep prefetching linked routes; settle briefly instead of waiting for idle.
-        await page.waitForLoadState("networkidle", { timeout: 5_000 }).catch(() => undefined);
-        await page.evaluate(() => document.fonts.ready);
-        if (shot.prepare) await shot.prepare(page);
-        const file = path.join(OUT, `${shot.name}-${vp.name}-${theme}.png`);
-        await page.screenshot({ path: file });
-        count++;
-      }
-      await context.close();
+    const context = await browser.newContext({
+      viewport: { width: vp.width, height: vp.height },
+      deviceScaleFactor: 1,
+      isMobile: vp.mobile,
+      hasTouch: vp.mobile,
+      colorScheme: "light",
+      locale: "en-US",
+      timezoneId: "UTC",
+    });
+    await context.addInitScript((ws) => window.localStorage.setItem("esi.workspace", ws), JSON.stringify(WORKSPACE));
+    const page = await context.newPage();
+    for (const shot of SHOTS) {
+      await page.goto(`${BASE}${shot.path}`, { waitUntil: "load" });
+      // Some pages keep prefetching linked routes; settle briefly instead of waiting for idle.
+      await page.waitForLoadState("networkidle", { timeout: 5_000 }).catch(() => undefined);
+      await page.evaluate(() => document.fonts.ready);
+      if (shot.prepare) await shot.prepare(page);
+      const file = path.join(OUT, `${shot.name}-${vp.name}-light.png`);
+      await page.screenshot({ path: file });
+      count++;
     }
+    await context.close();
   }
 } finally {
   await browser.close();

@@ -268,21 +268,11 @@ describe("store without network", () => {
     expect(JSON.parse(data.get("esi.workspace")!).progress.a.reason).toContain("New revision 2");
   });
 
-  it("Clear all my data resets the theme and notifies the templates store", async () => {
+  it("Clear all my data removes a legacy theme setting", async () => {
     const store = await import("@/components/workspace/store");
-    const templates = await import("@/components/lab/templates");
-    const attrs: Record<string, string> = { theme: "dark", themeChoice: "dark" };
-    const events: string[] = [];
-    vi.stubGlobal("document", { documentElement: { dataset: attrs } });
-    vi.stubGlobal("CustomEvent", class { type: string; constructor(t: string) { this.type = t; } });
-    vi.stubGlobal("window", { localStorage, matchMedia: () => ({ matches: false }), dispatchEvent: (e: { type: string }) => void events.push(e.type), addEventListener: () => undefined, removeEventListener: () => undefined });
     data.set("esi.theme", "dark");
     store.clearAllMyData();
-    expect(attrs.themeChoice).toBe("system");
-    expect(attrs.theme).toBe("light");
-    expect(events).toContain("esi-theme");
     expect(data.has("esi.theme")).toBe(false);
-    expect(typeof templates.resetTemplatesCache).toBe("function");
   });
 });
 
