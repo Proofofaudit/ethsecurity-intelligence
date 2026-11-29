@@ -6,6 +6,8 @@ import { buildPublicWorkMatches, buildPublicWorkReviewIndex, mergePriorWorkMatch
 import { buildSearchIndex } from "@/lib/search/build";
 import { connectionsFor } from "@/lib/search/connections";
 import { directoryCoverage } from "@/lib/search/coverage";
+import { topicSuggestions } from "@/lib/search/suggestions";
+import { matchKeyword } from "@/lib/vote/interest";
 import { hasPrivateContact, httpUrl } from "@/lib/research-v2/schemas";
 import standardAuthorship from "@/data/badge-holders/standard-authorship.json";
 import reviews from "@/data/badge-holders/public-work-reviews.json";
@@ -110,14 +112,34 @@ describe("published-work matches", () => {
     const index = buildPublicWorkReviewIndex(holders, reviews as PublicWorkReview[]);
     const search = buildSearchIndex(dataset, null, undefined, holders);
     const merged = mergePriorWorkMatches(dataset.initiatives, buildPublicWorkMatches(holders, dataset.initiatives, standardAuthorship), index);
-    const coverage = directoryCoverage(holders, search, merged, index);
+    const proposals = dataset.initiatives.map((i: { slug: string; title: string; summary: string; url: string; categories: { slug: string; label: string }[] }) => ({ slug: i.slug, title: i.title, summary: i.summary, url: i.url, categories: i.categories }));
+    const coverage = directoryCoverage(holders, search, merged, index, proposals);
     expect(coverage.listings).toBe(200);
     expect(coverage.researched + coverage.lookupOnly).toBe(200);
-    expect(coverage).toMatchObject({ researched: 179, lookupOnly: 21, withPublicWork: 57, withTopics: 144 });
+    expect(coverage).toMatchObject({ researched: 182, lookupOnly: 18, withPublicWork: 59, withTopics: 150, withSpecificInitiatives: 179 });
     // The re-checked listing from the request: identity from the holder's own profile, then work.
     const joe = holders.find((h) => h.xHandle === "joe_vanloon")!;
     expect(joe.organisation).toBe("Auditware");
     expect(merged.joe_vanloon?.map((m) => m.slug)).toEqual(expect.arrayContaining(["opsec-ratings-coalition-to-build-maintain-an-l2beat-for-opse", "reusable-security-workflows-for-triage-of-vulnerability-repo"]));
     expect(connectionsFor(joe, search).some((g) => g.key === "public")).toBe(true);
+  });
+
+  it("lists topic suggestions only from the holder's categories, with the term in the official text", () => {
+    const dataset = JSON.parse(readFileSync("data/published/dataset.json", "utf8"));
+    const bySlug = new Map(dataset.initiatives.map((i: { slug: string }) => [i.slug, i]));
+    let holdersWithSuggestions = 0;
+    for (const record of reviews as PublicWorkReview[]) {
+      for (const term of record.topics?.keywords ?? []) expect(matchKeyword(`${record.topics!.basis}`, term) || record.topics!.sourceUrl.startsWith("https://x.com/"), `${record.holder} ${term}`).toBeTruthy();
+      const items = topicSuggestions(record, dataset.initiatives);
+      if (items.length) holdersWithSuggestions++;
+      expect(items.map((s) => s.title)).toEqual([...items.map((s) => s.title)].sort((a, b) => a.localeCompare(b)));
+      for (const s of items) {
+        const i = bySlug.get(s.slug) as { title: string; summary: string; categories: { slug: string }[] };
+        expect(i.categories.some((c) => record.topics!.categories.includes(c.slug))).toBe(true);
+        expect(matchKeyword(i[s.field], s.term)).not.toBeNull();
+      }
+    }
+    expect(holdersWithSuggestions).toBe(149);
+    expect(topicSuggestions(undefined, dataset.initiatives)).toEqual([]);
   });
 });

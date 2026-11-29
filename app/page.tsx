@@ -35,7 +35,8 @@ export default async function OverviewPage() {
   const workReviews = buildPublicWorkReviewIndex(holders ?? [], publicWorkReviews as PublicWorkReview[]);
   const workMatches = mergePriorWorkMatches(d.initiatives,
     buildPublicWorkMatches(holders ?? [], d.initiatives, standardAuthorship), workReviews);
-  const coverage = holders ? directoryCoverage(holders, index, workMatches, workReviews) : null;
+  const proposals = d.initiatives.map((i) => ({ slug: i.slug, title: i.title, summary: i.summary, url: i.url, categories: i.categories }));
+  const coverage = holders ? directoryCoverage(holders, index, workMatches, workReviews, proposals) : null;
   const topics: TopicEntry[] = categoryDistribution(d).map((c) => ({
     slug: c.slug,
     label: c.label,
@@ -141,7 +142,7 @@ export default async function OverviewPage() {
         <p className="mt-1 mb-5 max-w-[68ch] text-sm leading-relaxed text-ink-2">
           See records that name the holder, and initiatives related to their public work, each with its source. Results are alphabetical.
         </p>
-        <NameSearch holders={holders} index={index} total={d.initiatives.length} workMatches={workMatches} workReviews={workReviews} topics={topics} />
+        <NameSearch holders={holders} index={index} total={d.initiatives.length} workMatches={workMatches} workReviews={workReviews} topics={topics} proposals={proposals} />
       </section>
 
       <p className="flex flex-wrap gap-x-5 gap-y-2 text-sm" data-people-map-entry>
@@ -173,7 +174,7 @@ export default async function OverviewPage() {
                 <span className="num">{coverage.listings}</span> listings, <span className="num">{coverage.researched}</span> researched beyond the badge announcement
               </dd>
               <dd className="text-xs text-ink-3">
-                <span className="num">{coverage.withDocumented}</span> with documented connections, <span className="num">{coverage.withPublicWork}</span> with public-work matches, <span className="num">{coverage.withTopics}</span> with profile topics
+                <span className="num">{coverage.withSpecificInitiatives}</span> with named initiatives: <span className="num">{coverage.withDocumented}</span> with documented connections, <span className="num">{coverage.withPublicWork}</span> with public-work matches, <span className="num">{coverage.withTopics}</span> with topic suggestions
               </dd>
             </div>
           )}

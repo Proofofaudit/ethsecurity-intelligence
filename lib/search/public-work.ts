@@ -40,7 +40,7 @@ export type PublicWorkReview = {
    * Official categories that relate to the holder's public professional profile, with a plain
    * description of that profile and its source. A browsing aid, never a match or a ranking.
    */
-  topics?: { categories: string[]; basis: string; sourceUrl: string };
+  topics?: { categories: string[]; basis: string; sourceUrl: string; /** Terms that appear in the public profile. */ keywords?: string[] };
 };
 
 /** "researched": at least one source beyond the badge announcement. "lookup": the announcement only. */

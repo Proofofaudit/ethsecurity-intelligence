@@ -48,16 +48,18 @@ The current worksheet of the supplied badge-holder directory has 200 entries. Ea
 | Measure | Listings |
 | --- | --- |
 | Listings | 200 |
-| Checked at least one source beyond the badge announcement | 179 |
-| Badge announcement only (recorded lookup, no professional source confirmed) | 21 |
-| Related initiatives based on public work (past-work records or standard authorship) | 57 |
-| Topics to browse from the public profile | 144 |
+| Checked at least one source beyond the badge announcement | 182 |
+| Badge announcement only (recorded lookup, no professional source confirmed) | 18 |
+| Related initiatives based on public work (past-work records or standard authorship) | 59 |
+| Topics from the public profile | 150 |
+| Topic records that yield named initiative suggestions | 149 |
+| At least one named initiative (connection, public-work match or topic suggestion) | 179 without team research; Home counts team research too |
 
 A record has three kinds of content:
 
 - **Sources.** The badge announcement, plus each public source checked: the holder's own X profile (bio and linked website), GitHub accounts, professional sites, Devcon speaker records and EIP author lists. A GitHub or conference handle counts only when a public identity record or the roster links it to the listing.
 - **Matches.** Each needs an attributable public work URL, an identity source, a phrase present in the published proposal (`proposalAnchor`) and a plain-language reason. The site links the phrase as a passage of the official proposal. An affiliation the holder lists on their own profile (for example SEAL) can support a match with the organization's own proposal, and the reason says so. Use separate entries when distinct work relates to the same initiative; the site groups them in one item.
-- **Topics.** Official categories that cover the kind of work the public profile describes, with that description (`basis`) and its source. Topics are a browsing aid, never a match. A record without a profile that describes professional work has no topics.
+- **Topics.** Official categories that cover the kind of work the public profile describes, with that description (`basis`), its source and `keywords`, terms that appear in that profile. `lib/search/suggestions.ts` turns them into named initiatives: those in the topic categories whose official title or summary uses a profile term, or, when none does, a research-mode keyword the Methodology page lists for the category. Each item quotes the official text. Topics are a browsing aid, never a match. A record without a profile that describes professional work has no topics.
 
 Documented connections are computed, not stored: the same organization, the same GitHub account, an organization named in a proposal's "The team" section, or a name, handle or pledge record. Organizations and websites in the CSV come from the holder's own public profile.
 

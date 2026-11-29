@@ -43,7 +43,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes AI tooling for smart contract audits.",
-      "sourceUrl": "https://x.com/0xEV_om"
+      "sourceUrl": "https://x.com/0xEV_om",
+      "keywords": [
+        "audit",
+        "AI"
+      ]
     }
   },
   {
@@ -66,7 +70,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes EVM security research at Spearbit and Cantina.",
-      "sourceUrl": "https://x.com/0xKaden"
+      "sourceUrl": "https://x.com/0xKaden",
+      "keywords": []
     }
   },
   {
@@ -89,7 +94,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes Web3 security research and audit contest results.",
-      "sourceUrl": "https://x.com/0xpetern"
+      "sourceUrl": "https://x.com/0xpetern",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -112,7 +120,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes work at Flashbots.",
-      "sourceUrl": "https://x.com/0xquintus"
+      "sourceUrl": "https://x.com/0xquintus",
+      "keywords": []
     }
   },
   {
@@ -135,7 +144,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes Solidity development and auditing.",
-      "sourceUrl": "https://x.com/0xQuit"
+      "sourceUrl": "https://x.com/0xQuit",
+      "keywords": [
+        "audit",
+        "Solidity"
+      ]
     }
   },
   {
@@ -159,7 +172,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes Ethereum security education at Secureum and past work on Slither.",
-      "sourceUrl": "https://x.com/0xRajeev"
+      "sourceUrl": "https://x.com/0xRajeev",
+      "keywords": [
+        "education"
+      ]
     }
   },
   {
@@ -183,7 +199,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes wallet implementation security at Quantstamp and co-authoring ERC-6900.",
-      "sourceUrl": "https://x.com/0xrubes"
+      "sourceUrl": "https://x.com/0xrubes",
+      "keywords": [
+        "wallet",
+        "ERC"
+      ]
     }
   },
   {
@@ -200,7 +220,19 @@
         "url": "https://crap.dev"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "audits-analysis",
+        "wallets-signing"
+      ],
+      "basis": "Their public profile describes security tooling for AI agents, including key management and prompt-injection defense.",
+      "sourceUrl": "https://github.com/zscole",
+      "keywords": [
+        "AI",
+        "agent"
+      ]
+    }
   },
   {
     "holder": "404ouch",
@@ -247,7 +279,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes security engineering and founding Web3Sec, a security testing service.",
-      "sourceUrl": "https://x.com/__Raiders"
+      "sourceUrl": "https://x.com/__Raiders",
+      "keywords": [
+        "testing"
+      ]
     }
   },
   {
@@ -274,7 +309,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at OtterSec.",
-      "sourceUrl": "https://x.com/_mixy1"
+      "sourceUrl": "https://x.com/_mixy1",
+      "keywords": []
     }
   },
   {
@@ -317,7 +353,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes managed security services at Halborn.",
-      "sourceUrl": "https://x.com/adrianhetman"
+      "sourceUrl": "https://x.com/adrianhetman",
+      "keywords": []
     }
   },
   {
@@ -360,7 +397,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security services at Omniscia.",
-      "sourceUrl": "https://x.com/alex0ppg"
+      "sourceUrl": "https://x.com/alex0ppg",
+      "keywords": []
     }
   },
   {
@@ -396,7 +434,10 @@
         "compilers"
       ],
       "basis": "Their public profile describes past work as Solidity co-lead.",
-      "sourceUrl": "https://x.com/alexberegszaszi"
+      "sourceUrl": "https://x.com/alexberegszaszi",
+      "keywords": [
+        "Solidity"
+      ]
     }
   },
   {
@@ -423,7 +464,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes founding Blockful and Anticapture.",
-      "sourceUrl": "https://x.com/alextnetto"
+      "sourceUrl": "https://x.com/alextnetto",
+      "keywords": []
     }
   },
   {
@@ -446,7 +488,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Hexens.",
-      "sourceUrl": "https://x.com/andykoo"
+      "sourceUrl": "https://x.com/andykoo",
+      "keywords": []
     }
   },
   {
@@ -469,7 +512,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes cryptographic infrastructure.",
-      "sourceUrl": "https://x.com/anishmohammed"
+      "sourceUrl": "https://x.com/anishmohammed",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -517,7 +563,12 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes clear signing and co-authoring ERC-7730.",
-      "sourceUrl": "https://x.com/arik_g"
+      "sourceUrl": "https://x.com/arik_g",
+      "keywords": [
+        "clear signing",
+        "signing",
+        "ERC"
+      ]
     }
   },
   {
@@ -561,7 +612,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes Web3 security audits at Adevar Labs.",
-      "sourceUrl": "https://x.com/banescusebi"
+      "sourceUrl": "https://x.com/banescusebi",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -602,7 +656,8 @@
         "opsec"
       ],
       "basis": "Their public profile describes chain safety work with SEAL.",
-      "sourceUrl": "https://x.com/bax1337"
+      "sourceUrl": "https://x.com/bax1337",
+      "keywords": []
     }
   },
   {
@@ -629,7 +684,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes bug hunting across EVM and other smart contract platforms.",
-      "sourceUrl": "https://x.com/bernd_eth"
+      "sourceUrl": "https://x.com/bernd_eth",
+      "keywords": [
+        "Solidity"
+      ]
     }
   },
   {
@@ -656,7 +714,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security at VectorSec and past yAudit work.",
-      "sourceUrl": "https://x.com/bl4ckb1rd71"
+      "sourceUrl": "https://x.com/bl4ckb1rd71",
+      "keywords": []
     }
   },
   {
@@ -679,7 +738,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security engineering at Eigen Labs.",
-      "sourceUrl": "https://x.com/blocksec"
+      "sourceUrl": "https://x.com/blocksec",
+      "keywords": []
     }
   },
   {
@@ -702,7 +762,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes building the LightChaser automated audit bot.",
-      "sourceUrl": "https://x.com/ChaseTheLight99"
+      "sourceUrl": "https://x.com/ChaseTheLight99",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -725,7 +788,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract auditing.",
-      "sourceUrl": "https://x.com/chris_19061976"
+      "sourceUrl": "https://x.com/chris_19061976",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -753,7 +819,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes bug hunting and Web3 and AI security at Asymmetric Research.",
-      "sourceUrl": "https://x.com/claudijd"
+      "sourceUrl": "https://x.com/claudijd",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -776,7 +845,11 @@
         "opsec"
       ],
       "basis": "Their public profile describes penetration testing and cybersecurity.",
-      "sourceUrl": "https://x.com/code2042"
+      "sourceUrl": "https://x.com/code2042",
+      "keywords": [
+        "penetration testing",
+        "testing"
+      ]
     }
   },
   {
@@ -804,7 +877,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes security leadership at Polygon Labs.",
-      "sourceUrl": "https://x.com/cvhessert"
+      "sourceUrl": "https://x.com/cvhessert",
+      "keywords": []
     }
   },
   {
@@ -831,7 +905,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract security at CredShields and OWASP smart contract security.",
-      "sourceUrl": "https://x.com/cyberboyIndia"
+      "sourceUrl": "https://x.com/cyberboyIndia",
+      "keywords": []
     }
   },
   {
@@ -855,7 +930,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes safety reviews of DeFi protocols.",
-      "sourceUrl": "https://x.com/defisafety"
+      "sourceUrl": "https://x.com/defisafety",
+      "keywords": [
+        "DeFi"
+      ]
     }
   },
   {
@@ -878,7 +956,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Spearbit and yAudit and AI security tooling.",
-      "sourceUrl": "https://x.com/devtooligan"
+      "sourceUrl": "https://x.com/devtooligan",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -905,7 +986,11 @@
         "detection-response"
       ],
       "basis": "Their public profile describes bug bounty and crowdsourced audits at HackenProof.",
-      "sourceUrl": "https://x.com/DmytroMatviiv"
+      "sourceUrl": "https://x.com/DmytroMatviiv",
+      "keywords": [
+        "audit",
+        "bug bounty"
+      ]
     }
   },
   {
@@ -928,7 +1013,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes cryptocurrency security and support against human trafficking.",
-      "sourceUrl": "https://x.com/dobsec"
+      "sourceUrl": "https://x.com/dobsec",
+      "keywords": []
     }
   },
   {
@@ -951,7 +1037,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract auditing at CodeHawks and OpenZeppelin.",
-      "sourceUrl": "https://x.com/Draiakoo"
+      "sourceUrl": "https://x.com/Draiakoo",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -974,7 +1063,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at yAudit and Spearbit.",
-      "sourceUrl": "https://x.com/DrasticWM"
+      "sourceUrl": "https://x.com/DrasticWM",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -1019,7 +1111,10 @@
         "opsec"
       ],
       "basis": "Their public profile describes smart contract and off-chain audits at Composable Security.",
-      "sourceUrl": "https://x.com/drdr_zz"
+      "sourceUrl": "https://x.com/drdr_zz",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -1042,20 +1137,35 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at zkSecurity.",
-      "sourceUrl": "https://x.com/duha_real"
+      "sourceUrl": "https://x.com/duha_real",
+      "keywords": []
     }
   },
   {
     "holder": "e330acid",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971032116842499"
+      },
+      {
+        "label": "Public X profile",
+        "url": "https://x.com/e330acid"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes building with Lido, a staking protocol.",
+      "sourceUrl": "https://x.com/e330acid",
+      "keywords": [
+        "staking"
+      ]
+    }
   },
   {
     "holder": "eduadiez",
@@ -1086,7 +1196,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes co-founding DAppNode.",
-      "sourceUrl": "https://x.com/eduadiez"
+      "sourceUrl": "https://x.com/eduadiez",
+      "keywords": []
     }
   },
   {
@@ -1113,7 +1224,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract building at Solidity Labs.",
-      "sourceUrl": "https://x.com/elliot0x"
+      "sourceUrl": "https://x.com/elliot0x",
+      "keywords": [
+        "Solidity"
+      ]
     }
   },
   {
@@ -1140,7 +1254,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract development.",
-      "sourceUrl": "https://x.com/eternauta1337"
+      "sourceUrl": "https://x.com/eternauta1337",
+      "keywords": []
     }
   },
   {
@@ -1164,7 +1279,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security engineering at OP Labs.",
-      "sourceUrl": "https://x.com/ethnicalinfo"
+      "sourceUrl": "https://x.com/ethnicalinfo",
+      "keywords": []
     }
   },
   {
@@ -1200,7 +1316,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes co-founding Sigma Prime.",
-      "sourceUrl": "https://x.com/ethzed"
+      "sourceUrl": "https://x.com/ethzed",
+      "keywords": []
     }
   },
   {
@@ -1223,7 +1340,11 @@
         "detection-response"
       ],
       "basis": "Their public profile describes defending Web3 users from scams and exploits at Bitfinding.",
-      "sourceUrl": "https://x.com/feliam"
+      "sourceUrl": "https://x.com/feliam",
+      "keywords": [
+        "exploit",
+        "scam"
+      ]
     }
   },
   {
@@ -1259,7 +1380,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security engineering as CTO of Audit Wizard.",
-      "sourceUrl": "https://x.com/forefy"
+      "sourceUrl": "https://x.com/forefy",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -1282,7 +1406,11 @@
         "formal-verification"
       ],
       "basis": "Their public profile describes formal methods tools at Veridise.",
-      "sourceUrl": "https://x.com/FormallyJon"
+      "sourceUrl": "https://x.com/FormallyJon",
+      "keywords": [
+        "formal methods",
+        "vulnerability"
+      ]
     }
   },
   {
@@ -1322,7 +1450,11 @@
         "fuzzing-testing"
       ],
       "basis": "Their public profile describes fuzzing and security research at Recon.",
-      "sourceUrl": "https://x.com/GalloDaSballo"
+      "sourceUrl": "https://x.com/GalloDaSballo",
+      "keywords": [
+        "fuzzing",
+        "exploit"
+      ]
     }
   },
   {
@@ -1349,7 +1481,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes security research at Nyx Foundation.",
-      "sourceUrl": "https://x.com/grandchildrice"
+      "sourceUrl": "https://x.com/grandchildrice",
+      "keywords": []
     }
   },
   {
@@ -1377,7 +1510,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes machine learning and formal verification at OKcontract.",
-      "sourceUrl": "https://x.com/hbbiok"
+      "sourceUrl": "https://x.com/hbbiok",
+      "keywords": [
+        "formal verification"
+      ]
     }
   },
   {
@@ -1422,7 +1558,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes security work with CertiK and SEAL.",
-      "sourceUrl": "https://x.com/Hudsonjameson"
+      "sourceUrl": "https://x.com/Hudsonjameson",
+      "keywords": [
+        "privacy"
+      ]
     }
   },
   {
@@ -1536,7 +1675,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes vulnerability research at QED Audit and CTF competition.",
-      "sourceUrl": "https://x.com/jinmo123"
+      "sourceUrl": "https://x.com/jinmo123",
+      "keywords": [
+        "audit",
+        "vulnerability"
+      ]
     }
   },
   {
@@ -1589,7 +1732,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes OpSec audits and audit tooling at Auditware.",
-      "sourceUrl": "https://x.com/joe_vanloon"
+      "sourceUrl": "https://x.com/joe_vanloon",
+      "keywords": [
+        "audit",
+        "OpSec"
+      ]
     }
   },
   {
@@ -1612,7 +1759,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract development.",
-      "sourceUrl": "https://x.com/josepbove"
+      "sourceUrl": "https://x.com/josepbove",
+      "keywords": []
     }
   },
   {
@@ -1648,7 +1796,11 @@
         "detection-response"
       ],
       "basis": "Their public profile describes incident investigation at ZeroShadow and SEAL 911.",
-      "sourceUrl": "https://x.com/julia27eth"
+      "sourceUrl": "https://x.com/julia27eth",
+      "keywords": [
+        "incident",
+        "investigation"
+      ]
     }
   },
   {
@@ -1676,7 +1828,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes security research at Coinspect.",
-      "sourceUrl": "https://x.com/julianor"
+      "sourceUrl": "https://x.com/julianor",
+      "keywords": []
     }
   },
   {
@@ -1699,7 +1852,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes work at ChainSecurity.",
-      "sourceUrl": "https://x.com/k_besic"
+      "sourceUrl": "https://x.com/k_besic",
+      "keywords": []
     }
   },
   {
@@ -1722,7 +1876,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes research on governance, security and resilience of decentralized technology.",
-      "sourceUrl": "https://x.com/kelsiemvn"
+      "sourceUrl": "https://x.com/kelsiemvn",
+      "keywords": [
+        "governance"
+      ]
     }
   },
   {
@@ -1750,7 +1907,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes automated security tools at Veridise.",
-      "sourceUrl": "https://x.com/KFerles"
+      "sourceUrl": "https://x.com/KFerles",
+      "keywords": []
     }
   },
   {
@@ -1785,7 +1943,10 @@
         "opsec"
       ],
       "basis": "Their public profile describes information security leadership at StarkWare.",
-      "sourceUrl": "https://x.com/krasniker"
+      "sourceUrl": "https://x.com/krasniker",
+      "keywords": [
+        "ZK"
+      ]
     }
   },
   {
@@ -1824,7 +1985,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes smart account development at ZeroDev.",
-      "sourceUrl": "https://x.com/leekt216"
+      "sourceUrl": "https://x.com/leekt216",
+      "keywords": []
     }
   },
   {
@@ -1860,7 +2022,12 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes threat modeling and incident response.",
-      "sourceUrl": "https://x.com/m4rio_eth"
+      "sourceUrl": "https://x.com/m4rio_eth",
+      "keywords": [
+        "incident response",
+        "incident",
+        "threat modeling"
+      ]
     }
   },
   {
@@ -1887,7 +2054,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes security research and monitoring at ExVul.",
-      "sourceUrl": "https://x.com/ma1fan"
+      "sourceUrl": "https://x.com/ma1fan",
+      "keywords": [
+        "monitoring"
+      ]
     }
   },
   {
@@ -1910,7 +2080,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes co-founding Zircuit and work with Quantstamp.",
-      "sourceUrl": "https://x.com/martinetlee"
+      "sourceUrl": "https://x.com/martinetlee",
+      "keywords": []
     }
   },
   {
@@ -1938,7 +2109,8 @@
         "formal-verification"
       ],
       "basis": "Their public profile describes security research at Certora.",
-      "sourceUrl": "https://x.com/MartinMarchev"
+      "sourceUrl": "https://x.com/MartinMarchev",
+      "keywords": []
     }
   },
   {
@@ -1969,7 +2141,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes blockchain security research and CTO role at Polygon Labs.",
-      "sourceUrl": "https://x.com/Mudit__Gupta"
+      "sourceUrl": "https://x.com/Mudit__Gupta",
+      "keywords": []
     }
   },
   {
@@ -1992,20 +2165,39 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes protocol security research at the Ethereum Foundation.",
-      "sourceUrl": "https://x.com/MushowUK"
+      "sourceUrl": "https://x.com/MushowUK",
+      "keywords": []
     }
   },
   {
     "holder": "mzargham",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2046971025443713460"
+      },
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/mzargham"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://michael.zargham.org"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "research-education"
+      ],
+      "basis": "Their public profile describes engineering institutions and governance systems.",
+      "sourceUrl": "https://github.com/mzargham",
+      "keywords": [
+        "governance"
+      ]
+    }
   },
   {
     "holder": "neburo",
@@ -2037,7 +2229,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes co-founding Tenderly.",
-      "sourceUrl": "https://x.com/neburo"
+      "sourceUrl": "https://x.com/neburo",
+      "keywords": []
     }
   },
   {
@@ -2060,7 +2253,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes co-founding Unruggable.",
-      "sourceUrl": "https://x.com/nxt3d"
+      "sourceUrl": "https://x.com/nxt3d",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -2095,7 +2291,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes Web3 security research.",
-      "sourceUrl": "https://x.com/OwlAtNite"
+      "sourceUrl": "https://x.com/OwlAtNite",
+      "keywords": []
     }
   },
   {
@@ -2118,7 +2315,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Hexens.",
-      "sourceUrl": "https://x.com/p0wn4j"
+      "sourceUrl": "https://x.com/p0wn4j",
+      "keywords": [
+        "ZK"
+      ]
     }
   },
   {
@@ -2182,7 +2382,12 @@
         "opsec"
       ],
       "basis": "Their public profile describes operational security training and audits at Opsek.",
-      "sourceUrl": "https://x.com/PabloSabbatella"
+      "sourceUrl": "https://x.com/PabloSabbatella",
+      "keywords": [
+        "audit",
+        "operational security",
+        "training"
+      ]
     }
   },
   {
@@ -2209,7 +2414,11 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes Ethereum client testing infrastructure at ethPandaOps.",
-      "sourceUrl": "https://x.com/parithosh_j"
+      "sourceUrl": "https://x.com/parithosh_j",
+      "keywords": [
+        "client",
+        "testing"
+      ]
     }
   },
   {
@@ -2232,7 +2441,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security audits at Pashov Audit Group.",
-      "sourceUrl": "https://x.com/pashov"
+      "sourceUrl": "https://x.com/pashov",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -2273,7 +2485,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes co-founding Cyfrin.",
-      "sourceUrl": "https://x.com/patrickalphac"
+      "sourceUrl": "https://x.com/patrickalphac",
+      "keywords": []
     }
   },
   {
@@ -2300,7 +2513,10 @@
         "formal-verification"
       ],
       "basis": "Their public profile describes formal methods and developer tooling at Runtime Verification.",
-      "sourceUrl": "https://x.com/RaoulSaffron"
+      "sourceUrl": "https://x.com/RaoulSaffron",
+      "keywords": [
+        "formal methods"
+      ]
     }
   },
   {
@@ -2353,7 +2569,11 @@
         "compilers"
       ],
       "basis": "Their public profile describes formal verification and compilers for Plank.",
-      "sourceUrl": "https://x.com/real_philogy"
+      "sourceUrl": "https://x.com/real_philogy",
+      "keywords": [
+        "formal verification",
+        "compiler"
+      ]
     }
   },
   {
@@ -2380,7 +2600,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes enterprise Ethereum work at the EEA.",
-      "sourceUrl": "https://x.com/redoudoum"
+      "sourceUrl": "https://x.com/redoudoum",
+      "keywords": []
     }
   },
   {
@@ -2403,7 +2624,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security work at Zellic.",
-      "sourceUrl": "https://x.com/ret2jazzy"
+      "sourceUrl": "https://x.com/ret2jazzy",
+      "keywords": []
     }
   },
   {
@@ -2480,7 +2702,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes machine learning and security work, Skylock AI and SEAL.",
-      "sourceUrl": "https://x.com/RMacwha"
+      "sourceUrl": "https://x.com/RMacwha",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -2569,7 +2794,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes blockchain security at ChainSecurity.",
-      "sourceUrl": "https://x.com/simon_perriard"
+      "sourceUrl": "https://x.com/simon_perriard",
+      "keywords": []
     }
   },
   {
@@ -2592,7 +2818,10 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes cryptography at ZKnox.",
-      "sourceUrl": "https://x.com/simonmasson2"
+      "sourceUrl": "https://x.com/simonmasson2",
+      "keywords": [
+        "cryptography"
+      ]
     }
   },
   {
@@ -2616,7 +2845,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes TEE integrations with dstack at Teleport.",
-      "sourceUrl": "https://x.com/socrates1024"
+      "sourceUrl": "https://x.com/socrates1024",
+      "keywords": [
+        "TEE"
+      ]
     }
   },
   {
@@ -2651,7 +2883,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research and smart contract development.",
-      "sourceUrl": "https://x.com/storming0x"
+      "sourceUrl": "https://x.com/storming0x",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -2699,7 +2934,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes on-chain analysis and SEAL 911.",
-      "sourceUrl": "https://x.com/tanuki42_"
+      "sourceUrl": "https://x.com/tanuki42_",
+      "keywords": []
     }
   },
   {
@@ -2722,7 +2958,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security work at Yearn and Sherlock.",
-      "sourceUrl": "https://x.com/tapired"
+      "sourceUrl": "https://x.com/tapired",
+      "keywords": []
     }
   },
   {
@@ -2746,7 +2983,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes testing techniques and blockchain engineering at Trail of Bits.",
-      "sourceUrl": "https://x.com/thebensams"
+      "sourceUrl": "https://x.com/thebensams",
+      "keywords": [
+        "cryptography",
+        "testing"
+      ]
     }
   },
   {
@@ -2770,7 +3011,11 @@
         "opsec"
       ],
       "basis": "Their public profile describes smart contract security and training at Zealynx.",
-      "sourceUrl": "https://x.com/TheBlockChainer"
+      "sourceUrl": "https://x.com/TheBlockChainer",
+      "keywords": [
+        "audit",
+        "training"
+      ]
     }
   },
   {
@@ -2809,7 +3054,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes protocol security research at the Ethereum Foundation.",
-      "sourceUrl": "https://x.com/Toki_Ell"
+      "sourceUrl": "https://x.com/Toki_Ell",
+      "keywords": []
     }
   },
   {
@@ -2832,7 +3078,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes independent audits and design reviews.",
-      "sourceUrl": "https://x.com/tomer_ganor"
+      "sourceUrl": "https://x.com/tomer_ganor",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -2860,7 +3109,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security leadership at Certora.",
-      "sourceUrl": "https://x.com/tpiliposian"
+      "sourceUrl": "https://x.com/tpiliposian",
+      "keywords": []
     }
   },
   {
@@ -2888,7 +3138,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes security work at ChainSecurity.",
-      "sourceUrl": "https://x.com/trooocher"
+      "sourceUrl": "https://x.com/trooocher",
+      "keywords": []
     }
   },
   {
@@ -2911,7 +3162,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes co-founding Gnosis.",
-      "sourceUrl": "https://x.com/tw_tter"
+      "sourceUrl": "https://x.com/tw_tter",
+      "keywords": []
     }
   },
   {
@@ -2938,7 +3190,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes audits at SlowMist.",
-      "sourceUrl": "https://x.com/TycheKong"
+      "sourceUrl": "https://x.com/TycheKong",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -2961,7 +3216,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at CertiK and the Arbitrum Security Council.",
-      "sourceUrl": "https://x.com/unsafe_call"
+      "sourceUrl": "https://x.com/unsafe_call",
+      "keywords": []
     }
   },
   {
@@ -2996,7 +3252,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Cantina.",
-      "sourceUrl": "https://x.com/vali_dyor"
+      "sourceUrl": "https://x.com/vali_dyor",
+      "keywords": []
     }
   },
   {
@@ -3024,7 +3281,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes research at Consensys Diligence.",
-      "sourceUrl": "https://x.com/vwuestholz"
+      "sourceUrl": "https://x.com/vwuestholz",
+      "keywords": []
     }
   },
   {
@@ -3047,7 +3305,10 @@
         "defi"
       ],
       "basis": "Their public profile describes Ethereum data tools and DeFi systems at Yearn.",
-      "sourceUrl": "https://x.com/wavey0x"
+      "sourceUrl": "https://x.com/wavey0x",
+      "keywords": [
+        "DeFi"
+      ]
     }
   },
   {
@@ -3088,7 +3349,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes security education videos.",
-      "sourceUrl": "https://x.com/wiimee"
+      "sourceUrl": "https://x.com/wiimee",
+      "keywords": [
+        "education"
+      ]
     }
   },
   {
@@ -3115,7 +3379,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes AI-assisted blockchain security research at CertiK.",
-      "sourceUrl": "https://x.com/xy9301"
+      "sourceUrl": "https://x.com/xy9301",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -3138,7 +3405,11 @@
         "detection-response"
       ],
       "basis": "Their public profile describes on-chain investigations.",
-      "sourceUrl": "https://x.com/zachxbt"
+      "sourceUrl": "https://x.com/zachxbt",
+      "keywords": [
+        "scam",
+        "investigation"
+      ]
     }
   },
   {
@@ -3161,7 +3432,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Spearbit and Cantina.",
-      "sourceUrl": "https://x.com/zigtur"
+      "sourceUrl": "https://x.com/zigtur",
+      "keywords": []
     }
   },
   {
@@ -3184,7 +3456,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes chain investigation.",
-      "sourceUrl": "https://x.com/ZoomerAnon"
+      "sourceUrl": "https://x.com/ZoomerAnon",
+      "keywords": [
+        "investigation"
+      ]
     }
   },
   {
@@ -3211,7 +3486,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes co-founding ENS and work on interfaces.",
-      "sourceUrl": "https://x.com/avsa"
+      "sourceUrl": "https://x.com/avsa",
+      "keywords": []
     }
   },
   {
@@ -3252,7 +3528,8 @@
         "opsec"
       ],
       "basis": "Their public profile describes security work at Privy and the SEAL technical council.",
-      "sourceUrl": "https://x.com/AndrewMohawk"
+      "sourceUrl": "https://x.com/AndrewMohawk",
+      "keywords": []
     }
   },
   {
@@ -3296,7 +3573,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes co-founding Decurity.",
-      "sourceUrl": "https://x.com/theRaz0r"
+      "sourceUrl": "https://x.com/theRaz0r",
+      "keywords": []
     }
   },
   {
@@ -3332,7 +3610,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes work at Gnosis Guild.",
-      "sourceUrl": "https://x.com/auryn_macmillan"
+      "sourceUrl": "https://x.com/auryn_macmillan",
+      "keywords": []
     }
   },
   {
@@ -3352,7 +3631,11 @@
         "detection-response"
       ],
       "basis": "Their public profile describes bug bounty research and agents that find blockchain bugs.",
-      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/bartosz-barwikowski.json"
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/bartosz-barwikowski.json",
+      "keywords": [
+        "bug bounty",
+        "agent"
+      ]
     }
   },
   {
@@ -3387,7 +3670,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Zellic.",
-      "sourceUrl": "https://x.com/gf_256"
+      "sourceUrl": "https://x.com/gf_256",
+      "keywords": []
     }
   },
   {
@@ -3419,7 +3703,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes defensive security work.",
-      "sourceUrl": "https://x.com/DanielVF"
+      "sourceUrl": "https://x.com/DanielVF",
+      "keywords": []
     }
   },
   {
@@ -3466,7 +3751,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes software security.",
-      "sourceUrl": "https://x.com/lethalspoons"
+      "sourceUrl": "https://x.com/lethalspoons",
+      "keywords": []
     }
   },
   {
@@ -3489,7 +3775,10 @@
         "compilers"
       ],
       "basis": "Their public profile describes Solidity work at Argot.",
-      "sourceUrl": "https://x.com/dxo1312"
+      "sourceUrl": "https://x.com/dxo1312",
+      "keywords": [
+        "Solidity"
+      ]
     }
   },
   {
@@ -3517,7 +3806,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes leading Hacken Group.",
-      "sourceUrl": "https://x.com/Buda_kyiv"
+      "sourceUrl": "https://x.com/Buda_kyiv",
+      "keywords": []
     }
   },
   {
@@ -3541,7 +3831,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes research at Blockaid.",
-      "sourceUrl": "https://x.com/eladernst"
+      "sourceUrl": "https://x.com/eladernst",
+      "keywords": []
     }
   },
   {
@@ -3618,7 +3909,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security work at Rebellion.",
-      "sourceUrl": "https://x.com/GNSPS"
+      "sourceUrl": "https://x.com/GNSPS",
+      "keywords": []
     }
   },
   {
@@ -3635,7 +3927,33 @@
         "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/griff-green.json"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "keep-eth-infraops-open-secure-resilient-validator-operation",
+        "work": "DAppNode",
+        "workUrl": "https://dappnode.com",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/griff-green.json",
+        "proposalAnchor": "secure and resilient Ethereum node operations",
+        "reason": "His Devcon speaker record says he co-founded DAppNode, which packages software for running Ethereum nodes. ValOS covers node operations security."
+      },
+      {
+        "slug": "an-open-bug-bounty-program-for-all-of-ethereum-white-hat-res",
+        "work": "White hat rescue work",
+        "workUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/griff-green.json",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/griff-green.json",
+        "proposalAnchor": "white hats rescuing money",
+        "reason": "His Devcon speaker record describes support for white hat actions. This RFP funds a service for white hat rescued funds."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "detection-response",
+        "infrastructure"
+      ],
+      "basis": "Their public profile describes leading TheDAO Security Fund, co-founding Giveth and DAppNode, and security council work.",
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/griff-green.json",
+      "keywords": []
+    }
   },
   {
     "holder": "name:gustavo grieco",
@@ -3740,7 +4058,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes research at Wintermute and Paradigm.",
-      "sourceUrl": "https://x.com/FrankResearcher"
+      "sourceUrl": "https://x.com/FrankResearcher",
+      "keywords": []
     }
   },
   {
@@ -3825,7 +4144,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes building IntentGuard.",
-      "sourceUrl": "https://x.com/theFrBrGuy"
+      "sourceUrl": "https://x.com/theFrBrGuy",
+      "keywords": []
     }
   },
   {
@@ -3878,7 +4198,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes bug bounty hunting.",
-      "sourceUrl": "https://x.com/JoranHonig"
+      "sourceUrl": "https://x.com/JoranHonig",
+      "keywords": [
+        "bug bounty"
+      ]
     }
   },
   {
@@ -3925,7 +4248,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes program analysis and Aave security.",
-      "sourceUrl": "https://x.com/montyly"
+      "sourceUrl": "https://x.com/montyly",
+      "keywords": []
     }
   },
   {
@@ -3948,7 +4272,10 @@
         "defi"
       ],
       "basis": "Their public profile describes building a parametric insurance product.",
-      "sourceUrl": "https://x.com/elemoghenekaro"
+      "sourceUrl": "https://x.com/elemoghenekaro",
+      "keywords": [
+        "insurance"
+      ]
     }
   },
   {
@@ -3971,7 +4298,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes founding engineering at Optimism.",
-      "sourceUrl": "https://x.com/kelvinfichter"
+      "sourceUrl": "https://x.com/kelvinfichter",
+      "keywords": []
     }
   },
   {
@@ -4036,7 +4364,12 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes running a staking service and maintaining the Vero validator client.",
-      "sourceUrl": "https://x.com/serenita_luca"
+      "sourceUrl": "https://x.com/serenita_luca",
+      "keywords": [
+        "client",
+        "validator",
+        "staking"
+      ]
     }
   },
   {
@@ -4088,7 +4421,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security work at Consensys Diligence.",
-      "sourceUrl": "https://x.com/nicht_tintin"
+      "sourceUrl": "https://x.com/nicht_tintin",
+      "keywords": [
+        "agent"
+      ]
     }
   },
   {
@@ -4133,7 +4469,11 @@
         "formal-verification"
       ],
       "basis": "Their public profile describes symbolic execution and SAT solving.",
-      "sourceUrl": "https://x.com/SoosMate"
+      "sourceUrl": "https://x.com/SoosMate",
+      "keywords": [
+        "symbolic execution",
+        "investigation"
+      ]
     }
   },
   {
@@ -4189,7 +4529,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes work at ChainSecurity.",
-      "sourceUrl": "https://x.com/MatthiasEgli"
+      "sourceUrl": "https://x.com/MatthiasEgli",
+      "keywords": []
     }
   },
   {
@@ -4212,7 +4553,8 @@
         "opsec"
       ],
       "basis": "Their public profile describes security work at The Red Guild and SEAL.",
-      "sourceUrl": "https://x.com/mattaereal"
+      "sourceUrl": "https://x.com/mattaereal",
+      "keywords": []
     }
   },
   {
@@ -4239,7 +4581,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes smart contract lead at Chronicle.",
-      "sourceUrl": "https://x.com/merkleplant_eth"
+      "sourceUrl": "https://x.com/merkleplant_eth",
+      "keywords": [
+        "cryptography"
+      ]
     }
   },
   {
@@ -4300,7 +4645,12 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes AI exploit engines and formal verification at Olympix.",
-      "sourceUrl": "https://x.com/nacho__freire"
+      "sourceUrl": "https://x.com/nacho__freire",
+      "keywords": [
+        "formal verification",
+        "exploit",
+        "AI"
+      ]
     }
   },
   {
@@ -4418,7 +4768,10 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes leading DAppNode.",
-      "sourceUrl": "https://x.com/Pol_Lanski"
+      "sourceUrl": "https://x.com/Pol_Lanski",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -4441,7 +4794,8 @@
         "research-education"
       ],
       "basis": "Their public profile describes coordinating Ethereum improvement proposals at ECH Institute.",
-      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/pooja-ranjan.json"
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/pooja-ranjan.json",
+      "keywords": []
     }
   },
   {
@@ -4472,7 +4826,8 @@
         "wallets-signing"
       ],
       "basis": "Their public profile describes founding ZKnox.",
-      "sourceUrl": "https://x.com/RenaudDUBOIS10"
+      "sourceUrl": "https://x.com/RenaudDUBOIS10",
+      "keywords": []
     }
   },
   {
@@ -4495,7 +4850,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes Web3 security.",
-      "sourceUrl": "https://x.com/Quantstamp"
+      "sourceUrl": "https://x.com/Quantstamp",
+      "keywords": []
     }
   },
   {
@@ -4508,7 +4864,18 @@
         "url": "https://github.com/0xriptide"
       }
     ],
-    "matches": []
+    "matches": [],
+    "topics": {
+      "categories": [
+        "defi",
+        "audits-analysis"
+      ],
+      "basis": "Their public profile describes tools for extracting verified contract source code and a DeFi arbitrage bot.",
+      "sourceUrl": "https://github.com/0xriptide",
+      "keywords": [
+        "DeFi"
+      ]
+    }
   },
   {
     "holder": "notdeghost",
@@ -4568,7 +4935,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes founding Revoke.cash.",
-      "sourceUrl": "https://x.com/RoscoKalis"
+      "sourceUrl": "https://x.com/RoscoKalis",
+      "keywords": [
+        "scam"
+      ]
     }
   },
   {
@@ -4624,7 +4994,8 @@
         "detection-response"
       ],
       "basis": "Their public profile describes co-founding Bitfinding.",
-      "sourceUrl": "https://x.com/snfernandez"
+      "sourceUrl": "https://x.com/snfernandez",
+      "keywords": []
     }
   },
   {
@@ -4651,7 +5022,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes smart contract auditing and security research.",
-      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/shayan-eskandari.json"
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/shayan-eskandari.json",
+      "keywords": [
+        "audit"
+      ]
     }
   },
   {
@@ -4674,7 +5048,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes Ethereum protocol research.",
-      "sourceUrl": "https://x.com/soispoke"
+      "sourceUrl": "https://x.com/soispoke",
+      "keywords": []
     }
   },
   {
@@ -4706,7 +5081,10 @@
         "research-education"
       ],
       "basis": "Their public profile describes security at zkSecurity and academic research.",
-      "sourceUrl": "https://x.com/schaliasosvons"
+      "sourceUrl": "https://x.com/schaliasosvons",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -4733,7 +5111,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes co-founding Halborn.",
-      "sourceUrl": "https://x.com/HalbornSteve"
+      "sourceUrl": "https://x.com/HalbornSteve",
+      "keywords": []
     }
   },
   {
@@ -4757,7 +5136,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes colibri stateless at corpus.core.",
-      "sourceUrl": "https://x.com/steffenkux"
+      "sourceUrl": "https://x.com/steffenkux",
+      "keywords": []
     }
   },
   {
@@ -4811,20 +5191,43 @@
         "detection-response"
       ],
       "basis": "Their public profile describes the DeFiHackLabs community and SEAL 911.",
-      "sourceUrl": "https://x.com/1nf0s3cpt"
+      "sourceUrl": "https://x.com/1nf0s3cpt",
+      "keywords": []
     }
   },
   {
     "holder": "tayvano_",
     "checkedOn": "2026-11-29",
-    "status": "identity_unconfirmed",
+    "status": "sources_checked",
     "sources": [
       {
         "label": "Badge membership record",
         "url": "https://x.com/thedaofund/status/2034710924326502569"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/taylor-monahan.json"
       }
     ],
-    "matches": []
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "MetaMask",
+        "workUrl": "https://github.com/MetaMask/eth-phishing-detect",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/taylor-monahan.json",
+        "proposalAnchor": "Its integration with MetaMask's eth-phishing-detect",
+        "reason": "Her Devcon speaker record says she builds MetaMask. SEAL Intel names its integration with MetaMask's eth-phishing-detect blocklist."
+      }
+    ],
+    "topics": {
+      "categories": [
+        "wallets-signing",
+        "detection-response"
+      ],
+      "basis": "Their public profile describes building MetaMask.",
+      "sourceUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/taylor-monahan.json",
+      "keywords": []
+    }
   },
   {
     "holder": "terencechain",
@@ -4855,7 +5258,8 @@
         "infrastructure"
       ],
       "basis": "Their public profile describes Ethereum protocol development.",
-      "sourceUrl": "https://x.com/terencechain"
+      "sourceUrl": "https://x.com/terencechain",
+      "keywords": []
     }
   },
   {
@@ -4883,7 +5287,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes co-founding The Red Guild.",
-      "sourceUrl": "https://x.com/tinchoabbate"
+      "sourceUrl": "https://x.com/tinchoabbate",
+      "keywords": [
+        "AI"
+      ]
     }
   },
   {
@@ -4906,7 +5313,11 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes audits and bug bounties.",
-      "sourceUrl": "https://x.com/TrustSecAudits"
+      "sourceUrl": "https://x.com/TrustSecAudits",
+      "keywords": [
+        "audit",
+        "bug bounty"
+      ]
     }
   },
   {
@@ -4929,7 +5340,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes building ChainPatrol.",
-      "sourceUrl": "https://x.com/umariomaker"
+      "sourceUrl": "https://x.com/umariomaker",
+      "keywords": [
+        "compiler"
+      ]
     }
   },
   {
@@ -4952,7 +5366,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes work at Hexens.",
-      "sourceUrl": "https://x.com/kemmio"
+      "sourceUrl": "https://x.com/kemmio",
+      "keywords": []
     }
   },
   {
@@ -4995,7 +5410,10 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes work at Enigma Dark.",
-      "sourceUrl": "https://x.com/vnmrtz"
+      "sourceUrl": "https://x.com/vnmrtz",
+      "keywords": [
+        "DeFi"
+      ]
     }
   },
   {
@@ -5018,7 +5436,10 @@
         "detection-response"
       ],
       "basis": "Their public profile describes Web3 security and threat intelligence.",
-      "sourceUrl": "https://x.com/x86NOP"
+      "sourceUrl": "https://x.com/x86NOP",
+      "keywords": [
+        "threat intelligence"
+      ]
     }
   },
   {
@@ -5041,7 +5462,8 @@
         "audits-analysis"
       ],
       "basis": "Their public profile describes security research at Blackthorn and Sherlock.",
-      "sourceUrl": "https://x.com/xiaoming90"
+      "sourceUrl": "https://x.com/xiaoming90",
+      "keywords": []
     }
   },
   {

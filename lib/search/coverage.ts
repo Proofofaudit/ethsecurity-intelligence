@@ -5,6 +5,7 @@
  */
 import type { BadgeHolder } from "./badge-holders";
 import { connectionsFor, DOCUMENTED_GROUPS, type SearchIndex } from "./connections";
+import { topicSuggestions, type SuggestionInitiative } from "./suggestions";
 import { publicWorkKey, reviewDepth, type PublicWorkMatch, type PublicWorkReview } from "./public-work";
 
 export interface DirectoryCoverage {
@@ -16,6 +17,8 @@ export interface DirectoryCoverage {
   withDocumented: number;
   withPublicWork: number;
   withTopics: number;
+  /** Listings with at least one named initiative: connection, public-work match or topic suggestion. */
+  withSpecificInitiatives: number;
   /** Listings with a documented connection or a public-work match. */
   withAnyMatch: number;
   /** Listings with no connection, no match and no topic. */
@@ -27,8 +30,9 @@ export function directoryCoverage(
   index: SearchIndex,
   workMatches: Readonly<Record<string, PublicWorkMatch[]>>,
   reviews: Readonly<Record<string, PublicWorkReview>>,
+  proposals: readonly SuggestionInitiative[] = [],
 ): DirectoryCoverage {
-  let researched = 0, lookupOnly = 0, withDocumented = 0, withPublicWork = 0, withTopics = 0, withAnyMatch = 0, withNothing = 0;
+  let withSpecificInitiatives = 0, researched = 0, lookupOnly = 0, withDocumented = 0, withPublicWork = 0, withTopics = 0, withAnyMatch = 0, withNothing = 0;
   for (const holder of holders) {
     const key = publicWorkKey(holder);
     const review = Object.hasOwn(reviews, key) ? reviews[key] : undefined;
@@ -43,7 +47,8 @@ export function directoryCoverage(
     if (work) withPublicWork++;
     if (topics) withTopics++;
     if (documented || work) withAnyMatch++;
+    if (documented || work || topicSuggestions(review, proposals).length > 0) withSpecificInitiatives++;
     if (!documented && !work && !topics) withNothing++;
   }
-  return { listings: holders.length, researched, lookupOnly, withDocumented, withPublicWork, withTopics, withAnyMatch, withNothing };
+  return { listings: holders.length, withSpecificInitiatives, researched, lookupOnly, withDocumented, withPublicWork, withTopics, withAnyMatch, withNothing };
 }

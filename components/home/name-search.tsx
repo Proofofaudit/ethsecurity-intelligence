@@ -8,6 +8,7 @@ import { publicWorkKey, type PublicWorkMatch, type PublicWorkReview } from "@/li
 import { formatDate } from "@/components/ui/money";
 import { InitiativeCard } from "@/components/ui/initiative-card";
 import { canShowDirectly, matchHolders, MIN_QUERY_LENGTH, type BadgeHolder } from "@/lib/search/badge-holders";
+import { topicSuggestions, type SuggestionInitiative, type TopicSuggestion } from "@/lib/search/suggestions";
 import { connectionsFor, DOCUMENTED_GROUPS, passageUrl, type ConnectionGroup, type SearchIndex } from "@/lib/search/connections";
 
 export const NOT_LOADED_TEXT = "Name search is not loaded yet";
@@ -25,13 +26,14 @@ export interface TopicEntry {
  * page, the query lives only in React state and is never put in a URL, a request, storage or a log.
  * There is deliberately no form element, so pressing Enter cannot submit the query anywhere.
  */
-export function NameSearch({ holders, index, total, workMatches, workReviews, topics }: {
+export function NameSearch({ holders, index, total, workMatches, workReviews, topics, proposals }: {
   holders: BadgeHolder[] | null;
   index: SearchIndex;
   total: number;
   workMatches: Readonly<Record<string, PublicWorkMatch[]>>;
   workReviews: Readonly<Record<string, PublicWorkReview>>;
   topics: TopicEntry[];
+  proposals: SuggestionInitiative[];
 }) {
   const id = useId();
   const [query, setQuery] = useState("");
@@ -46,6 +48,8 @@ export function NameSearch({ holders, index, total, workMatches, workReviews, to
   const review = chosenKey && Object.hasOwn(workReviews, chosenKey) ? workReviews[chosenKey] : undefined;
   const documented = groups.filter((g) => DOCUMENTED_GROUPS.includes(g.key));
   const sameCategory = groups.find((g) => g.key === "area");
+  const workSlugs = new Set(relatedWork.map((m) => m.slug));
+  const suggestions = useMemo(() => topicSuggestions(review, proposals).filter((s) => !workSlugs.has(s.slug)), [review, proposals, relatedWork]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div data-name-search className="space-y-5">
@@ -151,9 +155,10 @@ export function NameSearch({ holders, index, total, workMatches, workReviews, to
               {relatedWork.length > 0 ? <RelatedPublicWork matches={relatedWork} checkedOn={review?.checkedOn} /> : <NoWorkMatch review={review} />}
             </ResultSection>
 
-            {review?.topics && <ProfileTopics topics={review.topics} entries={topics} />}
+            {review?.topics && suggestions.length > 0 && <TopicSuggestions topics={review.topics} items={suggestions} />}
+            {review?.topics && suggestions.length === 0 && <ProfileTopics topics={review.topics} entries={topics} />}
 
-            {relatedWork.length === 0 && documented.length === 0 && <BrowseByTopic topics={topics} total={total} />}
+            {relatedWork.length === 0 && documented.length === 0 && suggestions.length === 0 && <BrowseByTopic topics={topics} total={total} />}
           </div>
         )}
       </div>
@@ -265,6 +270,32 @@ function SourceLinks({ work, identity, proposal, checkedOn }: { work: { label: s
       <li className="min-w-0"><ExternalLink href={proposal}>Proposal passage</ExternalLink></li>
       {checkedOn && <li className="text-ink-3">Checked <time dateTime={checkedOn}>{formatDate(checkedOn)}</time></li>}
     </ul>
+  );
+}
+
+function TopicSuggestions({ topics, items }: { topics: NonNullable<PublicWorkReview["topics"]>; items: TopicSuggestion[] }) {
+  return (
+    <section aria-labelledby="topic-suggestions-h" data-result-section="topics" className="rounded-md border border-rule bg-paper-2 px-4 py-4 sm:px-5">
+      <h3 id="topic-suggestions-h" className="text-base font-semibold text-ink">
+        Initiatives on the topics of their public work <span className="num font-normal text-ink-3">{items.length}</span>
+      </h3>
+      <p className="mt-1 max-w-[75ch] text-sm text-ink-2">
+        {topics.basis} Each initiative below is in a related official category and its official text uses a term from that work. A shared topic is a starting point, not a connection.{" "}
+        <ExternalLink href={topics.sourceUrl}>Profile source</ExternalLink>
+      </p>
+      <ul className="mt-3 divide-y divide-rule border-t border-rule" data-topic-suggestions>
+        {items.map((s) => (
+          <li key={s.slug} className="py-3 text-sm" data-topic-suggestion={s.slug}>
+            <Link href={`/initiatives/${s.slug}`} prefetch={false} className="link font-semibold break-words">{s.title}</Link>
+            <p className="mt-1 text-ink-2">
+              <span className="font-medium text-ink">Why it is listed:</span>{" "}
+              {s.basis === "profile" ? <>their public profile mentions &ldquo;{s.term}&rdquo;, and the official {s.field} uses it. Category: {s.category}.</> : <>it is in {s.category}, and the official {s.field} uses &ldquo;{s.term}&rdquo;, a keyword the Methodology page lists for that category.</>}
+            </p>
+            <OfficialQuote kind="applicant" source={passageUrl(s.url, s.excerpt.replace(/^…|…$/g, ""))} sourceName="the proposal" className="mt-1.5">{s.excerpt}</OfficialQuote>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
