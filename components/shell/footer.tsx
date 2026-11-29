@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "@/components/ui/icons";
 import { formatDateTime } from "@/components/ui/money";
 
-import { BANNER_HREF, BANNER_TEXT, COI_SHORT, FEEDBACK_HREF, REPO_URL } from "@/lib/disclosure";
+import { BANNER_HREF, BANNER_TEXT, COI_INITIATIVE_HREF, COI_SHORT, FEEDBACK_HREF, REPO_URL } from "@/lib/disclosure";
 
 export { COI_SHORT, REPO_URL };
 
@@ -12,18 +12,23 @@ export { COI_SHORT, REPO_URL };
  * instead of truncating on narrow screens. The text is inline, so it reads the same even if
  * the About page cannot be loaded.
  */
+const pill = "inline-flex min-h-8 items-center gap-1 whitespace-nowrap rounded-sm border border-white/60 px-2.5 text-xs font-semibold hover:bg-white hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
+
 export function CoiStrip({ href = BANNER_HREF }: { href?: string }) {
   return (
-    <div className="relative z-[45] border-b border-accent/30 bg-accent-wash" role="region" aria-label="Conflict-of-interest disclosure" data-coi-banner="">
-      <p className="mx-auto flex max-w-[1320px] flex-wrap items-baseline gap-x-4 gap-y-1 px-5 py-2 text-xs break-words text-ink md:px-8">
-        <span>{BANNER_TEXT}</span>
-        <a href={FEEDBACK_HREF} target="_blank" rel="noopener noreferrer" className="link font-medium whitespace-nowrap">
-          Give feedback <ArrowUpRight />
-          <span className="sr-only"> (opens in a new tab)</span>
-        </a>
-        <Link href={href} className="link whitespace-nowrap">
-          Read the disclosure
-        </Link>
+    <div className="relative z-[45] bg-accent text-accent-ink" role="region" aria-label="Conflict-of-interest disclosure" data-coi-banner="">
+      <p className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-5 gap-y-2 px-5 py-2.5 text-sm break-words md:px-8">
+        <span className="mr-auto">{BANNER_TEXT}</span>
+        <span className="flex flex-wrap items-center gap-2">
+          <Link href={COI_INITIATIVE_HREF} className={pill}>Our initiative</Link>
+          <a href={FEEDBACK_HREF} target="_blank" rel="noopener noreferrer" className={pill}>
+            Give feedback <ArrowUpRight />
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          <Link href={href} className="whitespace-nowrap px-1 text-xs underline underline-offset-2 opacity-90 hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+            Read the disclosure
+          </Link>
+        </span>
       </p>
     </div>
   );
