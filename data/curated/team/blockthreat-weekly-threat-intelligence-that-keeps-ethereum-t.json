@@ -1,0 +1,138 @@
+{
+  "members": [
+    {
+      "name": "Peter Kacherginsky",
+      "role": "Editor of BlockThreat; author listed on the BlockThreat About page",
+      "pseudonymous": false,
+      "handles": [
+        {
+          "platform": "X",
+          "handle": "iphelix",
+          "url": "https://x.com/iphelix",
+          "publishedBy": "website"
+        }
+      ],
+      "pastWork": [
+        {
+          "label": "Speaker, 'The State of DeFi Security - 2026', DeFi Security Summit 2026",
+          "kind": "talk",
+          "url": "https://defisecuritysummit.org/2026/agenda",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "sourceUrl": "https://blockthreat.com/about/",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "organization": {
+    "name": "BlockThreat",
+    "summary": "Independent weekly blockchain security briefing. Its About page states it is researched and written by one practitioner, with 13,000+ subscribers and weekly coverage since 2019 (self-published figures).",
+    "website": "https://blockthreat.com",
+    "previousFunding": [
+      {
+        "label": "TheDAO Security Fund Round 1 record: BlockThreat",
+        "url": "https://thedao.fund/transparency/blockthreat"
+      }
+    ],
+    "otherProducts": [],
+    "sources": [
+      {
+        "label": "BlockThreat About page",
+        "url": "https://blockthreat.com/about/"
+      },
+      {
+        "label": "BlockThreat archive",
+        "url": "https://blockthreat.com/archive/"
+      }
+    ],
+    "checkedOn": "2026-11-28"
+  },
+  "delivery": [],
+  "claims": [
+    {
+      "claim": "BlockThreat has published weekly editions without a gap since 2019.",
+      "status": "Not verified",
+      "sources": [
+        {
+          "label": "BlockThreat About page",
+          "url": "https://blockthreat.com/about/"
+        },
+        {
+          "label": "BlockThreat archive",
+          "url": "https://blockthreat.com/archive/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The About page states seven years of uninterrupted weekly coverage. The 2026 archive lists editions through Week 47 of 2026. Earlier years were not enumerated."
+    },
+    {
+      "claim": "13,000+ subscribers at 1,900+ organizations.",
+      "status": "Not verified",
+      "sources": [
+        {
+          "label": "BlockThreat About page",
+          "url": "https://blockthreat.com/about/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "Not verified: user, request and subscriber counts come from the applicant's own pages; no independent public source was found. The About page repeats 13,000+; the 1,900+ organizations figure was not found there."
+    },
+    {
+      "claim": "Peter Kacherginsky spoke at DeFi Security Summit 2026 on 'The State of DeFi Security - 2026'.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "DeFi Security Summit session transcript",
+          "url": "https://defisecuritysummit.org/2026/transcripts/_l0JuHU2roQ/"
+        },
+        {
+          "label": "DeFi Security Summit recording",
+          "url": "https://defisecuritysummit.org/2026/videos?watch=_l0JuHU2roQ"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The conference organizer publishes the session transcript and recording under Peter Kacherginsky’s name."
+    },
+    {
+      "claim": "The editor has 20+ years in security and founded Coinbase's blockchain security team.",
+      "status": "Not verified",
+      "sources": [
+        {
+          "label": "BlockThreat About page",
+          "url": "https://blockthreat.com/about/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The About page states 20+ years of experience. The Coinbase claim was not found on a public page checked."
+    },
+    {
+      "claim": "TheDAO lists BlockThreat in Round 1, and the Ethereum Foundation’s ETH Rangers recap names Peter Kacherginsky and points to BlockThreat as an output.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "TheDAO transparency",
+          "url": "https://thedao.fund/transparency"
+        },
+        {
+          "label": "Ethereum Foundation ETH Rangers recap",
+          "url": "https://blog.ethereum.org/2026/04/16/eth-rangers-recap"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The Round 1 record matches by project name and site. The Foundation’s recap establishes the program connection; a direct grant from the Foundation to BlockThreat was not established."
+    }
+  ],
+  "passes": {
+    "team": true,
+    "delivery": true,
+    "claims": true
+  },
+  "notFound": [
+    "Ethereum Foundation sponsorship of BlockThreat: Not found in public sources",
+    "Coinbase blockchain security team founding: Not found in public sources",
+    "Advertisers named in the proposal: independent confirmation Not found in public sources",
+    "Delivery against Round 1: deliverables per the Round 1 record Not found in public sources. The Round 1 record links a progress update on X that could not be read."
+  ],
+  "researcher": "agent",
+  "checkedOn": "2026-11-28"
+}

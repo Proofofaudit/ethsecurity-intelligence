@@ -1,0 +1,286 @@
+{
+  "members": [
+    {
+      "name": "Nicholas D'Andrea",
+      "role": "Developer of the ethdebug format at Argot Collective and named milestone reviewer for ethdebug (per the proposal)",
+      "pseudonymous": false,
+      "handles": [],
+      "pastWork": [
+        {
+          "label": "The proposal names him as developer of the ethdebug format at Argot Collective",
+          "kind": "project",
+          "url": "https://github.com/ethdebug/format",
+          "checkedOn": "2026-11-28"
+        },
+        {
+          "label": "ethdebug format specification and reference compiler repositories under the ethdebug GitHub organization",
+          "kind": "project",
+          "url": "https://ethdebug.github.io/format/",
+          "checkedOn": "2026-11-28"
+        }
+      ],
+      "sourceUrl": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2",
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "name": "Nikola Matic",
+      "role": "Named milestone reviewer for Solidity (proposal reviewer field)",
+      "pseudonymous": false,
+      "handles": [],
+      "pastWork": [],
+      "sourceUrl": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2",
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "organization": {
+    "name": "Walnut (implementation), with Argot Collective (backer and format steward)",
+    "summary": "Walnut builds developer tooling including debuggers and implements ethdebug in solc under this grant. Its site says it partners with Argot Collective and the Ethereum Foundation on this work. Argot is a non-profit that maintains solc and Fe and stewards the ethdebug format, and the proposal says it committed up to 151,000 USD of the 279,000 USD budget.",
+    "website": "https://walnut.dev/",
+    "founded": "Walnut founding date not found",
+    "previousFunding": [
+      {
+        "label": "Argot Collective funding of the first three milestones, as stated in the proposal (no Argot report found)",
+        "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+      },
+      {
+        "label": "Ethereum Foundation described as trusting Walnut with core infrastructure, per Walnut's homepage",
+        "url": "https://walnut.dev/"
+      }
+    ],
+    "otherProducts": [
+      {
+        "label": "soldb, CLI debugger for Solidity and EVM (GPL-3.0)",
+        "url": "https://github.com/walnuthq/soldb"
+      },
+      {
+        "label": "Walnut Debugger for EVM and Starknet",
+        "url": "https://docs.walnut.dev"
+      },
+      {
+        "label": "Super Scan, open-source Superchain block explorer",
+        "url": "https://github.com/walnuthq/super-scan"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Walnut website",
+        "url": "https://walnut.dev/"
+      },
+      {
+        "label": "Walnut announcement of the Argot partnership",
+        "url": "https://walnut.dev/blog/argot-announcement"
+      },
+      {
+        "label": "ethdebug format site",
+        "url": "https://ethdebug.github.io/format/"
+      },
+      {
+        "label": "GitHub organization ethdebug",
+        "url": "https://github.com/ethdebug"
+      },
+      {
+        "label": "GitHub organization argotorg",
+        "url": "https://github.com/argotorg"
+      }
+    ],
+    "checkedOn": "2026-11-28"
+  },
+  "delivery": [
+    {
+      "grant": "Argot-funded milestone 1: testing and validation infrastructure (13,000 USD)",
+      "funder": "Argot Collective",
+      "promised": "Improve current testing infrastructure. Public pull request #16727 from the Walnut fork merged on May 28, 2026. The artifact was found. Acceptance of the complete milestone was not independently established.",
+      "status": "No public evidence",
+      "sources": [
+        {
+          "label": "Solidity pull request #16727",
+          "url": "https://github.com/argotorg/solidity/pull/16727"
+        },
+        {
+          "label": "GitHub merge metadata for #16727",
+          "url": "https://api.github.com/repos/argotorg/solidity/pulls/16727"
+        }
+      ],
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "grant": "Argot-funded milestone 2: internal debug data specification (19,000 USD)",
+      "funder": "Argot Collective",
+      "promised": "Add internal debug-info specification. Public pull request #16780 from the Walnut fork merged on August 19, 2026. The artifact was found. Acceptance of the complete milestone was not independently established.",
+      "status": "No public evidence",
+      "sources": [
+        {
+          "label": "Solidity pull request #16780",
+          "url": "https://github.com/argotorg/solidity/pull/16780"
+        },
+        {
+          "label": "GitHub merge metadata for #16780",
+          "url": "https://api.github.com/repos/argotorg/solidity/pulls/16780"
+        }
+      ],
+      "checkedOn": "2026-11-28"
+    },
+    {
+      "grant": "Argot-funded milestone 3: Yul serialization (33,000 USD, due 2026-10)",
+      "funder": "Argot Collective",
+      "promised": "Yul pipeline work is visible in two open pull requests from the Walnut fork. The public records do not show completed review or grant acceptance.",
+      "status": "No public evidence",
+      "sources": [
+        {
+          "label": "solidity pull request 17270, open",
+          "url": "https://github.com/argotorg/solidity/pull/17270"
+        },
+        {
+          "label": "solidity pull request 17271, open",
+          "url": "https://github.com/argotorg/solidity/pull/17271"
+        },
+        {
+          "label": "Proposal",
+          "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+        },
+        {
+          "label": "Solidity pull request 17270 metadata",
+          "url": "https://api.github.com/repos/argotorg/solidity/pulls/17270"
+        },
+        {
+          "label": "Solidity pull request 17271 metadata",
+          "url": "https://api.github.com/repos/argotorg/solidity/pulls/17271"
+        }
+      ],
+      "checkedOn": "2026-11-28"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Solidity pull request #16727 from the Walnut fork was merged on May 28, 2026. It covers improve current testing infrastructure.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "Solidity pull request #16727",
+          "url": "https://github.com/argotorg/solidity/pull/16727"
+        },
+        {
+          "label": "GitHub merge metadata for #16727",
+          "url": "https://api.github.com/repos/argotorg/solidity/pulls/16727"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The GitHub pull request metadata identifies its head repository as walnuthq/solidity and records the merge. Official milestone acceptance is a separate question."
+    },
+    {
+      "claim": "Solidity pull request #16780 from the Walnut fork was merged on August 19, 2026. It covers add internal debug-info specification.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "Solidity pull request #16780",
+          "url": "https://github.com/argotorg/solidity/pull/16780"
+        },
+        {
+          "label": "GitHub merge metadata for #16780",
+          "url": "https://api.github.com/repos/argotorg/solidity/pulls/16780"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The GitHub pull request metadata identifies its head repository as walnuthq/solidity and records the merge. Official milestone acceptance is a separate question."
+    },
+    {
+      "claim": "The ethdebug format is an open specification with a public repository, comparable in intent to DWARF.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "ethdebug format repository",
+          "url": "https://github.com/ethdebug/format"
+        },
+        {
+          "label": "ethdebug format site",
+          "url": "https://ethdebug.github.io/format/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The site resolves and the repository is active (last push 2026-11-24, 81 stars, 12 forks, no tagged release). The README states the DWARF comparison. The site marks the specification as Draft."
+    },
+    {
+      "claim": "Argot Collective says it and the Solidity team have been working with Walnut to extend ethdebug output in solc.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "Argot Collective ethdebug update",
+          "url": "https://www.argot.org/blog/2026-10-ethdebug"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "Argot describes the review process, pull requests and experimental scope. This check does not establish completion of all milestones."
+    },
+    {
+      "claim": "Walnut publishes SolDB, a command-line Solidity debugger that reads ethdebug data.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "soldb repository",
+          "url": "https://github.com/walnuthq/soldb"
+        },
+        {
+          "label": "ethdebug format site",
+          "url": "https://ethdebug.github.io/format/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The ethdebug format documentation links SolDB and its public repository describes the tool. First-to-market and behavior were not checked."
+    },
+    {
+      "claim": "solc emits ethdebug data for the full unoptimized pipeline and then optimized builds, and soldb debugs optimized builds without source maps.",
+      "status": "Not verified",
+      "sources": [
+        {
+          "label": "Proposal",
+          "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+        },
+        {
+          "label": "ethdebug format site",
+          "url": "https://ethdebug.github.io/format/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "These are open milestones due 2027-03 and 2027-06. The ethdebug site calls solc support experimental and local variables and optimized code upcoming."
+    },
+    {
+      "claim": "At least 3 of 5 providers (Tenderly, Foundry, Hardhat, Medusa, Remix) will engage on adoption.",
+      "status": "Not verified",
+      "sources": [
+        {
+          "label": "Proposal",
+          "url": "https://initiatives.thedao.fund/initiative/source-level-debugging-for-solidity-ethdebug-in-solc-2"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "This is a future adoption milestone. No written provider engagement was found."
+    },
+    {
+      "claim": "The official 2025 Solidity Developer Survey reports 1,095 usable responses, including 640 fully completed. Debugging issues were reported by 33% of the 702 who answered the recurring issues question.",
+      "status": "Verified",
+      "sources": [
+        {
+          "label": "Official 2025 Solidity Developer Survey",
+          "url": "https://www.soliditylang.org/survey-2025/"
+        }
+      ],
+      "checkedOn": "2026-11-28",
+      "method": "The official survey report gives both denominators. The figures differ from the earlier number quoted in the Walnut announcement."
+    }
+  ],
+  "passes": {
+    "team": true,
+    "delivery": true,
+    "claims": true
+  },
+  "notFound": [
+    "Nicholas D'Andrea: GitHub, X and LinkedIn handles not published by the proposal or the ethdebug site, so none were attached; past companies, audits, CVEs and bounty credits Not found in public sources",
+    "Nikola Matic: role at the Solidity team, handles and past work Not found in public sources (named only as milestone reviewer)",
+    "Walnut team members, public team size and founding date Not found in public sources",
+    "Argot funding agreement and milestone payment records for the first three milestones Not found in public sources",
+    "Walnut previous grants other than the Argot arrangement Not found in public sources",
+    "Original Solidity Developer Survey 2025 report with the 925 response count not located"
+  ],
+  "researcher": "agent",
+  "checkedOn": "2026-11-28"
+}

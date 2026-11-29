@@ -1,0 +1,3024 @@
+[
+  {
+    "holder": "0x310f1sh",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0x4c756b65",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xev_om",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/0xEVom"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xkaden",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xpetern",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xquintus",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xquit",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xrajeev",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/0xrajeev.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xrubes",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/0xrubes"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xzak",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/zscole"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://crap.dev"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "404ouch",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "__noided",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "__raiders",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Raiders0786"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "_mixy1",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/mixy1"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://mixy.one/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "adria0",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/adria0"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://ethbcn.dev/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "adrianhetman",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "alcueca",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/alcueca"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-3156"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-4626"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "alex0ppg",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "alexberegszaszi",
+    "checkedOn": "2026-11-29",
+    "status": "sources_unavailable",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "alextnetto",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/alextnetto"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://alexnet.to/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "andykoo",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "anishmohammed",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "arik_g",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "aviggiano",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/aviggiano"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "community-fuzzing-tooling-for-ethereum-ecosystem-projects",
+        "work": "Fast Fuzzing Service CLI",
+        "workUrl": "https://github.com/aviggiano/ffs",
+        "identityUrl": "https://github.com/aviggiano",
+        "proposalAnchor": "continuous, and compute-intensive fuzzing campaigns",
+        "reason": "The repository describes a CLI that runs fuzzing campaigns in the cloud. This proposal addresses shared compute for Ethereum fuzzing campaigns."
+      }
+    ]
+  },
+  {
+    "holder": "banescusebi",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/banescusebi"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "bax1337",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "bernd_eth",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/berndartmueller"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://www.berndartmueller.com"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "bl4ckb1rd71",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/engn33r"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://engn33r.com"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "blocksec",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "chasethelight99",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "chris_19061976",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "claudijd",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "code2042",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "cvhessert",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/0xCVH"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://cvh.sh/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "cyberboyindia",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "defisafety",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "devtooligan",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/devtooligan"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "dmytromatviiv",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "dobsec",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "draiakoo",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "drasticwm",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "drdr_zz",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "duha_real",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "e330acid",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "eduadiez",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "elliot0x",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/ElliotFriedman"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://elliotfriedman.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "eternauta1337",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/eternauta1337"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://eternauta.exe.xyz"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "ethnicalinfo",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Ethnical"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "ethzed",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "feliam",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/feliam"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "forefy",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/forefy"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://forefy.com"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "formallyjon",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "gallodasballo",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/GalloDaSballo"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "community-fuzzing-tooling-for-ethereum-ecosystem-projects",
+        "work": "Recon Cloud Fuzzing",
+        "workUrl": "https://getrecon.xyz/",
+        "identityUrl": "https://github.com/GalloDaSballo/bold-review",
+        "proposalAnchor": "continuous, and compute-intensive fuzzing campaigns",
+        "reason": "Recon runs Solidity fuzzing campaigns in the cloud. The proposal addresses sharing the infrastructure needed for continuous fuzzing campaigns."
+      },
+      {
+        "slug": "economic-property-packs-for-amms-and-lending-markets-fuzz-te",
+        "work": "Liquity Bold review and invariants",
+        "workUrl": "https://github.com/GalloDaSballo/bold-review",
+        "identityUrl": "https://github.com/GalloDaSballo",
+        "proposalAnchor": "invariant properties that check the economics",
+        "reason": "The Bold review documents invariants for a lending protocol. RA2 proposes reusable lending-market and AMM invariants for automated tests."
+      }
+    ]
+  },
+  {
+    "holder": "grandchildrice",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/grandchildrice"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://linktr.ee/grandchildrice"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "hbbiok",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "hudsonjameson",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Souptacular"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://hudsonjameson.com/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "hughkarp",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "open-risk-pricing-for-defi-a-public-price-for-default-risk",
+        "work": "DeFi cover pricing and risk analysis",
+        "workUrl": "https://nexusmutual.io/blog/the-state-of-crypto-insurance-q2-2026",
+        "identityUrl": "https://nexusmutual.io/blog/the-state-of-crypto-insurance-q2-2026",
+        "proposalAnchor": "prices that probability in an open",
+        "reason": "Karp is credited in Nexus Mutual’s analysis of crypto insurance and DeFi cover pricing. Seer’s proposal uses open markets to price the probability of a DeFi failure."
+      }
+    ]
+  },
+  {
+    "holder": "ibollanos",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/ibollanos"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "infosecual",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/infosecual"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "securing-ethereum-with-formal-verification",
+        "work": "Proving Ethereum resource",
+        "workUrl": "https://github.com/infosecual/ethsec-fv",
+        "identityUrl": "https://github.com/infosecual",
+        "proposalAnchor": "increase formal verification adoption across the Ethereum ecosystem",
+        "reason": "The Proving Ethereum repo publishes formal-verification resources. This proposal aims to expand adoption of formal verification in Ethereum projects."
+      }
+    ]
+  },
+  {
+    "holder": "jaczkal",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/jaczkal"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://jaczkal.eth.limo"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-7512"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "audit-transparency-for-ethereum-every-defi-protocol-s-audits",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://github.com/jaczkal",
+        "proposalAnchor": "rebuilt from its audited commit",
+        "reason": "The ERC defines a standard representation for audits linked to smart contracts. The SEAL proposal also connects audits to target code, using independently rebuilt bytecode to establish the link."
+      },
+      {
+        "slug": "trustblock-every-public-ethereum-and-l2-audit-tied-to-the-co",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://github.com/jaczkal",
+        "proposalAnchor": "report to the repo, commit and deployed addresses",
+        "reason": "The ERC defines a machine-readable representation of smart-contract audits. Trustblock proposes connecting public audit records to specific repositories, commits and deployments."
+      }
+    ]
+  },
+  {
+    "holder": "jinmo123",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://jinmo.github.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "joe_vanloon",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "josepbove",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/JosepBove"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "julia27eth",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "julianor",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "k_besic",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "kelsiemvn",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "kferles",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "kirkthebarid",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "krasniker",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "krlsmata",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "leekt216",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/leekt"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://taek.tech"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "luckyluker2",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "m4rio_eth",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "ma1fan",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "martinetlee",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/martinetlee"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "martinmarchev",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/marchev"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://marchev.xyz"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "mudit__gupta",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/maxsam4"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://mudit.blog"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/mudit-gupta.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "mushowuk",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "mzargham",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "neburo",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "nxt3d",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/nxt3d"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "omatiiasevych",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "owlatnite",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "p0wn4j",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "pablosabbatella",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/pablosabbatella"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://www.pablosabbatella.com/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "parithosh_j",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/parithosh"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://parithosh.com/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "pashov",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/pashov"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "patrickalphac",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/PatrickAlphaC"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "raoulsaffron",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/RaoulSchaffranek"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://raoulschaffranek.github.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "rappie_eth",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/rappie"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "community-fuzzing-tooling-for-ethereum-ecosystem-projects",
+        "work": "EVM fuzzer benchmark",
+        "workUrl": "https://github.com/rappie/fuzzer-gas-metric-benchmark",
+        "identityUrl": "https://github.com/rappie",
+        "proposalAnchor": "continuous, and compute-intensive fuzzing campaigns",
+        "reason": "The benchmark compares metrics from Echidna, Medusa and Foundry. The proposal addresses infrastructure for running Ethereum fuzzing campaigns continuously."
+      },
+      {
+        "slug": "fund-echidna-development-through-2027-2",
+        "work": "EVM fuzzer benchmark",
+        "workUrl": "https://github.com/rappie/fuzzer-gas-metric-benchmark",
+        "identityUrl": "https://github.com/rappie",
+        "proposalAnchor": "Echidna's 2026 to 2027 roadmap",
+        "reason": "The benchmark measures how Echidna and two other fuzzers consume gas. The proposal funds maintenance of Echidna itself."
+      }
+    ]
+  },
+  {
+    "holder": "real_philogy",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "redoudoum",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Redoudou"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://helloredwan.me"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "ret2jazzy",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "revofusion",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/revofusion"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "rmacwha",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Robert-MacWha"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://robertmacwha.ca/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "saxenism",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/saxenism"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "tee-security-handbook-practical-verification-failure-analysi",
+        "work": "TEE Security Handbook",
+        "workUrl": "https://tee-security-handbook.bluethroatlabs.com/contributors",
+        "identityUrl": "https://github.com/saxenism",
+        "proposalAnchor": "TEE Security Handbook",
+        "reason": "The handbook credits Saxena as a maintainer. The proposal expands that handbook with additional engineering chapters."
+      }
+    ]
+  },
+  {
+    "holder": "seth_certora",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "simon_jentzsch",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/simon-jentzsch.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "make-dapps-verify-what-they-show-colibri-in-wallets-defi-and",
+        "work": "Building Dapps and IoT Using the Incubed Ultra Light Client",
+        "workUrl": "https://archive.devcon.org/devcon-5/building-dapps-and-iot-using-the-incubed-ultra-light-client/",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/simon-jentzsch.json",
+        "proposalAnchor": "local cryptographic verification",
+        "reason": "Jentzsch presented a stateless light client for verifying data in applications. The colibri proposal moves local cryptographic verification into wallets and DeFi frontends."
+      },
+      {
+        "slug": "trustless-across-ethereum-colibri-verification-for-l2-networ",
+        "work": "Building Dapps and IoT Using the Incubed Ultra Light Client",
+        "workUrl": "https://archive.devcon.org/devcon-5/building-dapps-and-iot-using-the-incubed-ultra-light-client/",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/simon-jentzsch.json",
+        "proposalAnchor": "cryptographic check",
+        "reason": "Jentzsch presented stateless light-client verification for applications. The colibri proposal applies cryptographic verification across Ethereum L2 networks."
+      }
+    ]
+  },
+  {
+    "holder": "simon_perriard",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/simon-perriard"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://simon-perriard.github.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "simonmasson2",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://simonmasson.github.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "socrates1024",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "spalen_",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "storming0x",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "talthebear",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tanuki42_",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tapired",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "thebensams",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "theblockchainer",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tjade273",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/tjade273"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-4337"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "toki_ell",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tomer_ganor",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tpiliposian",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/tpiliposian"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "trooocher",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/trocher"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://trocher.ch/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tw_tter",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tychekong",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "unsafe_call",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "urruts",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "vali_dyor",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "vwuestholz",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/wuestholz"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://www.wuestholz.com/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "wavey0x",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://wavey.info/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "wiimee",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "xy9301",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/BradMoonUESTC"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://bradmoonuestc.github.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "zachxbt",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/zachxbt"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "zigtur",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/zigtur"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "zoomeranon",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "avsa",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://vandesande.design/"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/alex-van-de-sande.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "andrewmohawk",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/AndrewMohawk"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "a_permenev",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/antonper"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "securing-ethereum-with-formal-verification",
+        "work": "Formal Verification of Smart Contracts Made Easy",
+        "workUrl": "https://archive.devcon.org/devcon-5/formal-verification-of-smart-contracts-made-easy/",
+        "identityUrl": "https://github.com/antonper",
+        "proposalAnchor": "increase formal verification adoption across the Ethereum ecosystem",
+        "reason": "Permenev presented a workshop on stating and checking Ethereum contract properties. The proposal aims to put formal verification into use across more Ethereum projects."
+      }
+    ]
+  },
+  {
+    "holder": "theraz0r",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Raz0r"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "auryn_macmillan",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/auryn-macmillan"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/auryn-macmillan.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "bbarwik",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/bartosz-barwikowski.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "name:benjamin mariano",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "gf_256",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/stong"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "danielvf",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/DanielVF"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "source-level-debugging-for-solidity-ethdebug-in-solc-2",
+        "work": "Solidity compiler benchmarking",
+        "workUrl": "https://github.com/DanielVF/purplebench",
+        "identityUrl": "https://github.com/DanielVF",
+        "proposalAnchor": "directly in solc",
+        "reason": "Purplebench benchmarks the Solidity compiler. The Walnut proposal targets the same compiler and needs to validate debug metadata through its optimization pipeline."
+      }
+    ]
+  },
+  {
+    "holder": "dicksonwuml",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "name:dominic brutsch",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971027641508223"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "lethalspoons",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "dxo1312",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/d-xo"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "buda_kyiv",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "eladernst",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "rv_inc",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/ehildenb"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/everett-hildenbrandt.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "automated-eip-compliance-checks-for-ethereum-clients",
+        "work": "KEVM formal semantics",
+        "workUrl": "https://formal-systems-laboratory.github.io/fsl/papers/2018/hildenbrandt-saxena-zhu-rodrigues-daian-guth-moore-zhang-park-rosu-2018-csf.html",
+        "identityUrl": "https://archive.devcon.org/devcon-3/kevm-overview-and-progress-report/",
+        "proposalAnchor": "connects EIP requirements",
+        "reason": "Hildenbrandt co-authored a formal model of EVM behavior. PRSpec proposes a checkable link from Ethereum protocol requirements to execution-client implementations."
+      },
+      {
+        "slug": "formally-verified-evm-for-ethereum",
+        "work": "KEVM formal semantics",
+        "workUrl": "https://formal-systems-laboratory.github.io/fsl/papers/2018/hildenbrandt-saxena-zhu-rodrigues-daian-guth-moore-zhang-park-rosu-2018-csf.html",
+        "identityUrl": "https://archive.devcon.org/devcon-3/kevm-overview-and-progress-report/",
+        "proposalAnchor": "verify the Amsterdam EVM",
+        "reason": "Hildenbrandt co-authored executable formal semantics of the Ethereum Virtual Machine. Nethermind’s proposal also uses precise EVM rules, aiming to verify that its implementation follows them."
+      }
+    ]
+  },
+  {
+    "holder": "fredrik0x",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-7730"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "gnsps",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/GNSPS"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "production-ready-local-first-safe-ui",
+        "work": "Safe Owner Manager",
+        "workUrl": "https://github.com/GNSPS/safe-owner-manager",
+        "identityUrl": "https://github.com/GNSPS",
+        "proposalAnchor": "local-first Safe multisig UI",
+        "reason": "Safe Owner Manager manages Safe multisig owners and thresholds. The proposal calls for another interface for operating a Safe without relying on its hosted UI."
+      }
+    ]
+  },
+  {
+    "holder": "griffgreen",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/GriffGreen"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/griff-green.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "name:gustavo grieco",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/gustavo-grieco"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://gustavo-grieco.github.io"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "community-fuzzing-tooling-for-ethereum-ecosystem-projects",
+        "work": "Echidna research presentation",
+        "workUrl": "https://conf.researchr.org/profile/gustavogrieco1",
+        "identityUrl": "https://github.com/gustavo-grieco",
+        "proposalAnchor": "continuous, and compute-intensive fuzzing campaigns",
+        "reason": "Grieco presented Echidna for smart-contract fuzzing. The infrastructure proposal would support continuous fuzzing, the kind of workloads that use such tools."
+      },
+      {
+        "slug": "fund-echidna-development-through-2027-2",
+        "work": "Echidna research presentation",
+        "workUrl": "https://conf.researchr.org/profile/gustavogrieco1",
+        "identityUrl": "https://github.com/gustavo-grieco",
+        "proposalAnchor": "Echidna's 2026 to 2027 roadmap",
+        "reason": "Grieco is credited for presenting the Echidna fuzzer. The proposal funds releases and tool maintenance on the same project."
+      }
+    ]
+  },
+  {
+    "holder": "0x11b6",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/409H"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://harrydenley.com"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "hritzdorf",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/ritzdorf"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/hubert-ritzdorf.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "securing-ethereum-with-formal-verification",
+        "work": "Formal Verification of Smart Contracts Made Easy",
+        "workUrl": "https://archive.devcon.org/devcon-5/formal-verification-of-smart-contracts-made-easy/",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/hubert-ritzdorf.json",
+        "proposalAnchor": "increase formal verification adoption across the Ethereum ecosystem",
+        "reason": "Ritzdorf presented a workshop on stating and checking Ethereum contract properties. The proposal aims to put formal verification into use across more Ethereum projects."
+      }
+    ]
+  },
+  {
+    "holder": "frankresearcher",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/ivigamberdiev"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "isaacpatka",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/isaac-patka.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "SEAL incident-response workshop",
+        "workUrl": "https://archive.devcon.org/devcon-7/running-wargames-to-prepare-protocol-teams-for-incident-response/",
+        "identityUrl": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/isaac-patka.json",
+        "proposalAnchor": "incident response, ecosystem reporting channels",
+        "reason": "Patka presented SEAL’s incident-response preparedness work. This proposal brings SEAL incident response and ecosystem reports into a shared threat-intelligence workflow."
+      }
+    ]
+  },
+  {
+    "holder": "jgorzny",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/jgorzny"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://jgorzny.ca"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/jan-gorzny.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "assertions-for-safes-enforced-on-every-transaction-readable",
+        "work": "Instrumenting Transaction Trace Properties in Smart Contracts",
+        "workUrl": "https://arxiv.org/abs/2408.14621",
+        "identityUrl": "https://jgorzny.ca/publications/",
+        "proposalAnchor": "values read while the transaction runs",
+        "reason": "Gorzny co-authored a study of checking transaction properties during EVM execution. Assertions.eth proposes checking properties against values observed during execution."
+      },
+      {
+        "slug": "trustless-across-ethereum-colibri-verification-for-l2-networ",
+        "work": "A Rollup Comparison Framework",
+        "workUrl": "https://arxiv.org/abs/2404.16150",
+        "identityUrl": "https://jgorzny.ca/publications/",
+        "proposalAnchor": "public capability table for L2 networks",
+        "reason": "Gorzny co-authored a framework for comparing rollup properties including finality and maturity. The colibri proposal includes a capability table that documents which verification methods are available across L2 networks."
+      }
+    ]
+  },
+  {
+    "holder": "thefrbrguy",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "name:john orthwein",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "joranhonig",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/JoranHonig"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "community-fuzzing-tooling-for-ethereum-ecosystem-projects",
+        "work": "Diligence Fuzzing",
+        "workUrl": "https://diligence.security/blog/2021/09/introducing-diligence-fuzzing/",
+        "identityUrl": "https://joranhonig.nl/",
+        "proposalAnchor": "continuous, and compute-intensive fuzzing campaigns",
+        "reason": "Honig introduced a hosted service for running smart-contract property tests. This proposal addresses shared infrastructure for running Solidity fuzzing campaigns."
+      },
+      {
+        "slug": "economic-property-packs-for-amms-and-lending-markets-fuzz-te",
+        "work": "ERC-20 property testing with Scribble",
+        "workUrl": "https://diligence.security/blog/2021/09/fuzzing-erc20-contracts-with-diligence-fuzzing/",
+        "identityUrl": "https://joranhonig.nl/",
+        "proposalAnchor": "invariant properties that check the economics",
+        "reason": "Honig published a worked example of writing properties for Ethereum tokens and checking them with fuzzing. RA2 proposes reusable properties for checking financial behavior in AMMs and lending markets."
+      }
+    ]
+  },
+  {
+    "holder": "jbaylina",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/jbaylina"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/jordi-baylina.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "montyly",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/montyly"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://seceureka.com/"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/josselin-feist.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "elemoghenekaro",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "kelvinfichter",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/kelvin-fichter.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "donnoh_eth",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/lucadonnoh"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://donnoh.gwei.limo/"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/luca-donno.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "serenita_luca",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790271465341322"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "dr_zircuit",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/mderka"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "assertions-for-safes-enforced-on-every-transaction-readable",
+        "work": "Instrumenting Transaction Trace Properties in Smart Contracts",
+        "workUrl": "https://arxiv.org/abs/2408.14621",
+        "identityUrl": "https://docs.zircuit.com/info/research/publications-and-grants",
+        "proposalAnchor": "values read while the transaction runs",
+        "reason": "Derka co-authored a study of checking transaction properties during EVM execution. Assertions.eth proposes checking properties against values observed during execution."
+      },
+      {
+        "slug": "trustless-across-ethereum-colibri-verification-for-l2-networ",
+        "work": "A Rollup Comparison Framework",
+        "workUrl": "https://arxiv.org/abs/2404.16150",
+        "identityUrl": "https://docs.zircuit.com/info/research/publications-and-grants",
+        "proposalAnchor": "public capability table for L2 networks",
+        "reason": "Derka co-authored a framework for comparing rollup properties including finality and maturity. The colibri proposal includes a capability table that documents which verification methods are available across L2 networks."
+      }
+    ]
+  },
+  {
+    "holder": "nicht_tintin",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/tintinweb"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "soosmate",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/msooseth"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/mate-soos.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "community-fuzzing-tooling-for-ethereum-ecosystem-projects",
+        "work": "Solidity fuzzing corpus",
+        "workUrl": "https://github.com/msooseth/solidity-fuzzing-corpus",
+        "identityUrl": "https://github.com/msooseth",
+        "proposalAnchor": "continuous, and compute-intensive fuzzing campaigns",
+        "reason": "The repository provides a Solidity fuzzing corpus. The proposal addresses infrastructure for running Ethereum fuzzing campaigns across projects."
+      },
+      {
+        "slug": "securing-ethereum-with-formal-verification",
+        "work": "An introduction to formal verification of Ethereum smart contracts",
+        "workUrl": "https://github.com/msooseth/intro-smart-contract-verification",
+        "identityUrl": "https://github.com/msooseth",
+        "proposalAnchor": "increase formal verification adoption across the Ethereum ecosystem",
+        "reason": "Soos published training material on verifying Ethereum smart contracts. This proposal aims to expand use of formal verification in Ethereum projects."
+      }
+    ]
+  },
+  {
+    "holder": "name:matthew moore",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "matthiasegli",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/MatthiasEgli-chainsecurity"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/matthias-egli.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "audit-transparency-for-ethereum-every-defi-protocol-s-audits",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://github.com/MatthiasEgli-chainsecurity",
+        "proposalAnchor": "rebuilt from its audited commit",
+        "reason": "The ERC defines a standard representation for audits linked to smart contracts. The SEAL proposal also connects audits to target code, using independently rebuilt bytecode to establish the link."
+      },
+      {
+        "slug": "trustblock-every-public-ethereum-and-l2-audit-tied-to-the-co",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://github.com/MatthiasEgli-chainsecurity",
+        "proposalAnchor": "report to the repo, commit and deployed addresses",
+        "reason": "The ERC defines a machine-readable representation of smart-contract audits. Trustblock proposes connecting public audit records to specific repositories, commits and deployments."
+      }
+    ]
+  },
+  {
+    "holder": "mattaereal",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/mattaereal"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "merkleplant_eth",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/pmerkleplant"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://merkleplant.xyz/"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "lewellenmichael",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://michaellewellen.com/"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/michael-lewellen.json"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-7512"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "audit-transparency-for-ethereum-every-defi-protocol-s-audits",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://app.devcon.org/speakers/FAPSMV",
+        "proposalAnchor": "rebuilt from its audited commit",
+        "reason": "The ERC defines a standard representation for audits linked to smart contracts. The SEAL proposal also connects audits to target code, using independently rebuilt bytecode to establish the link."
+      },
+      {
+        "slug": "trustblock-every-public-ethereum-and-l2-audit-tied-to-the-co",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://app.devcon.org/speakers/FAPSMV",
+        "proposalAnchor": "report to the repo, commit and deployed addresses",
+        "reason": "The ERC defines a machine-readable representation of smart-contract audits. Trustblock proposes connecting public audit records to specific repositories, commits and deployments."
+      }
+    ]
+  },
+  {
+    "holder": "nacho__freire",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/Ignacio-Freire"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "btchip",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/btchip"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/nicolas-bacca.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "name:nikola matic",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/nikola-matic"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "palinatolmach",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/palinatolmach"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/palina-tolmach.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "securing-ethereum-with-formal-verification",
+        "work": "A Survey of Smart Contract Formal Specification and Verification",
+        "workUrl": "https://personal.ntu.edu.sg/yi_li/files/Tolmach2021SSC.pdf",
+        "identityUrl": "https://atva-conference.org/2023/?page_id=25",
+        "proposalAnchor": "increase formal verification adoption across the Ethereum ecosystem",
+        "reason": "Tolmach co-authored a survey of how to specify and verify smart-contract behavior. This proposal tackles adoption of those methods in Ethereum projects."
+      }
+    ]
+  },
+  {
+    "holder": "iphelix",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/iphelix"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/peter-kacherginsky.json"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "blockthreat-weekly-threat-intelligence-that-keeps-ethereum-t",
+        "work": "BlockThreat publication",
+        "workUrl": "https://blog.ethereum.org/2026/04/16/eth-rangers-recap",
+        "identityUrl": "https://github.com/iphelix",
+        "proposalAnchor": "BlockThreat is the weekly briefing",
+        "reason": "The Ethereum Foundation credits Kacherginsky with publishing BlockThreat. The initiative funds continued publication and Ethereum coverage."
+      },
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "BlockThreat publication",
+        "workUrl": "https://blog.ethereum.org/2026/04/16/eth-rangers-recap",
+        "identityUrl": "https://github.com/iphelix",
+        "proposalAnchor": "machine-readable feeds",
+        "reason": "Kacherginsky published a platform for blockchain threat intelligence. SEAL Intel proposes to collect ecosystem reports and distribute machine-readable intelligence."
+      }
+    ]
+  },
+  {
+    "holder": "pol_lanski",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://lanski.blog"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "poojaranjan19",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/poojaranjan"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/pooja-ranjan.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "renauddubois10",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/rdubois-crypto"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-7885"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-8051"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "quantstamp",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971029566754863"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "0xriptide",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/0xriptide"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "notdeghost",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/chen-robert"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-7512"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "audit-transparency-for-ethereum-every-defi-protocol-s-audits",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://github.com/chen-robert",
+        "proposalAnchor": "rebuilt from its audited commit",
+        "reason": "The ERC defines a standard representation for audits linked to smart contracts. The SEAL proposal also connects audits to target code, using independently rebuilt bytecode to establish the link."
+      },
+      {
+        "slug": "trustblock-every-public-ethereum-and-l2-audit-tied-to-the-co",
+        "work": "ERC-7512 audit records",
+        "workUrl": "https://eips.ethereum.org/EIPS/eip-7512",
+        "identityUrl": "https://github.com/chen-robert",
+        "proposalAnchor": "report to the repo, commit and deployed addresses",
+        "reason": "The ERC defines a machine-readable representation of smart-contract audits. Trustblock proposes connecting public audit records to specific repositories, commits and deployments."
+      }
+    ]
+  },
+  {
+    "holder": "roscokalis",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/rkalis"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://kalis.me"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "samczsun",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/samczsun"
+      },
+      {
+        "label": "Public professional site",
+        "url": "http://samczsun.com"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "seal-intel-scaling-blockchain-threat-intelligence-enhancing",
+        "work": "Security Alliance Radar publications",
+        "workUrl": "https://radar.securityalliance.org/author/samczsun/",
+        "identityUrl": "https://securityalliance.org/members/user_dLdUEstHqxno8h9M",
+        "proposalAnchor": "incident response, ecosystem reporting channels",
+        "reason": "Security Alliance credits samczsun on its Radar intelligence publications. SEAL Intel extends how the organization collects and shares Ethereum security intelligence."
+      },
+      {
+        "slug": "seal-security-frameworks-maintaining-open-security-knowledge",
+        "work": "SEAL Frameworks launch",
+        "workUrl": "https://radar.securityalliance.org/introducing-seal-frameworks/",
+        "identityUrl": "https://securityalliance.org/members/user_dLdUEstHqxno8h9M",
+        "proposalAnchor": "complete AI, infrastructure and frontend sections",
+        "reason": "Samczsun is credited on the launch announcement for SEAL Frameworks. This proposal extends the same public security-guidance project."
+      }
+    ]
+  },
+  {
+    "holder": "snfernandez",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "http://snf.github.io"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "sbetamc",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/shayanb"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://shayan.es"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/shayan-eskandari.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "soispoke",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2043790269187793300"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "schaliasosvons",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/StefanosChaliasos"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://chaliasos.com/"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/stefanos-chaliasos.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "halbornsteve",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971025443713460"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "steffenkux",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/steffenkux"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "pcaversaccio",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/pcaversaccio"
+      }
+    ],
+    "matches": [
+      {
+        "slug": "production-ready-local-first-safe-ui",
+        "work": "Safe Transaction Hashes Utility",
+        "workUrl": "https://github.com/pcaversaccio/safe-tx-hashes-util",
+        "identityUrl": "https://github.com/pcaversaccio",
+        "proposalAnchor": "cross-check every",
+        "reason": "The public utility computes Safe transaction hashes for checking details before signing. This proposal calls for an independent Safe interface that cross-checks what signers are about to approve."
+      }
+    ]
+  },
+  {
+    "holder": "1nf0s3cpt",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/SunWeb3Sec"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tayvano_",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2034710924326502569"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "terencechain",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/terence.json"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "tinchoabbate",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/tinchoabbate"
+      },
+      {
+        "label": "Public professional site",
+        "url": "https://notonlyowner.com"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "trustsecaudits",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/TrustSecAudits"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "umariomaker",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Public professional site",
+        "url": "https://umariomaker.framer.website"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "kemmio",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/k3mmio"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "vitalikbuterin",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-1559"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-4337"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-4844"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "vnmrtz",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/vnmrtz"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "x86nop",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/x86NOP"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "xiaoming90",
+    "checkedOn": "2026-11-29",
+    "status": "identity_unconfirmed",
+    "sources": [
+      {
+        "label": "Badge membership record",
+        "url": "https://x.com/thedaofund/status/2046971032116842499"
+      }
+    ],
+    "matches": []
+  },
+  {
+    "holder": "yoavw",
+    "checkedOn": "2026-11-29",
+    "status": "sources_checked",
+    "sources": [
+      {
+        "label": "GitHub public work",
+        "url": "https://github.com/yoavw"
+      },
+      {
+        "label": "Devcon speaker record",
+        "url": "https://raw.githubusercontent.com/efdevcon/monorepo/main/devcon-api/data/speakers/yoav-weiss.json"
+      },
+      {
+        "label": "Published standard authors",
+        "url": "https://eips.ethereum.org/EIPS/eip-2771"
+      }
+    ],
+    "matches": []
+  }
+]
