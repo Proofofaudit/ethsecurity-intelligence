@@ -2,7 +2,9 @@
 export const REPO_URL = "https://github.com/Proofofaudit/ethsecurity-intelligence";
 export const COI_SHORT = "Disclosure: this site and Proof of Audits, one of the initiatives on this ballot, have the same owner.";
 /** Persistent banner shown at the top of every page (components/shell/footer.tsx CoiStrip, app/global-error.tsx). */
-export const BANNER_TEXT = "Built by Proof of Audits, which has an initiative on this ballot. Unofficial tool. It never sees your vote. Every initiative is treated the same.";
+export const BANNER_TEXT = "Built by Proof of Audits, which also has an initiative on this ballot. Like it or not, tell us.";
+/** Public feedback: the repository issue chooser. */
+export const FEEDBACK_HREF = `${REPO_URL}/issues/new/choose`;
 /** Where the banner links: the conflict-of-interest section of the About page. */
 export const BANNER_HREF = "/about#coi";
 /** Organization id of Proof of Audits in the published dataset. */

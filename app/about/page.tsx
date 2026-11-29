@@ -25,9 +25,9 @@ export default async function AboutPage() {
   return (
     <div className="space-y-12">
       <PageHead
-        eyebrow="Reference · About"
-        title="About this site, and a conflict of interest"
-        lede={<p>Veersec is an independent research site covering the {d.initiatives.length} initiatives on TheDAO Security Fund ballot. It helps badge holders and reviewers inspect claims, evidence, funding and milestones. It does not tell anyone how to vote.</p>}
+        eyebrow="About"
+        title="About Veersec"
+        lede={<p>Research on the {d.initiatives.length} TheDAO Security Fund initiatives. No ranking, no voting advice.</p>}
       />
 
       <nav aria-label="On this page" className="-mt-4 text-sm">
@@ -49,97 +49,64 @@ export default async function AboutPage() {
         </ul>
       </nav>
 
+      <section id="coi" aria-labelledby="coi-h" className="scroll-mt-20 rounded-md border border-accent/40 bg-accent-wash px-5 py-5 sm:px-6">
+        <p className="eyebrow">Disclosure</p>
+        <h2 id="coi-h" className="mt-1 text-xl leading-snug font-semibold">{COI_SHORT.replace(/^Disclosure: t/, "T")}</h2>
+        <p className="mt-2 max-w-[70ch] text-sm text-ink-2">
+          Our initiative:{" "}
+          {poa.map((i, n) => (
+            <span key={i.id}>
+              {n > 0 && ", "}
+              <Link href={`/initiatives/${i.slug}`} className="link">{i.title}</Link>
+            </span>
+          ))}
+          {poa.length === 0 && "none in the current cohort"}.
+          {poaSelf.length > 0 && " Proof of Audits has also pledged to it; the pledge is on TheDAO like every other."}
+        </p>
+        <ul className="mt-3 grid gap-x-6 gap-y-1.5 text-sm text-ink-2 sm:grid-cols-2">
+          <li>Same pipeline, rules and wording for all {d.initiatives.length} initiatives.</li>
+          <li>No ranking or score. Lists are &ldquo;Alphabetical (neutral)&rdquo;.</li>
+          <li>A truth audit blocks publishing if a figure differs from the official record.</li>
+          <li>One exception: the claim-check example on Home uses the Proof of Audits initiative, checked with the same evidence rules.</li>
+          <li>Banner on every page: &ldquo;{BANNER_TEXT}&rdquo;</li>
+          <li>Code and data are public in the <ExternalLink href={REPO_URL}>GitHub repository</ExternalLink>. Anyone can file a <Link href="#corrections" className="link">correction</Link>.</li>
+        </ul>
+      </section>
+
+      <div className="grid gap-4 md:grid-cols-2 [&>*]:min-w-0">
+        <section aria-labelledby="not-do-h" className="rounded-md border border-rule bg-paper px-5 py-4">
+          <h2 id="not-do-h" className="text-base font-semibold">What it does not do</h2>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-2">
+            <li>Rank, score or give voting advice.</li>
+            <li>Sell placement.</li>
+            <li>Collect votes, wallets or sign-ins.</li>
+            <li>Contact teams for anyone.</li>
+          </ul>
+        </section>
+        <section aria-labelledby="vote-h" className="rounded-md border border-rule bg-paper px-5 py-4">
+          <h2 id="vote-h" className="text-base font-semibold">Where voting happens</h2>
+          <p className="mt-2 text-sm text-ink-2">
+            Only on TheDAO&apos;s platform: <ExternalLink href={board}>{board.replace(/^https:\/\//, "")}</ExternalLink>.
+          </p>
+        </section>
+        <section id="how-research-is-made" aria-labelledby="how-h" className="scroll-mt-20 rounded-md border border-rule bg-paper px-5 py-4">
+          <h2 id="how-h" className="text-base font-semibold">How the research is made</h2>
+          <p className="mt-2 text-sm text-ink-2">
+            Official API snapshots, then checks of cited sites, GitHub repos, milestones and onchain donations, then a truth audit before publishing. See{" "}
+            <Link href="#methodology" className="link">methodology</Link> and <Link href="#freshness" className="link">data freshness</Link>.
+          </p>
+        </section>
+        <section aria-labelledby="data-h" className="rounded-md border border-rule bg-paper px-5 py-4">
+          <h2 id="data-h" className="text-base font-semibold">Data and attribution</h2>
+          <p className="mt-2 text-sm text-ink-2">
+            Initiative content: <ExternalLink href={board}>{board.replace(/^https:\/\//, "")}</ExternalLink> (<ExternalLink href={BOARD_REPO}>BlossomLabs/thedao-initiatives</ExternalLink>), owned by its authors. Repo facts: GitHub API. Donations: Ethereum JSON-RPC. Taxonomy informed by <ExternalLink href="https://ethereum.org/reports/trillion-dollar-security/">Trillion Dollar Security</ExternalLink>. Software: MIT.
+          </p>
+        </section>
+      </div>
+
       <Block id="ai" title="Why AI is here" className="scroll-mt-20">
         <WhyAiList />
       </Block>
-
-      <section id="coi" aria-labelledby="coi-h" className="scroll-mt-20 border-2 border-ink px-5 py-4">
-        <p className="eyebrow">Conflict-of-interest disclosure</p>
-        <h2 id="coi-h" className="mt-1 text-[20px] leading-7 font-semibold">{COI_SHORT.replace(/^Disclosure: t/, "T")}</h2>
-        <div className="mt-3 max-w-[860px] space-y-2 text-sm text-ink-2">
-          <p>
-            Proof of Audits applies for funding in this round with{" "}
-            {poa.map((i, n) => (
-              <span key={i.id}>
-                {n > 0 && ", "}
-                <Link href={`/initiatives/${i.slug}`} className="link">
-                  {i.title}
-                </Link>
-              </span>
-            ))}
-            {poa.length === 0 && "no initiative in the current cohort"}. The owner of this site therefore has a direct interest in how voters see that initiative and the initiatives most similar to it.
-          </p>
-          {poaSelf.length > 0 && (
-            <p>
-              Proof of Audits has also pledged to its own initiative. That pledge is treated the same way as every other self-pledge: the amount and status are on TheDAO, not copied here.
-            </p>
-          )}
-          <p>Safeguards that apply to every initiative, including Proof of Audits:</p>
-          <ul className="list-disc space-y-1 pl-5">
-            <li>One pipeline, one set of rules, thresholds and wording for all {d.initiatives.length} initiatives.</li>
-            <li>No ranking, score, rating or voting advice. Lists default to the order labeled &ldquo;Alphabetical (neutral)&rdquo;.</li>
-            <li>Official figures are copied from the official API, and a truth audit blocks publication if any published figure or quote differs from the raw record.</li>
-            <li>A banner at the top of every page reads: &ldquo;{BANNER_TEXT}&rdquo; The Proof of Audits dossier, its organization profile and the collaboration view repeat the disclosure.</li>
-            <li>An automated test fails the build if any ranking, sorting, filtering, scoring or display code singles out Proof of Audits, and a second test checks that its dossier has the same sections, evidence rules and correction link as every other initiative.</li>
-            <li>
-              The code, data pipeline and published dataset are public in the <ExternalLink href={REPO_URL}>GitHub repository</ExternalLink>, so anyone can reproduce the results.
-            </li>
-            <li>
-              Anyone can challenge a statement through{" "}
-              <Link href="#corrections" className="link">
-                public corrections
-              </Link>
-              .
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="grid gap-10 lg:grid-cols-2 [&>*]:min-w-0">
-        <Block title="What this site does not do">
-          <ul className="list-disc space-y-1 pl-5 text-sm text-ink-2">
-            <li>It does not rank or score initiatives, and it gives no voting advice.</li>
-            <li>It has no sponsored placement. No initiative can pay to change how it is shown.</li>
-            <li>It does not collect votes, wallet addresses or personal voting choices, and reviewers never sign in.</li>
-            <li>It does not contact initiative teams or send messages on anyone&apos;s behalf.</li>
-            <li>Its what-if scenarios are explorations of your assumptions, not predictions.</li>
-          </ul>
-        </Block>
-        <Block title="Where voting happens">
-          <p className="text-sm text-ink-2">
-            Voting takes place only on TheDAO Security Fund&apos;s official platform at <ExternalLink href={board}>{board.replace(/^https:\/\//, "")}</ExternalLink>. This site links to each initiative&apos;s official page and never handles a vote.
-          </p>
-        </Block>
-      </div>
-
-      <div className="grid gap-10 lg:grid-cols-2 [&>*]:min-w-0">
-        <Block id="how-research-is-made" title="How the research is produced" className="scroll-mt-20">
-          <p className="text-sm text-ink-2">
-            An ingestion step reads the official API and stores content-addressed snapshots. A research step checks cited websites, GitHub repositories, milestone artifacts and onchain donations. A publication step builds the dataset, applies the truth audit and publishes only if it passes. Details are on the{" "}
-            <Link href="#methodology" className="link">
-              methodology
-            </Link>{" "}
-            and{" "}
-            <Link href="#freshness" className="link">
-              data freshness
-            </Link>{" "}
-            pages.
-          </p>
-        </Block>
-        <Block title="Data and attribution">
-          <ul className="space-y-1.5 text-sm text-ink-2">
-            <li>
-              Initiative text, figures, milestones and pledges come from the TheDAO Security Fund initiatives board and its public API (<ExternalLink href={board}>{board.replace(/^https:\/\//, "")}</ExternalLink>; board software:{" "}
-              <ExternalLink href={BOARD_REPO}>BlossomLabs/thedao-initiatives</ExternalLink>). They belong to their authors and to TheDAO Security Fund.
-            </li>
-            <li>Repository facts come from the GitHub REST API; donation receipts from public Ethereum JSON-RPC endpoints.</li>
-            <li>
-              The lifecycle taxonomy is informed by the Ethereum Foundation&apos;s <ExternalLink href="https://ethereum.org/reports/trillion-dollar-security/">Trillion Dollar Security</ExternalLink> overview.
-            </li>
-            <li>This site&apos;s software is released under the MIT license.</li>
-          </ul>
-        </Block>
-      </div>
 
       <section id="methodology" className="scroll-mt-20 space-y-8 border-t-2 border-ink pt-6">
         <MethodologySection />

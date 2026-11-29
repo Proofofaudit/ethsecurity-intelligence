@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "@/components/ui/icons";
 import { formatDateTime } from "@/components/ui/money";
 
-import { BANNER_HREF, BANNER_TEXT, COI_SHORT, REPO_URL } from "@/lib/disclosure";
+import { BANNER_HREF, BANNER_TEXT, COI_SHORT, FEEDBACK_HREF, REPO_URL } from "@/lib/disclosure";
 
 export { COI_SHORT, REPO_URL };
 
@@ -14,9 +14,13 @@ export { COI_SHORT, REPO_URL };
  */
 export function CoiStrip({ href = BANNER_HREF }: { href?: string }) {
   return (
-    <div className="relative z-[45] border-b border-rule bg-paper-2" role="region" aria-label="Conflict-of-interest disclosure" data-coi-banner="">
-      <p className="mx-auto max-w-[1320px] px-5 py-1.5 text-2xs break-words text-ink-2 md:px-8">
-        <span className="text-ink">{BANNER_TEXT}</span>{" "}
+    <div className="relative z-[45] border-b border-accent/30 bg-accent-wash" role="region" aria-label="Conflict-of-interest disclosure" data-coi-banner="">
+      <p className="mx-auto flex max-w-[1320px] flex-wrap items-baseline gap-x-4 gap-y-1 px-5 py-2 text-xs break-words text-ink md:px-8">
+        <span>{BANNER_TEXT}</span>
+        <a href={FEEDBACK_HREF} target="_blank" rel="noopener noreferrer" className="link font-medium whitespace-nowrap">
+          Give feedback <ArrowUpRight />
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
         <Link href={href} className="link whitespace-nowrap">
           Read the disclosure
         </Link>
