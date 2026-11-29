@@ -20,7 +20,10 @@ export function CoiStrip({ href = BANNER_HREF }: { href?: string }) {
       <p className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-5 gap-y-2 px-5 py-2.5 text-sm break-words md:px-8">
         <span className="mr-auto">{BANNER_TEXT}</span>
         <span className="flex flex-wrap items-center gap-2">
-          <Link href={COI_INITIATIVE_HREF} className={pill}>Our initiative</Link>
+          <a href={COI_INITIATIVE_HREF} target="_blank" rel="noopener noreferrer" className={pill}>
+            Our initiative on TheDAO <ArrowUpRight />
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
           <a href={FEEDBACK_HREF} target="_blank" rel="noopener noreferrer" className={pill}>
             Give feedback <ArrowUpRight />
             <span className="sr-only"> (opens in a new tab)</span>

@@ -33,7 +33,7 @@ const ENGINE = [/^lib\/intelligence\//, /^lib\/metrics\//, /^lib\/api\//, /^lib\
  * anywhere fails this test until it is reviewed and listed here with its reason.
  */
 const ALLOWED: Record<string, { name: number; ident: number; reason: string }> = {
-  "lib/disclosure.ts": { name: 7, ident: 3, reason: "Disclosure texts, the organization id, the isCoiOrganization helper and the banner link to the Proof of Audits dossier" },
+  "lib/disclosure.ts": { name: 7, ident: 3, reason: "Disclosure texts, the organization id, the isCoiOrganization helper and the banner link to the Proof of Audits page on TheDAO" },
   "app/about/page.tsx": { name: 2, ident: 2, reason: "About and conflict-of-interest disclosure page, including the Home example exception" },
   "components/about/methodology.tsx": { name: 1, ident: 0, reason: "Neutrality rules state that the same rules apply to Proof of Audits" },
   "app/initiatives/[slug]/page.tsx": { name: 0, ident: 2, reason: "Disclosure note on the Proof of Audits dossier (import + condition)" },
@@ -218,10 +218,10 @@ describe("Proof of Audits dossier parity with all 55 initiatives", () => {
     }
   });
 
-  it("the banner's initiative link points at the Proof of Audits dossier", async () => {
+  it("the banner's initiative link points at the Proof of Audits page on TheDAO", async () => {
     const { COI_INITIATIVE_HREF, isCoiOrganization } = await import("@/lib/disclosure");
     const data = JSON.parse(await fs.readFile(path.join(ROOT, "data/published/dataset.json"), "utf8"));
     const poa = data.initiatives.filter((i: { organizationId: string }) => isCoiOrganization(i.organizationId));
-    expect(poa.map((i: { slug: string }) => `/initiatives/${i.slug}`)).toEqual([COI_INITIATIVE_HREF]);
+    expect(poa.map((i: { url: string }) => i.url)).toEqual([COI_INITIATIVE_HREF]);
   });
 });
